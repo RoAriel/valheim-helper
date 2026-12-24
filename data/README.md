@@ -75,7 +75,7 @@ El modo `--strict` devuelve código `1` cuando recomienda una revisión, código
 
 Cuando el diagnóstico recomiende revisar, `pnpm data:snapshot` genera fuera de `data/` un inventario temporal normalizado de recetas y construcciones de Jötunn. `pnpm data:diff` lo compara con el catálogo y `pnpm data:classify` agrupa las entradas externas pendientes con evidencia y confianza. Ninguno de estos comandos aplica diferencias automáticamente.
 
-Después de revisar el informe, `pnpm data:candidates --write` actualiza explícitamente `update-candidates.json` para que la pestaña **Revisión de datos** pueda mostrar el inventario también desde Docker. `--write` es obligatorio para evitar sobrescrituras accidentales.
+Después de revisar el informe, `pnpm data:candidates --write` actualiza explícitamente `update-candidates.json` para que la pestaña **Revisión de datos** pueda mostrar el inventario. `--write` es obligatorio para evitar sobrescrituras accidentales.
 
 `pnpm data:review` permite aprobar, rechazar u omitir cada pendiente en terminal. Las decisiones son editoriales, se conservan al regenerar el archivo y nunca modifican automáticamente el catálogo productivo.
 

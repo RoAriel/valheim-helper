@@ -12,8 +12,6 @@ Este índice separa la documentación vigente de las evidencias históricas. Par
 
 ## Operación y despliegue
 
-- [`despliegue-cloudflare.md`](despliegue-cloudflare.md): publicación pública, autenticación, verificación, logs y rollback.
-- [`despliegue-docker.md`](despliegue-docker.md): instalación doméstica en Linux, ARM64 y Windows/WSL 2.
 - [`TODO-pruebas.md`](TODO-pruebas.md): controles manuales pendientes que no bloquean la versión.
 
 ![Flujo de actualización y despliegue](images/flujo-actualizacion-despliegue.svg)
@@ -37,4 +35,4 @@ Estos archivos justifican cierres y decisiones anteriores; sus conteos y estados
 
 ## Regla de mantenimiento
 
-GitHub y los JSON versionados son la fuente de verdad. Cloudflare y Docker empaquetan una copia de esos archivos; ningún despliegue modifica el catálogo por sí solo. Todo cambio de datos debe pasar por revisión humana, pruebas, integración en `main` y una nueva publicación.
+GitHub y los JSON versionados son la fuente de verdad. Todo cambio de datos debe pasar por revisión humana, pruebas e integración en `main`.
