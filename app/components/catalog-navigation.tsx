@@ -1,5 +1,3 @@
-"use client";
-
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent } from "react";
 import { biomes, byId, foodEffects, items, manifest, recipes, stations } from "@/data/catalog";
 

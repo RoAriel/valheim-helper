@@ -158,7 +158,7 @@ function normalizedItemName(value: string) {
 }
 
 function normalizedCosts(costs: IngredientCost[]) {
-  return Object.fromEntries(costs.map((cost) => ["materialId" in cost ? `material:${cost.materialId}` : `item:${cost.itemId}`, cost.amount]).sort(([a], [b]) => a.localeCompare(b)));
+  return Object.fromEntries(costs.map((cost): [string, number] => ["materialId" in cost ? `material:${cost.materialId}` : `item:${cost.itemId}`, cost.amount]).sort(([a], [b]) => a.localeCompare(b)));
 }
 
 function compareRecipe(localRecipe: Recipe, external: ExternalCatalogEntry, ingredientIds: Map<string, { kind: "material" | "item"; id: string }>) {

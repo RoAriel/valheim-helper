@@ -1,5 +1,3 @@
-"use client";
-
 import { biomes, byId, subcategories } from "@/data/catalog";
 import type { CatalogCategory, FoodFocus, InfrastructureFocus } from "@/data/catalog-filters";
 

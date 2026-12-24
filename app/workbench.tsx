@@ -1,5 +1,3 @@
-"use client";
-
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import {
   biomes,
@@ -36,13 +34,13 @@ function navigationFromUrl(): Partial<NavigationState> {
   const infrastructureFocus = parameters.get("function");
   const selectedId = parameters.get("item");
   return {
-    biomeId: biomeId === "all" || biomes.some((entry) => entry.id === biomeId) ? biomeId : undefined,
+    biomeId: biomeId === "all" || biomes.some((entry) => entry.id === biomeId) ? biomeId ?? undefined : undefined,
     query: parameters.get("q") ?? undefined,
     category: catalogCategories.includes(category as CatalogCategory) ? category as CatalogCategory : undefined,
-    subcategoryId: subcategoryId === "all" || subcategories.some((entry) => entry.id === subcategoryId) ? subcategoryId : undefined,
+    subcategoryId: subcategoryId === "all" || subcategories.some((entry) => entry.id === subcategoryId) ? subcategoryId ?? undefined : undefined,
     foodFocus: ["all", "health", "stamina", "eitr", "healing", "resistance", "mobility"].includes(foodFocus ?? "") ? foodFocus as FoodFocus : undefined,
     infrastructureFocus: ["all", "stations_processing"].includes(infrastructureFocus ?? "") ? infrastructureFocus as InfrastructureFocus : undefined,
-    selectedId: items.some((entry) => entry.id === selectedId) ? selectedId : undefined,
+    selectedId: items.some((entry) => entry.id === selectedId) ? selectedId ?? undefined : undefined,
   };
 }
 

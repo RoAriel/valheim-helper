@@ -1,5 +1,3 @@
-"use client";
-
 import { useState, type CSSProperties, type Ref } from "react";
 import {
   biomes, buildGoalPlan, buildUpgradeCostSummaries, byId, foodEffects, items,

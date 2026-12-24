@@ -14,7 +14,7 @@ export default defineConfig({
     trace: "on-first-retry",
   },
   webServer: {
-    command: "PORT=3100 pnpm start",
+    command: "pnpm start --host 127.0.0.1 --port 3100 --strictPort",
     url: baseURL,
     reuseExistingServer: false,
     timeout: 30_000,

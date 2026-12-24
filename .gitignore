@@ -16,10 +16,6 @@
 /test-results/
 /.git-local/
 
-# next.js
-/.next/
-/.vinext/
-/out/
 
 # misc
 .DS_Store
@@ -34,12 +30,13 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
-# vercel
-.vercel
 
 /dist/
-/.wrangler/
 /outputs/
 /work/
 /.cache/valheim-helper/
-/worker-startup.cpuprofile
+
+# restos de la versión anterior
+/.next/
+/.vinext/
+/.wrangler/

@@ -1,5 +1,3 @@
-"use client";
-
 import type { RefObject } from "react";
 import { manifest } from "@/data/catalog";
 import { updateCandidates } from "@/data/update-candidates";

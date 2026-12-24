@@ -2,7 +2,7 @@
 
 # Valheim Helper
 
-Aplicación de consulta para saber qué se necesita para fabricar y mejorar objetos de Valheim, cuánto hace falta y dónde conseguir cada material. Puede ejecutarse localmente o utilizarse desde su despliegue público en Cloudflare Workers.
+Aplicación de consulta para saber qué se necesita para fabricar y mejorar objetos de Valheim, cuánto hace falta y dónde conseguir cada material. Se ejecuta localmente con Vite + React.
 
 ## Estado del proyecto
 
@@ -12,8 +12,7 @@ Aplicación de consulta para saber qué se necesita para fabricar y mejorar obje
 - Interfaz en español.
 - Nombres de entidades en español e inglés.
 - Catálogo funcional de los biomas jugables actuales, con equipo, estaciones, comida, transporte y construcciones no decorativas.
-- Despliegue público: <https://valheim-helper.roariel.workers.dev>.
-- Ejecución local con pnpm o Docker como alternativas de desarrollo y operación doméstica.
+- Ejecución solo local con pnpm.
 - pnpm como único gestor de paquetes.
 
 ## Funcionalidades actuales
@@ -51,7 +50,7 @@ Aplicación de consulta para saber qué se necesita para fabricar y mejorar obje
 
 ![Arquitectura general de Valheim Helper](docs/images/arquitectura-general.svg)
 
-La estructura del repositorio y el circuito completo de actualización y despliegue se explican visualmente en el [índice de documentación](docs/README.md).
+La estructura del repositorio y el circuito de actualización se explican visualmente en el [índice de documentación](docs/README.md).
 
 ## Entorno local
 
@@ -80,6 +79,7 @@ Para ejecutar la validación automatizada del catálogo y la compilación:
 ```bash
 pnpm test
 pnpm lint
+pnpm typecheck
 ```
 
 Para probar la interfaz en Chromium con los tamaños móvil, escritorio y 2K:
@@ -93,29 +93,6 @@ Las capturas de cada ejecución quedan en `test-results/` y no se versionan. La 
 La matriz completa de controles y el alcance congelado de la versión se encuentran en [`docs/release-v1.md`](docs/release-v1.md).
 
 El cierre activo de Aplicación `1.2.0` se encuentra en [`docs/release-v1.2.0.md`](docs/release-v1.2.0.md).
-
-## Ejecutar con Docker
-
-La aplicación incluye una imagen portable para Linux AMD64, Linux ARM64 y Windows mediante WSL 2 o Docker Desktop:
-
-```bash
-docker compose up -d --build
-```
-
-Queda disponible en `http://localhost:3000`. La instalación, configuración de puerto, actualización, rollback y publicación multiplataforma se documentan en [`docs/despliegue-docker.md`](docs/despliegue-docker.md).
-
-## Publicar en Cloudflare Workers
-
-La misma aplicación puede publicarse en Cloudflare Workers sin abrir puertos ni mantener encendido un servidor doméstico:
-
-```bash
-pnpm deploy:cloudflare:check
-pnpm deploy:cloudflare
-```
-
-El primer comando valida el paquete sin publicarlo. La configuración, autenticación, verificación y operación se documentan en [`docs/despliegue-cloudflare.md`](docs/despliegue-cloudflare.md).
-
-La instancia vigente se encuentra en <https://valheim-helper.roariel.workers.dev>. La publicación continúa siendo manual: un cambio fusionado en GitHub no llega al Worker hasta ejecutar el comando de despliegue desde un checkout actualizado.
 
 ## Trabajar con VS Code
 
@@ -141,7 +118,8 @@ El punto de entrada para toda la documentación es [`docs/README.md`](docs/READM
 - `app/components/update-dialog.tsx`: diagnóstico accesible de versiones.
 - `data/catalog-filters.ts`: lógica pura de filtrado y resolución de selección.
 - `app/globals.css`: diseño visual y adaptación para móvil.
-- `app/layout.tsx`: metadatos e idioma de la aplicación.
+- `app/main.tsx` e `index.html`: punto de entrada y metadatos.
+- `vite.config.ts`: servidor local y ruta `/api/update-status`.
 - `data/manifest.json`: versión de la aplicación, del juego y del conjunto de datos.
 - `CHANGELOG.md`: historial de cambios publicados del catálogo y la aplicación.
 - `data/items.json`: objetos del catálogo.
@@ -158,8 +136,6 @@ El punto de entrada para toda la documentación es [`docs/README.md`](docs/READM
 - `docs/release-v1.2.0.md`: alcance y validación operativa de la versión activa.
 - `docs/TODO-pruebas.md`: verificaciones manuales aprobadas y pruebas pendientes en monitores reales.
 - `docs/stack-tecnologico.md`: definición, justificación y límites del stack tecnológico.
-- `docs/despliegue-docker.md`: instalación y operación en Linux, Windows y ARM64.
-- `docs/despliegue-cloudflare.md`: publicación y operación en Cloudflare Workers.
 - `docs/roadmap-actualizacion.md`: bloques acordados para detectar, revisar y aplicar futuras novedades del juego.
 - `docs/images/`: diagramas SVG editables de arquitectura, repositorio y flujo de mantenimiento.
 
@@ -189,4 +165,4 @@ El flujo de mantenimiento puede generar un snapshot externo temporal con `pnpm d
 
 El catálogo cubre los biomas jugables actuales dentro del alcance funcional: Praderas, Bosque Negro, Pantanos, Montañas, Llanuras, Tierras de Niebla, Tierras Cenicientas y Océano.
 
-La versión queda en mantenimiento estable hasta la publicación de Valheim `1.0`. Mientras tanto sólo corresponden correcciones concretas, seguridad, compatibilidad del despliegue y documentación. Cuando cambie el juego se reactivará el [flujo de actualización](docs/actualizacion-de-datos.md), siempre con revisión humana antes de modificar los JSON productivos.
+La versión queda en mantenimiento estable hasta la publicación de Valheim `1.0`. Mientras tanto sólo corresponden correcciones concretas, seguridad y documentación. Cuando cambie el juego se reactivará el [flujo de actualización](docs/actualizacion-de-datos.md), siempre con revisión humana antes de modificar los JSON productivos.
