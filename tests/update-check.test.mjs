@@ -39,3 +39,9 @@ test("formatea el diagnóstico y asigna códigos estrictos predecibles", () => {
   assert.equal(strictExitCode({ ...diagnosis, status: "inconclusive" }), 2);
   assert.equal(strictExitCode({ ...diagnosis, status: "current" }), 0);
 });
+
+test("reconoce versiones 1.x de Steam y Jötunn", async () => {
+  const { stableVersionFromSteam, versionFromJotunn } = await import("../data/update-check.ts");
+  assert.equal(stableVersionFromSteam({ appnews: { newsitems: [{ title: "Patch 0.221.12" }, { title: "Patch 1.0.32" }] } }), "1.0.32");
+  assert.equal(versionFromJotunn("generated from Valheim 1.0.7"), "1.0.7");
+});

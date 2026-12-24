@@ -124,7 +124,7 @@ export function buildExternalSnapshot(recipeHtml: string, pieceHtml: string, gen
   const recipeResult = parseJotunnRecipes(recipeHtml);
   const pieceResult = parseJotunnPieces(pieceHtml);
   const versions = [recipeResult.gameVersion, pieceResult.gameVersion].filter(Boolean);
-  if (new Set(versions).size > 1) throw new Error(`Las fuentes Jötunn no corresponden a la misma versión: ${versions.join(", ")}`);
+  if (new Set(versions.map((version) => version!.split(".").slice(0, 2).join("."))).size > 1) throw new Error(`Las fuentes Jötunn no corresponden a la misma versión: ${versions.join(", ")}`);
   return {
     schemaVersion: 1,
     generatedAt,

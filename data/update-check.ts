@@ -64,7 +64,7 @@ export function compareVersions(left: string, right: string) {
 }
 
 function versionFromText(text: string) {
-  return text.match(/\b0\.\d{2,4}(?:\.\d+)?\b/)?.[0];
+  return text.match(/\b\d+\.\d+(?:\.\d+)?\b/)?.[0];
 }
 
 export function stableVersionFromSteam(news: SteamNewsResponse) {
@@ -77,7 +77,7 @@ export function stableVersionFromSteam(news: SteamNewsResponse) {
 }
 
 export function versionFromJotunn(html: string) {
-  return html.match(/generated\s+from\s+Valheim\s+(0\.\d{2,4}(?:\.\d+)?)/i)?.[1];
+  return html.match(/generated\s+from\s+Valheim\s+(\d+\.\d+(?:\.\d+)?)/i)?.[1];
 }
 
 async function fetchWithTimeout(url: string, init?: RequestInit) {
