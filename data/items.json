@@ -3914,5 +3914,599 @@
     "category": "Armas",
     "description": "Arma funcional para esta etapa de progresión.",
     "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "nord_atgeir",
+    "name": {
+      "es": "Atgeir nórdico",
+      "en": "Nord Atgeir"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_axe",
+    "name": {
+      "es": "Hacha nórdica",
+      "en": "Nord Axe"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_greataxe",
+    "name": {
+      "es": "Gran hacha nórdica",
+      "en": "Nord Greataxe"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_bow",
+    "name": {
+      "es": "Arco nórdico",
+      "en": "Nord Bow"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_crossbow",
+    "name": {
+      "es": "Ballesta nórdica",
+      "en": "Nord Crossbow"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_knucklechains",
+    "name": {
+      "es": "Puños con cadenas nórdico",
+      "en": "Nord Knucklechains"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_dagger",
+    "name": {
+      "es": "Daga nórdica",
+      "en": "Nord Dagger"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_mace",
+    "name": {
+      "es": "Maza nórdica",
+      "en": "Nord Mace"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_buckler",
+    "name": {
+      "es": "Broquel nórdico",
+      "en": "Nord Buckler"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_shield",
+    "name": {
+      "es": "Escudo nórdico",
+      "en": "Nord Shield"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_greatshield",
+    "name": {
+      "es": "Gran escudo nórdico",
+      "en": "Nord Greatshield"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_sledge",
+    "name": {
+      "es": "Mazo nórdico",
+      "en": "Nord Sledge"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_spear",
+    "name": {
+      "es": "Lanza nórdica",
+      "en": "Nord Spear"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_sword",
+    "name": {
+      "es": "Espada nórdica",
+      "en": "Nord Sword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "nord_greatsword",
+    "name": {
+      "es": "Espadón nórdico",
+      "en": "Nord Greatsword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "robes_of_the_caller",
+    "name": {
+      "es": "Túnica del Invocador",
+      "en": "Robes of the Caller"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "trousers_of_the_caller",
+    "name": {
+      "es": "Pantalones del Invocador",
+      "en": "Trousers of the Caller"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "chestpiece_of_the_vanguard",
+    "name": {
+      "es": "Coraza de la Vanguardia",
+      "en": "Chestpiece of the Vanguard"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "trousers_of_the_vanguard",
+    "name": {
+      "es": "Pantalones de la Vanguardia",
+      "en": "Trousers of the Vanguard"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_atgeir",
+    "name": {
+      "es": "Atgeir de sangre de trueno",
+      "en": "Thunderblood Atgeir"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_atgeir",
+    "name": {
+      "es": "Atgeir de fuego gélido",
+      "en": "Frostfire Atgeir"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_axe",
+    "name": {
+      "es": "Hacha de sangre de trueno",
+      "en": "Thunderblood Axe"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_axe",
+    "name": {
+      "es": "Hacha de fuego gélido",
+      "en": "Frostfire Axe"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_greataxe",
+    "name": {
+      "es": "Gran hacha de sangre de trueno",
+      "en": "Thunderblood Greataxe"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_greataxe",
+    "name": {
+      "es": "Gran hacha de fuego gélido",
+      "en": "Frostfire Greataxe"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_bow",
+    "name": {
+      "es": "Arco de sangre de trueno",
+      "en": "Thunderblood Bow"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_bow",
+    "name": {
+      "es": "Arco de fuego gélido",
+      "en": "Frostfire Bow"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "moose_hide_cape",
+    "name": {
+      "es": "Capa de piel de alce",
+      "en": "Moose Hide Cape"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "cape_of_the_caller",
+    "name": {
+      "es": "Capa del Invocador",
+      "en": "Cape of the Caller"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_crossbow",
+    "name": {
+      "es": "Ballesta de sangre de trueno",
+      "en": "Thunderblood Crossbow"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_crossbow",
+    "name": {
+      "es": "Ballesta de fuego gélido",
+      "en": "Frostfire Crossbow"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_knucklechains",
+    "name": {
+      "es": "Puños con cadenas de sangre de trueno",
+      "en": "Thunderblood Knucklechains"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_knucklechains",
+    "name": {
+      "es": "Puños con cadenas de fuego gélido",
+      "en": "Frostfire Knucklechains"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "headdress_of_the_caller",
+    "name": {
+      "es": "Tocado del Invocador",
+      "en": "Headdress of the Caller"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "hood_of_the_vanguard",
+    "name": {
+      "es": "Capucha de la Vanguardia",
+      "en": "Hood of the Vanguard"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se fabrica como molde colado y se endurece en la Fundición de escarcha con 5 de escarcha líquida.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_dagger",
+    "name": {
+      "es": "Daga de sangre de trueno",
+      "en": "Thunderblood Dagger"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_dagger",
+    "name": {
+      "es": "Daga de fuego gélido",
+      "en": "Frostfire Dagger"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_mace",
+    "name": {
+      "es": "Maza de sangre de trueno",
+      "en": "Thunderblood Mace"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_mace",
+    "name": {
+      "es": "Maza de fuego gélido",
+      "en": "Frostfire Mace"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_sledge",
+    "name": {
+      "es": "Mazo de sangre de trueno",
+      "en": "Thunderblood Sledge"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_sledge",
+    "name": {
+      "es": "Mazo de fuego gélido",
+      "en": "Frostfire Sledge"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_spear",
+    "name": {
+      "es": "Lanza de sangre de trueno",
+      "en": "Thunderblood Spear"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_spear",
+    "name": {
+      "es": "Lanza de fuego gélido",
+      "en": "Frostfire Spear"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "northern_vengeance",
+    "name": {
+      "es": "Venganza del norte",
+      "en": "Northern Vengeance"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "echo_spike",
+    "name": {
+      "es": "Púa resonante",
+      "en": "Echo Spike"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "spirit_caller",
+    "name": {
+      "es": "Invocador de espíritus",
+      "en": "Spirit Caller"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "lightning_strike",
+    "name": {
+      "es": "Golpe de rayo",
+      "en": "Lightning Strike"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_sword",
+    "name": {
+      "es": "Espada de sangre de trueno",
+      "en": "Thunderblood Sword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_sword",
+    "name": {
+      "es": "Espada de fuego gélido",
+      "en": "Frostfire Sword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "thunderblood_greatsword",
+    "name": {
+      "es": "Espadón de sangre de trueno",
+      "en": "Thunderblood Greatsword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frostfire_greatsword",
+    "name": {
+      "es": "Espadón de fuego gélido",
+      "en": "Frostfire Greatsword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Equipo del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "helmet_of_the_protector",
+    "name": {
+      "es": "Yelmo del Protector",
+      "en": "Helmet of the Protector"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se cuela como molde y se endurece en la Fundición de escarcha con 5 de escarcha líquida. Mejoras todavía no cargadas.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "breastplate_of_the_protector",
+    "name": {
+      "es": "Peto del Protector",
+      "en": "Breastplate of the Protector"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se cuela como molde y se endurece en la Fundición de escarcha con 5 de escarcha líquida. Mejoras todavía no cargadas.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "trousers_of_the_protector",
+    "name": {
+      "es": "Pantalones del Protector",
+      "en": "Trousers of the Protector"
+    },
+    "icon": "🛡️",
+    "category": "Defensa",
+    "description": "Se cuela como molde y se endurece en la Fundición de escarcha con 5 de escarcha líquida. Mejoras todavía no cargadas.",
+    "stageBiomeId": "deep_north"
   }
 ]

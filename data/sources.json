@@ -1147,5 +1147,115 @@
       "mistlands",
       "ashlands"
     ]
+  },
+  {
+    "id": "dn_bloodgold",
+    "name": {
+      "es": "Tejido petrificado (Gammeltroll) fundido en el alto horno",
+      "en": "Bloodgold"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_weapon_mould",
+    "name": {
+      "es": "Aldeas abandonadas, Mörkhalla y túneles del Extremo Norte",
+      "en": "Weapon Mould"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_timber",
+    "name": {
+      "es": "Árboles del Extremo Norte",
+      "en": "Timber"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_north",
+    "name": {
+      "es": "Extremo Norte (ubicación exacta sin verificar)",
+      "en": "North"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_armor_mould",
+    "name": {
+      "es": "Krigen y Hexen",
+      "en": "Armor Mould"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_moose",
+    "name": {
+      "es": "Alces del Extremo Norte",
+      "en": "Moose"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_hexen",
+    "name": {
+      "es": "Hexen",
+      "en": "Hexen"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_elaking",
+    "name": {
+      "es": "Elakings",
+      "en": "Elaking"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_krigen",
+    "name": {
+      "es": "Krigen (Mörkhalla e invasiones)",
+      "en": "Krigen"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_seal",
+    "name": {
+      "es": "Focas",
+      "en": "Seal"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_memorial",
+    "name": {
+      "es": "Guerreros caídos en los memoriales del norte",
+      "en": "Memorial"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
   }
 ]

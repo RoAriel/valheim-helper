@@ -2330,5 +2330,423 @@
     "sourceIds": [
       "food_preparation"
     ]
+  },
+  {
+    "id": "bloodgold",
+    "name": {
+      "es": "Oro de sangre",
+      "en": "Bloodgold"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_bloodgold"
+    ]
+  },
+  {
+    "id": "mould_nord_atgeir",
+    "name": {
+      "es": "Molde: Atgeir nórdico",
+      "en": "Mould: Nord Atgeir"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "timberwood",
+    "name": {
+      "es": "Madera maciza",
+      "en": "Timberwood"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_timber"
+    ]
+  },
+  {
+    "id": "mould_nord_axe",
+    "name": {
+      "es": "Molde: Hacha nórdica",
+      "en": "Mould: Nord Axe"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_greataxe",
+    "name": {
+      "es": "Molde: Gran hacha nórdica",
+      "en": "Mould: Nord Greataxe"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_bow",
+    "name": {
+      "es": "Molde: Arco nórdico",
+      "en": "Mould: Nord Bow"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_crossbow",
+    "name": {
+      "es": "Molde: Ballesta nórdica",
+      "en": "Mould: Nord Crossbow"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_knucklechains",
+    "name": {
+      "es": "Molde: Puños con cadenas nórdico",
+      "en": "Mould: Nord Knucklechains"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_dagger",
+    "name": {
+      "es": "Molde: Daga nórdica",
+      "en": "Mould: Nord Dagger"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_mace",
+    "name": {
+      "es": "Molde: Maza nórdica",
+      "en": "Mould: Nord Mace"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_buckler",
+    "name": {
+      "es": "Molde: Broquel nórdico",
+      "en": "Mould: Nord Buckler"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_shield",
+    "name": {
+      "es": "Molde: Escudo nórdico",
+      "en": "Mould: Nord Shield"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_greatshield",
+    "name": {
+      "es": "Molde: Gran escudo nórdico",
+      "en": "Mould: Nord Greatshield"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_sledge",
+    "name": {
+      "es": "Molde: Mazo nórdico",
+      "en": "Mould: Nord Sledge"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_spear",
+    "name": {
+      "es": "Molde: Lanza nórdica",
+      "en": "Mould: Nord Spear"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_sword",
+    "name": {
+      "es": "Molde: Espada nórdica",
+      "en": "Mould: Nord Sword"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "mould_nord_greatsword",
+    "name": {
+      "es": "Molde: Espadón nórdico",
+      "en": "Mould: Nord Greatsword"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_weapon_mould"
+    ]
+  },
+  {
+    "id": "frozen_branch",
+    "name": {
+      "es": "Rama congelada",
+      "en": "Frozen Branch"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_north"
+    ]
+  },
+  {
+    "id": "mould_robes_of_the_caller",
+    "name": {
+      "es": "Molde: Túnica del Invocador",
+      "en": "Mould: Robes of the Caller"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "moose_hide",
+    "name": {
+      "es": "Piel de alce",
+      "en": "Moose Hide"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_moose"
+    ]
+  },
+  {
+    "id": "nornathread",
+    "name": {
+      "es": "Hilo de norna",
+      "en": "Nornathread"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_hexen"
+    ]
+  },
+  {
+    "id": "mould_trousers_of_the_caller",
+    "name": {
+      "es": "Molde: Pantalones del Invocador",
+      "en": "Mould: Trousers of the Caller"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "mould_chestpiece_of_the_vanguard",
+    "name": {
+      "es": "Molde: Coraza de la Vanguardia",
+      "en": "Mould: Chestpiece of the Vanguard"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "elaking_hair_bundle",
+    "name": {
+      "es": "Mechón de pelo de Elaking",
+      "en": "Elaking Hair Bundle"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_elaking"
+    ]
+  },
+  {
+    "id": "leather_straps",
+    "name": {
+      "es": "Correas de cuero",
+      "en": "Leather Straps"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_krigen"
+    ]
+  },
+  {
+    "id": "mould_trousers_of_the_vanguard",
+    "name": {
+      "es": "Molde: Pantalones de la Vanguardia",
+      "en": "Mould: Trousers of the Vanguard"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "seal_pelt",
+    "name": {
+      "es": "Piel de foca",
+      "en": "Seal Pelt"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_seal"
+    ]
+  },
+  {
+    "id": "thunderblood_essence",
+    "name": {
+      "es": "Esencia de sangre de trueno",
+      "en": "Thunderblood Essence"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_memorial"
+    ]
+  },
+  {
+    "id": "frostfire_essence",
+    "name": {
+      "es": "Esencia de fuego gélido",
+      "en": "Frostfire Essence"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_memorial"
+    ]
+  },
+  {
+    "id": "moose_sinew",
+    "name": {
+      "es": "Tendón de alce",
+      "en": "Moose Sinew"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_moose"
+    ]
+  },
+  {
+    "id": "mould_headdress_of_the_caller",
+    "name": {
+      "es": "Molde: Tocado del Invocador",
+      "en": "Mould: Headdress of the Caller"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "moose_trophy",
+    "name": {
+      "es": "Trofeo de alce",
+      "en": "Moose Trophy"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_moose"
+    ]
+  },
+  {
+    "id": "mould_hood_of_the_vanguard",
+    "name": {
+      "es": "Molde: Capucha de la Vanguardia",
+      "en": "Mould: Hood of the Vanguard"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "ice",
+    "name": {
+      "es": "Hielo",
+      "en": "Ice"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_north"
+    ]
+  },
+  {
+    "id": "hexen_trophy",
+    "name": {
+      "es": "Trofeo de Hexen",
+      "en": "Hexen Trophy"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_hexen"
+    ]
+  },
+  {
+    "id": "mould_helmet_of_the_protector",
+    "name": {
+      "es": "Molde: Yelmo del Protector",
+      "en": "Mould: Helmet of the Protector"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "mould_breastplate_of_the_protector",
+    "name": {
+      "es": "Molde: Peto del Protector",
+      "en": "Mould: Breastplate of the Protector"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
+  },
+  {
+    "id": "mould_trousers_of_the_protector",
+    "name": {
+      "es": "Molde: Pantalones del Protector",
+      "en": "Mould: Trousers of the Protector"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_armor_mould"
+    ]
   }
 ]

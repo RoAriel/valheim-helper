@@ -14722,5 +14722,2850 @@
         ]
       }
     ]
+  },
+  {
+    "itemId": "nord_atgeir",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_atgeir",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_axe",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_axe",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_greataxe",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_greataxe",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_bow",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_bow",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_crossbow",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_crossbow",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_knucklechains",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_knucklechains",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_dagger",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_dagger",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_mace",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_mace",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_buckler",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 10
+        },
+        {
+          "materialId": "mould_nord_buckler",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 5
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_shield",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 15
+        },
+        {
+          "materialId": "mould_nord_shield",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 8
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 16
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_greatshield",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_greatshield",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 20
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_sledge",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_sledge",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_spear",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_spear",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_sword",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_sword",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "timberwood",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nord_greatsword",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_nord_greatsword",
+          "amount": 1
+        },
+        {
+          "materialId": "frozen_branch",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frozen_branch",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frozen_branch",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "robes_of_the_caller",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 6
+        },
+        {
+          "materialId": "mould_robes_of_the_caller",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 6
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 3
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 6
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "trousers_of_the_caller",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 6
+        },
+        {
+          "materialId": "mould_trousers_of_the_caller",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 6
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 3
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 6
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "chestpiece_of_the_vanguard",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 12
+        },
+        {
+          "materialId": "mould_chestpiece_of_the_vanguard",
+          "amount": 1
+        },
+        {
+          "materialId": "elaking_hair_bundle",
+          "amount": 8
+        },
+        {
+          "materialId": "leather_straps",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 6
+          },
+          {
+            "materialId": "elaking_hair_bundle",
+            "amount": 4
+          },
+          {
+            "materialId": "leather_straps",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 12
+          },
+          {
+            "materialId": "elaking_hair_bundle",
+            "amount": 8
+          },
+          {
+            "materialId": "leather_straps",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "trousers_of_the_vanguard",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 12
+        },
+        {
+          "materialId": "mould_trousers_of_the_vanguard",
+          "amount": 1
+        },
+        {
+          "materialId": "elaking_hair_bundle",
+          "amount": 8
+        },
+        {
+          "materialId": "seal_pelt",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 6
+          },
+          {
+            "materialId": "elaking_hair_bundle",
+            "amount": 4
+          },
+          {
+            "materialId": "seal_pelt",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 12
+          },
+          {
+            "materialId": "elaking_hair_bundle",
+            "amount": 8
+          },
+          {
+            "materialId": "seal_pelt",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_atgeir",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_atgeir",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_atgeir",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_atgeir",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_axe",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_axe",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_axe",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_axe",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_greataxe",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_greataxe",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_greataxe",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_greataxe",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_bow",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_bow",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_bow",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_bow",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "moose_hide_cape",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "moose_hide",
+          "amount": 6
+        },
+        {
+          "materialId": "moose_sinew",
+          "amount": 2
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "moose_sinew",
+            "amount": 1
+          },
+          {
+            "materialId": "bloodgold",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "moose_sinew",
+            "amount": 2
+          },
+          {
+            "materialId": "bloodgold",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "cape_of_the_caller",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "seal_pelt",
+          "amount": 6
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 2
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        },
+        {
+          "materialId": "refined_eitr",
+          "amount": 15
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "seal_pelt",
+            "amount": 3
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 1
+          },
+          {
+            "materialId": "bloodgold",
+            "amount": 2
+          },
+          {
+            "materialId": "refined_eitr",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "seal_pelt",
+            "amount": 6
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 2
+          },
+          {
+            "materialId": "bloodgold",
+            "amount": 4
+          },
+          {
+            "materialId": "refined_eitr",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_crossbow",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_crossbow",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_crossbow",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_crossbow",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_knucklechains",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_knucklechains",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_knucklechains",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_knucklechains",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "headdress_of_the_caller",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "moose_sinew",
+          "amount": 2
+        },
+        {
+          "materialId": "mould_headdress_of_the_caller",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_trophy",
+          "amount": 1
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 3
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "moose_sinew",
+            "amount": 1
+          },
+          {
+            "materialId": "moose_trophy",
+            "amount": 1
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "moose_sinew",
+            "amount": 2
+          },
+          {
+            "materialId": "moose_trophy",
+            "amount": 2
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "hood_of_the_vanguard",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "seal_pelt",
+          "amount": 5
+        },
+        {
+          "materialId": "mould_hood_of_the_vanguard",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 5
+        },
+        {
+          "materialId": "moose_sinew",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "seal_pelt",
+            "amount": 3
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "moose_sinew",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "seal_pelt",
+            "amount": 6
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "moose_sinew",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_dagger",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_dagger",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_dagger",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_dagger",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_mace",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_mace",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_mace",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_mace",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_sledge",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_sledge",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_sledge",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_sledge",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_spear",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_spear",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_spear",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_spear",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "northern_vengeance",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "ice",
+          "amount": 10
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 5
+        },
+        {
+          "materialId": "hexen_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "ice",
+            "amount": 5
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "ice",
+            "amount": 10
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "echo_spike",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 10
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 4
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 5
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 2
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 4
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "spirit_caller",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "frozen_branch",
+          "amount": 8
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 5
+        },
+        {
+          "materialId": "moose_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "frozen_branch",
+            "amount": 4
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "frozen_branch",
+            "amount": 8
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "lightning_strike",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 3,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 10
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 5
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 5
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 2
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "nornathread",
+            "amount": 4
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_sword",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_sword",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_sword",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_sword",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "thunderblood_greatsword",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_greatsword",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "thunderblood_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "thunderblood_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frostfire_greatsword",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "itemId": "nord_greatsword",
+          "amount": 1
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "frostfire_essence",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 10
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 20
+          },
+          {
+            "materialId": "frostfire_essence",
+            "amount": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "helmet_of_the_protector",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_helmet_of_the_protector",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "breastplate_of_the_protector",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_breastplate_of_the_protector",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 8
+        },
+        {
+          "materialId": "leather_straps",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "trousers_of_the_protector",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "mould_trousers_of_the_protector",
+          "amount": 1
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 8
+        },
+        {
+          "materialId": "leather_straps",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
   }
 ]

@@ -17,7 +17,13 @@
       "flametal_mace",
       "bloodgeon",
       "klossen",
-      "storm_star"
+      "storm_star",
+      "nord_mace",
+      "nord_sledge",
+      "thunderblood_mace",
+      "frostfire_mace",
+      "thunderblood_sledge",
+      "frostfire_sledge"
     ]
   },
   {
@@ -33,7 +39,10 @@
       "black_metal_knife",
       "abyssal_razor",
       "copper_knife",
-      "skoll_and_hati"
+      "skoll_and_hati",
+      "nord_dagger",
+      "thunderblood_dagger",
+      "frostfire_dagger"
     ]
   },
   {
@@ -52,7 +61,10 @@
       "fang_spear",
       "splitnir_the_bleeding",
       "splitnir_the_primal",
-      "splitnir_the_storming"
+      "splitnir_the_storming",
+      "nord_spear",
+      "thunderblood_spear",
+      "frostfire_spear"
     ]
   },
   {
@@ -67,7 +79,10 @@
       "finewood_bow",
       "draugr_fang",
       "huntsman_bow",
-      "spinesnap"
+      "spinesnap",
+      "nord_bow",
+      "thunderblood_bow",
+      "frostfire_bow"
     ]
   },
   {
@@ -131,7 +146,13 @@
       "nidhogg_thundering",
       "primal_slayer",
       "scourging_slayer",
-      "wooden_sword"
+      "wooden_sword",
+      "nord_sword",
+      "nord_greatsword",
+      "thunderblood_sword",
+      "frostfire_sword",
+      "thunderblood_greatsword",
+      "frostfire_greatsword"
     ]
   },
   {
@@ -146,7 +167,10 @@
       "iron_atgeir",
       "black_metal_atgeir",
       "himminafl",
-      "splitnir"
+      "splitnir",
+      "nord_atgeir",
+      "thunderblood_atgeir",
+      "frostfire_atgeir"
     ]
   },
   {
@@ -165,7 +189,13 @@
       "early_axes",
       "primal_berserkir_axes",
       "skull_splittur",
-      "thundering_berserkir_axes"
+      "thundering_berserkir_axes",
+      "nord_axe",
+      "nord_greataxe",
+      "thunderblood_axe",
+      "frostfire_axe",
+      "thunderblood_greataxe",
+      "frostfire_greataxe"
     ]
   },
   {
@@ -180,7 +210,10 @@
       "ripper",
       "root_ripper",
       "storm_ripper",
-      "wound_ripper"
+      "wound_ripper",
+      "nord_crossbow",
+      "thunderblood_crossbow",
+      "frostfire_crossbow"
     ]
   },
   {
@@ -198,7 +231,11 @@
       "dundr",
       "staff_of_fracturing",
       "staff_of_the_wild",
-      "trollstav"
+      "trollstav",
+      "northern_vengeance",
+      "echo_spike",
+      "spirit_caller",
+      "lightning_strike"
     ]
   },
   {
@@ -213,7 +250,10 @@
       "ash_fang",
       "blood_fang",
       "storm_fang",
-      "root_fang"
+      "root_fang",
+      "nord_knucklechains",
+      "thunderblood_knucklechains",
+      "frostfire_knucklechains"
     ]
   },
   {
