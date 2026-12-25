@@ -4,6 +4,7 @@ import {
   materialRecipes, materials, recipes, sources, stationExtensions,
   stationRequirement, stations,
 } from "@/data/catalog";
+import { forgeDataVersion, forgeIdol } from "@/data/forge-idols";
 
 export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem }: { itemId: string; detailRef: Ref<HTMLElement>; onBackToResults: () => void; onSelectItem: (itemId: string) => void }) {
   const selected = byId(items, itemId)!;
@@ -11,6 +12,7 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem }:
   const theme = { "--biome-accent": selectedBiome.theme.accent, "--biome-surface": selectedBiome.theme.surface } as CSSProperties;
   const recipe = recipes.find((entry) => entry.itemId === selected.id)!;
   const foodEffect = foodEffects.find((effect) => effect.itemId === selected.id);
+  const idol = forgeIdol(selected.id);
   const upgradeCosts = buildUpgradeCostSummaries(recipe);
   const extensionGroup = stationExtensions.find((group) => group.stationItemId === selected.id);
 
@@ -30,6 +32,12 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem }:
       {recipe.craft.materials.map((cost) => <Ingredient key={ingredientKey(cost)} cost={cost} onSelectItem={onSelectItem} />)}
     </section>
     <GoalPlanSection key={selected.id} itemId={selected.id} />
+    {idol && <section className="field-block" aria-label="Forja del Potencial">
+      <div className="field-block-title"><h3>Forja del Potencial</h3><span>Montaña</span></div>
+      <p className="field-output"><strong>×1 {idol.nameEs}</strong> ({idol.nameEn}) por intento, sin otros materiales.</p>
+      <p>65 % de subir un nivel. 35 % de destruir el objeto, con devolución parcial de materiales.</p>
+      <p><small>Ídolo según datos {forgeDataVersion}; confirmalo en la forja, el parche 1.0.30 corrigió algunos.</small></p>
+    </section>}
     {extensionGroup && <section className="field-block field-station-extensions" aria-label={`Extensiones de ${selected.name.es}`}>
       <div className="field-block-title"><h3>Mejoras de estación</h3><span>Nivel máximo {extensionGroup.maxLevel}</span></div><p>Cada extensión distinta cercana aumenta un nivel. El orden muestra la progresión habitual.</p>
       {extensionGroup.extensions.map((extension, index) => { const extensionItem = byId(items, extension.itemId)!; const extensionRecipe = recipes.find((entry) => entry.itemId === extension.itemId)!; return <details key={extension.itemId} className="field-extension-detail">

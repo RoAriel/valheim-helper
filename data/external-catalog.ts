@@ -152,7 +152,7 @@ const externalItemAliases: Record<string, string> = {
   [normalizeEnglishName("Nidhgg the Thundering")]: normalizeEnglishName("Nidhögg the Thundering"),
 };
 
-function normalizedItemName(value: string) {
+export function normalizedItemName(value: string) {
   const normalized = normalizeEnglishName(value);
   return externalItemAliases[normalized] ?? normalized;
 }
@@ -189,7 +189,9 @@ function compareRecipe(localRecipe: Recipe, external: ExternalCatalogEntry, ingr
 
 export function buildSemanticDiff(snapshot: ExternalCatalogSnapshot, generatedAt = new Date().toISOString()): SemanticDiff {
   const externalByName = new Map<string, ExternalCatalogEntry[]>();
-  for (const entry of snapshot.entries) {
+  for (const raw of snapshot.entries) {
+    // Los ídolos son costo de la Forja del Potencial (data/forge-idols.json), no de los niveles.
+    const entry = { ...raw, levels: raw.levels.map((level) => ({ ...level, materials: level.materials.filter((cost) => !cost.nameEn.endsWith(" Idol")) })) };
     const key = normalizedItemName(entry.itemNameEn);
     externalByName.set(key, [...(externalByName.get(key) ?? []), entry]);
   }
