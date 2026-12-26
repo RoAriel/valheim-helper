@@ -426,5 +426,127 @@
     "effects": [
       "Banquete compartido: 10 porciones"
     ]
+  },
+  {
+    "itemId": "cooked_moose_meat",
+    "health": 80,
+    "stamina": 27,
+    "healing": 7,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_seal_blubber",
+    "health": 60,
+    "stamina": 20,
+    "healing": 5,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "oat_milk",
+    "health": 37,
+    "stamina": 110,
+    "healing": 5,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "smoked_moose_meat",
+    "health": 105,
+    "stamina": 35,
+    "healing": 7,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "seal_meat_soup",
+    "health": 110,
+    "stamina": 37,
+    "healing": 7,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "meat_in_bread",
+    "health": 110,
+    "stamina": 37,
+    "healing": 7,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "meatballs_and_poteitr",
+    "health": 35,
+    "stamina": 18,
+    "eitr": 105,
+    "healing": 5,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "fish_soup",
+    "health": 37,
+    "stamina": 18,
+    "eitr": 105,
+    "healing": 5,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "smoked_fish",
+    "health": 30,
+    "stamina": 16,
+    "eitr": 95,
+    "healing": 5,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "oatmeal",
+    "health": 39,
+    "stamina": 115,
+    "eitr": 85,
+    "healing": 5,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "pancakes",
+    "health": 39,
+    "stamina": 115,
+    "healing": 5,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "lingonberry_juice",
+    "health": 35,
+    "stamina": 105,
+    "healing": 5,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "baked_poteitr",
+    "health": 34,
+    "stamina": 17,
+    "eitr": 100,
+    "healing": 5,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "oven_pancake",
+    "health": 37,
+    "stamina": 18,
+    "eitr": 105,
+    "healing": 5,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "kale_chips",
+    "health": 35,
+    "stamina": 105,
+    "healing": 5,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "northern_morning_fare",
+    "health": 85,
+    "stamina": 85,
+    "eitr": 43,
+    "healing": 7,
+    "durationSeconds": 3000,
+    "effects": [
+      "Banquete compartido: 10 porciones"
+    ]
   }
 ]

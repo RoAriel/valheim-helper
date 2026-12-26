@@ -1257,5 +1257,85 @@
     "biomeIds": [
       "deep_north"
     ]
+  },
+  {
+    "id": "dn_food_moose_meat",
+    "name": {
+      "es": "Alces del Extremo Norte",
+      "en": "Moose Meat source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_seal_blubber",
+    "name": {
+      "es": "Focas",
+      "en": "Seal Blubber source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_oats",
+    "name": {
+      "es": "Extremo Norte (cultivo)",
+      "en": "Oats source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_kale",
+    "name": {
+      "es": "Cultivo en huertas del Extremo Norte",
+      "en": "Kale source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_oat_flour",
+    "name": {
+      "es": "Avena molida en el molino",
+      "en": "Oat Flour source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_lingonberries",
+    "name": {
+      "es": "Recolección en el Extremo Norte",
+      "en": "Lingonberries source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_poteitr",
+    "name": {
+      "es": "Barriles y chozas del norte",
+      "en": "Poteitr source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_food_seasoning_of_the_gourd",
+    "name": {
+      "es": "Comerciante (verificar en juego)",
+      "en": "Seasoning of the Gourd source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
   }
 ]

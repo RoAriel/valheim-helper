@@ -2748,5 +2748,93 @@
     "sourceIds": [
       "dn_armor_mould"
     ]
+  },
+  {
+    "id": "moose_meat",
+    "name": {
+      "es": "Carne de alce",
+      "en": "Moose Meat"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_moose_meat"
+    ]
+  },
+  {
+    "id": "seal_blubber",
+    "name": {
+      "es": "Grasa de foca",
+      "en": "Seal Blubber"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_seal_blubber"
+    ]
+  },
+  {
+    "id": "oats",
+    "name": {
+      "es": "Avena",
+      "en": "Oats"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_oats"
+    ]
+  },
+  {
+    "id": "kale",
+    "name": {
+      "es": "Col rizada",
+      "en": "Kale"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_kale"
+    ]
+  },
+  {
+    "id": "oat_flour",
+    "name": {
+      "es": "Harina de avena",
+      "en": "Oat Flour"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_oat_flour"
+    ]
+  },
+  {
+    "id": "lingonberries",
+    "name": {
+      "es": "Arándanos rojos",
+      "en": "Lingonberries"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_lingonberries"
+    ]
+  },
+  {
+    "id": "poteitr",
+    "name": {
+      "es": "Poteitr (tubérculo)",
+      "en": "Poteitr"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_poteitr"
+    ]
+  },
+  {
+    "id": "seasoning_of_the_gourd",
+    "name": {
+      "es": "Condimento de la calabaza",
+      "en": "Seasoning of the Gourd"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_food_seasoning_of_the_gourd"
+    ]
   }
 ]

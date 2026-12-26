@@ -17567,5 +17567,360 @@
       ]
     },
     "upgrades": []
+  },
+  {
+    "itemId": "cooked_moose_meat",
+    "stationId": "iron_cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "moose_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_seal_blubber",
+    "stationId": "stone_oven",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "seal_blubber",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "oat_milk",
+    "stationId": "mead_ketill",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "oats",
+          "amount": 5
+        },
+        {
+          "materialId": "ice",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "smoked_moose_meat",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 7,
+      "materials": [
+        {
+          "materialId": "moose_meat",
+          "amount": 1
+        },
+        {
+          "materialId": "kale",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "seal_meat_soup",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 7,
+      "materials": [
+        {
+          "materialId": "seal_blubber",
+          "amount": 2
+        },
+        {
+          "materialId": "kale",
+          "amount": 2
+        },
+        {
+          "materialId": "ice",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "meat_in_bread",
+    "stationId": "cauldron",
+    "outputAmount": 2,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 7,
+      "materials": [
+        {
+          "materialId": "moose_meat",
+          "amount": 1
+        },
+        {
+          "materialId": "kale",
+          "amount": 2
+        },
+        {
+          "materialId": "oat_flour",
+          "amount": 1
+        },
+        {
+          "materialId": "lingonberries",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "meatballs_and_poteitr",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 7,
+      "materials": [
+        {
+          "materialId": "moose_meat",
+          "amount": 1
+        },
+        {
+          "materialId": "poteitr",
+          "amount": 2
+        },
+        {
+          "materialId": "lingonberries",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "fish_soup",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 7,
+      "materials": [
+        {
+          "materialId": "fish",
+          "amount": 3
+        },
+        {
+          "materialId": "kale",
+          "amount": 2
+        },
+        {
+          "materialId": "ice",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "smoked_fish",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 7,
+      "materials": [
+        {
+          "materialId": "fish",
+          "amount": 1
+        },
+        {
+          "materialId": "kale",
+          "amount": 1
+        },
+        {
+          "materialId": "poteitr",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "oatmeal",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 6,
+      "materials": [
+        {
+          "materialId": "oats",
+          "amount": 2
+        },
+        {
+          "materialId": "lingonberries",
+          "amount": 2
+        },
+        {
+          "itemId": "oat_milk",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "pancakes",
+    "stationId": "cauldron",
+    "outputAmount": 3,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 6,
+      "materials": [
+        {
+          "materialId": "blueberries",
+          "amount": 2
+        },
+        {
+          "materialId": "egg",
+          "amount": 2
+        },
+        {
+          "itemId": "oat_milk",
+          "amount": 1
+        },
+        {
+          "materialId": "oat_flour",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "lingonberry_juice",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 6,
+      "materials": [
+        {
+          "materialId": "lingonberries",
+          "amount": 5
+        },
+        {
+          "materialId": "ice",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "baked_poteitr",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "seal_blubber",
+          "amount": 1
+        },
+        {
+          "materialId": "kale",
+          "amount": 2
+        },
+        {
+          "materialId": "poteitr",
+          "amount": 1
+        },
+        {
+          "materialId": "oat_flour",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "oven_pancake",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "moose_meat",
+          "amount": 1
+        },
+        {
+          "materialId": "lingonberries",
+          "amount": 2
+        },
+        {
+          "materialId": "poteitr",
+          "amount": 2
+        },
+        {
+          "materialId": "oat_flour",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "kale_chips",
+    "stationId": "food_preparation_table",
+    "outputAmount": 4,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "kale",
+          "amount": 12
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "northern_morning_fare",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "itemId": "cooked_moose_meat",
+          "amount": 3
+        },
+        {
+          "materialId": "poteitr",
+          "amount": 5
+        },
+        {
+          "materialId": "oat_flour",
+          "amount": 2
+        },
+        {
+          "materialId": "seasoning_of_the_gourd",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
   }
 ]

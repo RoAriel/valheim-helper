@@ -4508,5 +4508,181 @@
     "category": "Defensa",
     "description": "Se cuela como molde y se endurece en la Fundición de escarcha con 5 de escarcha líquida. Mejoras todavía no cargadas.",
     "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "cooked_moose_meat",
+    "name": {
+      "es": "Carne de alce cocinada",
+      "en": "Cooked Moose Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "cooked_seal_blubber",
+    "name": {
+      "es": "Grasa de foca cocinada",
+      "en": "Cooked Seal Blubber"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "oat_milk",
+    "name": {
+      "es": "Leche de avena",
+      "en": "Oat Milk"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "smoked_moose_meat",
+    "name": {
+      "es": "Carne de alce ahumada",
+      "en": "Smoked Moose Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "seal_meat_soup",
+    "name": {
+      "es": "Sopa de foca",
+      "en": "Seal Meat Soup"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "meat_in_bread",
+    "name": {
+      "es": "Carne en pan",
+      "en": "Meat In Bread"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "meatballs_and_poteitr",
+    "name": {
+      "es": "Albóndigas con poteitr",
+      "en": "Meatballs and Poteitr"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "fish_soup",
+    "name": {
+      "es": "Sopa de pescado",
+      "en": "Fish Soup"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "smoked_fish",
+    "name": {
+      "es": "Pescado ahumado",
+      "en": "Smoked Fish"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "oatmeal",
+    "name": {
+      "es": "Gachas de avena",
+      "en": "Oatmeal"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "pancakes",
+    "name": {
+      "es": "Panqueques",
+      "en": "Pancakes"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "lingonberry_juice",
+    "name": {
+      "es": "Jugo de arándanos rojos",
+      "en": "Lingonberry Juice"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida del Extremo Norte.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "baked_poteitr",
+    "name": {
+      "es": "Poteitr al horno",
+      "en": "Baked Poteitr"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "oven_pancake",
+    "name": {
+      "es": "Panqueque al horno",
+      "en": "Oven Pancake"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "kale_chips",
+    "name": {
+      "es": "Chips de col rizada",
+      "en": "Kale Chips"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "northern_morning_fare",
+    "name": {
+      "es": "Desayuno del norte",
+      "en": "Northern Morning Fare"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Banquete de 10 porciones; se habilita tras vencer al jefe del Extremo Norte.",
+    "stageBiomeId": "deep_north"
   }
 ]
