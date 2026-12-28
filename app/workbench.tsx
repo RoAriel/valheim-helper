@@ -1,3 +1,6 @@
+import { addGoal } from "@/data/goal-list";
+import { useGoalList } from "./use-goal-list";
+import { GoalListView } from "./components/goal-list";
 import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import {
   biomes,
@@ -58,7 +61,7 @@ function urlForNavigation(state: NavigationState) {
 }
 
 export default function Workbench() {
-  const [activeView, setActiveView] = useState<"catalog" | "maintenance" | "review">("catalog");
+  const [activeView, setActiveView] = useState<"catalog" | "list" | "maintenance" | "review">("catalog");
   const [biomeId, setBiomeId] = useState("all");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CatalogCategory>("Todos");
@@ -66,6 +69,7 @@ export default function Workbench() {
   const [foodFocus, setFoodFocus] = useState<FoodFocus>("all");
   const [infrastructureFocus, setInfrastructureFocus] = useState<InfrastructureFocus>("all");
   const [selectedId, setSelectedId] = useState(items[0].id);
+  const [goalList, setGoalList] = useGoalList();
   const [updateDiagnosis, setUpdateDiagnosis] = useState<UpdateDiagnosis | null>(null);
   const [updateOpen, setUpdateOpen] = useState(false);
   const [updateLoading, setUpdateLoading] = useState(false);
@@ -141,7 +145,7 @@ export default function Workbench() {
 
   const closeUpdates = useCallback(() => setUpdateOpen(false), []);
 
-  function selectSection(nextSection: "catalog" | "maintenance") {
+  function selectSection(nextSection: "catalog" | "list" | "maintenance") {
     setActiveView(nextSection);
     requestAnimationFrame(() => document.getElementById(`${nextSection}-tab`)?.focus());
   }
@@ -151,7 +155,9 @@ export default function Workbench() {
     event.preventDefault();
     if (event.key === "Home") return selectSection("catalog");
     if (event.key === "End") return selectSection("maintenance");
-    selectSection(activeView === "catalog" ? "maintenance" : "catalog");
+    const tabs = ["catalog", "list", "maintenance"] as const;
+    const current = tabs.indexOf(activeView === "review" ? "maintenance" : activeView);
+    selectSection(tabs[(current + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length]);
   }
 
   function clearFilters() {
@@ -246,7 +252,9 @@ export default function Workbench() {
 
       {updateOpen && <UpdateDialog diagnosis={updateDiagnosis} loading={updateLoading} error={updateError} onRetry={checkUpdates} onClose={closeUpdates} returnFocusRef={updateButtonRef} />}
 
-      {activeView !== "catalog" ? <div id="maintenance-panel" role="tabpanel" aria-labelledby="maintenance-tab">
+      {activeView === "list" ? <div id="list-panel" role="tabpanel" aria-labelledby="list-tab">
+        <GoalListView list={goalList} onChange={setGoalList} onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
+      </div> : activeView !== "catalog" ? <div id="maintenance-panel" role="tabpanel" aria-labelledby="maintenance-tab">
         {activeView === "review"
           ? <ReviewWorkspace onBack={() => setActiveView("maintenance")} />
           : <MaintenanceWorkspace loading={updateLoading} onCheckUpdates={checkUpdates} onOpenReview={() => setActiveView("review")} updateButtonRef={updateButtonRef} />}
@@ -258,7 +266,7 @@ export default function Workbench() {
           <ItemList entries={filteredItems} selectedId={selected?.id} onSelect={selectItem} />
         </section>
 
-        {selected ? <ItemDetail itemId={selected.id} detailRef={detailRef} onBackToResults={() => catalogRef.current?.scrollIntoView({ block: "start" })} onSelectItem={selectRelatedItem} /> : <aside ref={detailRef} className="field-detail field-detail-empty" aria-label="Sin objeto seleccionado"><p className="eyebrow">SIN RESULTADOS</p><h2>Ajustá la búsqueda</h2><p>Probá con otro término o limpiá los filtros para volver al catálogo completo.</p><button onClick={clearFilters}>Limpiar filtros</button></aside>}
+        {selected ? <ItemDetail itemId={selected.id} detailRef={detailRef} onBackToResults={() => catalogRef.current?.scrollIntoView({ block: "start" })} onSelectItem={selectRelatedItem} listLevel={goalList.goals.find((goal) => goal.itemId === selected.id)?.level} onAddGoal={(level) => setGoalList((list) => addGoal(list, selected.id, level))} /> : <aside ref={detailRef} className="field-detail field-detail-empty" aria-label="Sin objeto seleccionado"><p className="eyebrow">SIN RESULTADOS</p><h2>Ajustá la búsqueda</h2><p>Probá con otro término o limpiá los filtros para volver al catálogo completo.</p><button onClick={clearFilters}>Limpiar filtros</button></aside>}
       </section>}
     </main>
   );

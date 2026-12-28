@@ -1,10 +1,11 @@
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent } from "react";
 import { biomes, byId, foodEffects, items, manifest, recipes, stations } from "@/data/catalog";
 
-export function AppHeader({ activeView, pending, onSelect, onKeyDown }: { activeView: "catalog" | "maintenance" | "review"; pending: number; onSelect: (view: "catalog" | "maintenance") => void; onKeyDown: (event: ReactKeyboardEvent<HTMLDivElement>) => void }) {
+export function AppHeader({ activeView, pending, onSelect, onKeyDown }: { activeView: "catalog" | "list" | "maintenance" | "review"; pending: number; onSelect: (view: "catalog" | "list" | "maintenance") => void; onKeyDown: (event: ReactKeyboardEvent<HTMLDivElement>) => void }) {
   return <header className="field-topbar"><span className="field-brand">VALHEIM <b>HELPER</b></span><div className="field-view-tabs" role="tablist" aria-label="Secciones de la aplicación" tabIndex={-1} onKeyDown={onKeyDown}>
     <button id="catalog-tab" role="tab" aria-controls="catalog-panel" aria-selected={activeView === "catalog"} tabIndex={activeView === "catalog" ? 0 : -1} className={activeView === "catalog" ? "active" : ""} onClick={() => onSelect("catalog")}>Catálogo</button>
-    <button id="maintenance-tab" role="tab" aria-controls="maintenance-panel" aria-selected={activeView !== "catalog"} tabIndex={activeView !== "catalog" ? 0 : -1} className={activeView !== "catalog" ? "active" : ""} onClick={() => onSelect("maintenance")}>Mantenimiento <span>{pending}</span></button>
+    <button id="list-tab" role="tab" aria-controls="list-panel" aria-selected={activeView === "list"} tabIndex={activeView === "list" ? 0 : -1} className={activeView === "list" ? "active" : ""} onClick={() => onSelect("list")}>Mi lista</button>
+    <button id="maintenance-tab" role="tab" aria-controls="maintenance-panel" aria-selected={activeView === "maintenance" || activeView === "review"} tabIndex={activeView === "maintenance" || activeView === "review" ? 0 : -1} className={activeView === "maintenance" || activeView === "review" ? "active" : ""} onClick={() => onSelect("maintenance")}>Mantenimiento <span>{pending}</span></button>
   </div><small className="field-header-version">Valheim {manifest.gameVersion}</small></header>;
 }
 

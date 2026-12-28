@@ -250,6 +250,8 @@ test("las pestañas responden a teclado y exponen sus paneles", async ({ page })
   const maintenanceTab = page.getByRole("tab", { name: /Mantenimiento/ });
   await catalogTab.focus();
   await page.keyboard.press("ArrowRight");
+  await expect(page.getByRole("tab", { name: "Mi lista" })).toBeFocused();
+  await page.keyboard.press("ArrowRight");
   await expect(maintenanceTab).toBeFocused();
   await expect(maintenanceTab).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("tabpanel", { name: /Mantenimiento/ })).toBeVisible();

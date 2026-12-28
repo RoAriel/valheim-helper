@@ -283,3 +283,12 @@ button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-v
   .field-source-list { padding-left: 18px; }.field-material-process .field-source-list { padding-left: 8px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } button { transition: none; } }
+
+.goal-list { max-width: 900px; margin: 0 auto; padding: 24px 16px; color: var(--text); }
+.goal-list ul { list-style: none; padding: 0; display: grid; gap: 8px; }
+.goal-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; justify-content: space-between; padding: 10px 14px; border: 1px solid var(--soft-border); border-radius: var(--radius-md); }
+.goal-list li > :first-child { flex: 1 1 220px; text-align: left; }
+.goal-list small { display: block; color: var(--muted); }
+.goal-list input { width: 5.5em; padding: 6px; background: var(--night); color: var(--text); border: 1px solid var(--soft-border); border-radius: var(--radius-sm); }
+.goal-list li.done { opacity: 0.6; }
+.goal-list b { color: var(--gold); min-width: 7em; }

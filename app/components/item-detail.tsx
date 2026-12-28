@@ -6,7 +6,7 @@ import {
 } from "@/data/catalog";
 import { forgeDataVersion, forgeIdol } from "@/data/forge-idols";
 
-export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem }: { itemId: string; detailRef: Ref<HTMLElement>; onBackToResults: () => void; onSelectItem: (itemId: string) => void }) {
+export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, listLevel, onAddGoal }: { listLevel?: number; onAddGoal: (level: number) => void; itemId: string; detailRef: Ref<HTMLElement>; onBackToResults: () => void; onSelectItem: (itemId: string) => void }) {
   const selected = byId(items, itemId)!;
   const selectedBiome = byId(biomes, selected.stageBiomeId)!;
   const theme = { "--biome-accent": selectedBiome.theme.accent, "--biome-surface": selectedBiome.theme.surface } as CSSProperties;
@@ -31,7 +31,7 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem }:
       {(recipe.outputAmount ?? 1) > 1 && <p className="field-output">Produce <strong>×{recipe.outputAmount}</strong></p>}
       {recipe.craft.materials.map((cost) => <Ingredient key={ingredientKey(cost)} cost={cost} onSelectItem={onSelectItem} />)}
     </section>
-    <GoalPlanSection key={selected.id} itemId={selected.id} />
+    <GoalPlanSection key={selected.id} itemId={selected.id} listLevel={listLevel} onAddGoal={onAddGoal} />
     {idol && <section className="field-block" aria-label="Forja del Potencial">
       <div className="field-block-title"><h3>Forja del Potencial</h3><span>Montaña</span></div>
       <p className="field-output"><strong>×1 {idol.nameEs}</strong> ({idol.nameEn}) por intento, sin otros materiales.</p>
@@ -52,7 +52,7 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem }:
   </aside>;
 }
 
-function GoalPlanSection({ itemId }: { itemId: string }) {
+function GoalPlanSection({ itemId, listLevel, onAddGoal }: { itemId: string; listLevel?: number; onAddGoal: (level: number) => void }) {
   const recipe = recipes.find((entry) => entry.itemId === itemId)!;
   const [targetLevel, setTargetLevel] = useState(1);
   const goalPlan = buildGoalPlan(itemId, targetLevel);
@@ -60,6 +60,7 @@ function GoalPlanSection({ itemId }: { itemId: string }) {
   const levels = [1, ...recipe.upgrades.map((upgrade) => upgrade.targetLevel)];
   return <details className="field-block field-plan field-disclosure" open><summary>Plan de objetivo <span>Materias primas</span></summary>
     {levels.length > 1 && <label className="field-goal-level"><span>OBJETIVO</span><select aria-label="Nivel objetivo" value={targetLevel} onChange={(event) => setTargetLevel(Number(event.target.value))}>{levels.map((level) => <option key={level} value={level}>{level === 1 ? "Sólo fabricar · Nivel 1" : level === levels.at(-1) ? `Hasta nivel máximo · ${level}` : `Hasta nivel ${level}`}</option>)}</select></label>}
+    <button className="field-related-link" onClick={() => onAddGoal(targetLevel)}>{listLevel === undefined ? "＋ Agregar a mi lista" : listLevel === targetLevel ? "✓ En mi lista" : `Actualizar en mi lista (nivel ${targetLevel})`}</button>
     <div className="field-tags" aria-label="Estaciones necesarias">{goalPlan.stationIds.map((stationId) => <span key={stationId}>⚒ {byId(stations, stationId)?.name.es}</span>)}</div><div className="field-tags" aria-label="Biomas de recolección">{collectionBiomes.map((biome) => <span key={biome.id}>⌖ {biome.name.es}</span>)}</div>
     {goalPlan.materials.map((cost) => <Cost key={cost.materialId} materialId={cost.materialId} amount={cost.amount} />)}
   </details>;
