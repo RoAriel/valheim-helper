@@ -145,7 +145,7 @@ test("agrupa estaciones, extensiones y procesadores bajo un filtro funcional", (
   assert.ok(!progression.some((item) => item.id === "dragon_bed"));
 });
 
-test("incluye el bloque completo de progresión normal de Praderas", () => {
+test("incluye el bloque completo de progresión normal de Meadows", () => {
   const meadowsItems = catalog.items.filter((item) => item.stageBiomeId === "meadows");
   assert.equal(meadowsItems.length, 72);
   for (const itemId of ["antler_pickaxe", "leather_tunic", "beehive", "raft", "thatch_roof_45", "stakewall"]) {

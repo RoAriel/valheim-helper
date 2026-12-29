@@ -9,7 +9,7 @@ test("el catálogo se adapta a los tamaños de referencia", async ({ page }, tes
 
   if (testInfo.project.name === "mobile-390") {
     await expect(page.locator(".field-biome-list")).toBeVisible();
-    await expect(page.getByRole("button", { name: "Praderas", exact: true })).toBeVisible();
+    await expect(page.getByRole("button", { name: "Meadows", exact: true })).toBeVisible();
     await expect(page.locator(".field-biome-list")).toHaveCSS("overflow-x", "auto");
   }
 
@@ -57,9 +57,9 @@ test("la búsqueda, filtros y estado vacío mantienen un detalle coherente", asy
 test("conserva la navegación en la URL y permite quitar filtros individualmente", async ({ page }) => {
   await page.goto("/?biome=mountains&category=Armas&subcategory=clubs&item=frostner");
   await expect(page.locator(".field-detail h2")).toContainText("Frostner");
-  await expect(page.locator(".field-biome-list button").filter({ hasText: "Montañas" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".field-biome-list button").filter({ hasText: "Mountains" })).toHaveAttribute("aria-pressed", "true");
   const activeFilters = page.getByLabel("Filtros activos");
-  await expect(activeFilters).toContainText("Montañas");
+  await expect(activeFilters).toContainText("Mountains");
   await expect(activeFilters).toContainText("Armas");
   await expect(activeFilters).toContainText("Mazas y martillos");
 
@@ -132,7 +132,7 @@ test("la ficha expone lotes, propiedades, acumulados y procedencia", async ({ pa
   await wood.locator("summary").click();
   await expect(wood).toContainText("Wood");
   await expect(wood).toContainText("Ramas y árboles");
-  await expect(wood).toContainText("Praderas");
+  await expect(wood).toContainText("Meadows");
 
   await search.fill("Maza de bronce");
   await page.locator(".field-item-list > button").first().click();

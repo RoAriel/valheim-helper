@@ -733,7 +733,7 @@
     },
     "icon": "🏹",
     "category": "Armas",
-    "description": "Un arco preciso y confiable para explorar el Bosque Negro y los Pantanos.",
+    "description": "Un arco preciso y confiable para explorar Black Forest y Swamp.",
     "stageBiomeId": "black_forest"
   },
   {
@@ -1217,7 +1217,7 @@
     },
     "icon": "🗡️",
     "category": "Armas",
-    "description": "Espada de hierro de la era de Pantanos.",
+    "description": "Espada de hierro de la era de Swamp.",
     "stageBiomeId": "swamp"
   },
   {
@@ -1316,7 +1316,7 @@
     },
     "icon": "🧴",
     "category": "Comida",
-    "description": "Lote de hidromiel fermentada para sobrevivir a Pantanos.",
+    "description": "Lote de hidromiel fermentada para sobrevivir a Swamp.",
     "stageBiomeId": "swamp"
   },
   {
@@ -1327,7 +1327,7 @@
     },
     "icon": "🧣",
     "category": "Defensa",
-    "description": "Capa cálida para resistir el frío de las Montañas.",
+    "description": "Capa cálida para resistir el frío de Mountains.",
     "stageBiomeId": "mountains"
   },
   {
@@ -1371,7 +1371,7 @@
     },
     "icon": "🛡️",
     "category": "Defensa",
-    "description": "Escudo de plata para el combate de Montañas.",
+    "description": "Escudo de plata para el combate de Mountains.",
     "stageBiomeId": "mountains"
   },
   {
@@ -1426,7 +1426,7 @@
     },
     "icon": "🥤",
     "category": "Comida",
-    "description": "Batido de lodo y bayas para explorar Pantanos.",
+    "description": "Batido de lodo y bayas para explorar Swamp.",
     "stageBiomeId": "swamp"
   },
   {
@@ -1525,7 +1525,7 @@
     },
     "icon": "🏹",
     "category": "Armas",
-    "description": "Arco de plata y guck para la exploración de Montañas.",
+    "description": "Arco de plata y guck para la exploración de Mountains.",
     "stageBiomeId": "mountains"
   },
   {
@@ -1602,7 +1602,7 @@
     },
     "icon": "🔥",
     "category": "Construcción",
-    "description": "Horno avanzado para pan y recetas de las Llanuras.",
+    "description": "Horno avanzado para pan y recetas de Plains.",
     "stageBiomeId": "mountains"
   },
   {
@@ -1613,7 +1613,7 @@
     },
     "icon": "🔨",
     "category": "Armas",
-    "description": "Mazo de dos manos para controlar grupos en Pantanos.",
+    "description": "Mazo de dos manos para controlar grupos en Swamp.",
     "stageBiomeId": "swamp"
   },
   {
@@ -1701,7 +1701,7 @@
     },
     "icon": "🪓",
     "category": "Herramientas",
-    "description": "Hacha avanzada de las Llanuras.",
+    "description": "Hacha avanzada de Plains.",
     "stageBiomeId": "plains"
   },
   {
@@ -1899,7 +1899,7 @@
     },
     "icon": "🪓",
     "category": "Armas",
-    "description": "Hacha de batalla avanzada de las Llanuras.",
+    "description": "Hacha de batalla avanzada de Plains.",
     "stageBiomeId": "plains"
   },
   {
@@ -1932,7 +1932,7 @@
     },
     "icon": "⚒️",
     "category": "Construcción",
-    "description": "Estación para equipo de las Tierras de Niebla.",
+    "description": "Estación para equipo de Mistlands.",
     "stageBiomeId": "mistlands"
   },
   {
@@ -2053,7 +2053,7 @@
     },
     "icon": "🥗",
     "category": "Comida",
-    "description": "Tres raciones de aguante con ingredientes de Niebla y Llanuras.",
+    "description": "Tres raciones de aguante con ingredientes de Niebla y Plains.",
     "stageBiomeId": "mistlands"
   },
   {
@@ -2174,7 +2174,7 @@
     },
     "icon": "🔨",
     "category": "Armas",
-    "description": "Mazo de área de las Tierras de Niebla.",
+    "description": "Mazo de área de Mistlands.",
     "stageBiomeId": "mistlands"
   },
   {
@@ -2317,7 +2317,7 @@
     },
     "icon": "🏹",
     "category": "Armas",
-    "description": "Arco de ceniza para Tierras Cenicientas.",
+    "description": "Arco de ceniza para Ashlands.",
     "stageBiomeId": "ashlands"
   },
   {
@@ -2350,7 +2350,7 @@
     },
     "icon": "⛵",
     "category": "Construcción",
-    "description": "Buque de gran capacidad para navegar hasta Tierras Cenicientas.",
+    "description": "Buque de gran capacidad para navegar hasta Ashlands.",
     "stageBiomeId": "ashlands"
   },
   {
@@ -2394,7 +2394,7 @@
     },
     "icon": "🥗",
     "category": "Comida",
-    "description": "Tres raciones de aguante de las Tierras Cenicientas.",
+    "description": "Tres raciones de aguante de Ashlands.",
     "stageBiomeId": "ashlands"
   },
   {
@@ -3142,7 +3142,7 @@
     },
     "icon": "🛏️",
     "category": "Construcción",
-    "description": "Cama resistente de Tierras Cenicientas que permite dormir y fijar la reaparición.",
+    "description": "Cama resistente de Ashlands que permite dormir y fijar la reaparición.",
     "stageBiomeId": "ashlands"
   },
   {
@@ -3258,7 +3258,7 @@
   {
     "id": "ashlands_gourmet_bowl",
     "name": {
-      "es": "Cuenco gourmet de las Tierras Cenicientas",
+      "es": "Cuenco gourmet de Ashlands",
       "en": "Ashlands Gourmet Bowl"
     },
     "icon": "🍲",
@@ -3280,7 +3280,7 @@
   {
     "id": "black_forest_buffet_platter",
     "name": {
-      "es": "Fuente de bufé del Bosque Negro",
+      "es": "Fuente de bufé de Black Forest",
       "en": "Black Forest Buffet Platter"
     },
     "icon": "🍲",
@@ -3467,7 +3467,7 @@
   {
     "id": "hearty_mountain_logger_s_stew",
     "name": {
-      "es": "Estofado sustancioso del leñador de Montañas",
+      "es": "Estofado sustancioso del leñador de Mountains",
       "en": "Hearty Mountain Logger's Stew"
     },
     "icon": "🍲",
@@ -3588,7 +3588,7 @@
   {
     "id": "plains_pie_picnic",
     "name": {
-      "es": "Pícnic de tartas de las Llanuras",
+      "es": "Pícnic de tartas de Plains",
       "en": "Plains Pie Picnic"
     },
     "icon": "🍲",
@@ -3885,7 +3885,7 @@
   {
     "id": "meadows_roasted_boar_feast",
     "name": {
-      "es": "Jabalí entero asado de las Praderas",
+      "es": "Jabalí entero asado de Meadows",
       "en": "Whole Roasted Meadow Boar"
     },
     "icon": "🍲",
@@ -4132,7 +4132,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4143,7 +4143,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4154,7 +4154,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4165,7 +4165,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4176,7 +4176,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4187,7 +4187,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4198,7 +4198,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4209,7 +4209,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4220,7 +4220,7 @@
     },
     "icon": "🛡️",
     "category": "Defensa",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4231,7 +4231,7 @@
     },
     "icon": "🛡️",
     "category": "Defensa",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4242,7 +4242,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4253,7 +4253,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4264,7 +4264,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4275,7 +4275,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4308,7 +4308,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4319,7 +4319,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4330,7 +4330,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4341,7 +4341,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4352,7 +4352,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4363,7 +4363,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4374,7 +4374,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4385,7 +4385,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4396,7 +4396,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4407,7 +4407,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4418,7 +4418,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4429,7 +4429,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4440,7 +4440,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4451,7 +4451,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4462,7 +4462,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4473,7 +4473,7 @@
     },
     "icon": "⚔️",
     "category": "Armas",
-    "description": "Equipo del Extremo Norte.",
+    "description": "Equipo de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4517,7 +4517,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4528,7 +4528,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4539,7 +4539,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4550,7 +4550,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4561,7 +4561,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4572,7 +4572,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4583,7 +4583,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4594,7 +4594,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4605,7 +4605,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4616,7 +4616,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4627,7 +4627,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4638,7 +4638,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Comida del Extremo Norte.",
+    "description": "Comida de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {
@@ -4682,7 +4682,7 @@
     },
     "icon": "🍲",
     "category": "Comida",
-    "description": "Banquete de 10 porciones; se habilita tras vencer al jefe del Extremo Norte.",
+    "description": "Banquete de 10 porciones; se habilita tras vencer al jefe de Deep North.",
     "stageBiomeId": "deep_north"
   },
   {

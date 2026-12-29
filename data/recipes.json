@@ -19410,7 +19410,7 @@
       "stationLevel": 1,
       "materials": [
         {
-          "materialId": "finewood",
+          "materialId": "fine_wood",
           "amount": 5
         },
         {
@@ -19569,11 +19569,11 @@
           "amount": 5
         },
         {
-          "materialId": "finewood",
+          "materialId": "fine_wood",
           "amount": 3
         },
         {
-          "materialId": "corewood",
+          "materialId": "core_wood",
           "amount": 2
         }
       ]
@@ -19588,11 +19588,11 @@
             "amount": 1
           },
           {
-            "materialId": "finewood",
+            "materialId": "fine_wood",
             "amount": 10
           },
           {
-            "materialId": "corewood",
+            "materialId": "core_wood",
             "amount": 2
           }
         ]
@@ -19606,11 +19606,11 @@
             "amount": 2
           },
           {
-            "materialId": "finewood",
+            "materialId": "fine_wood",
             "amount": 20
           },
           {
-            "materialId": "corewood",
+            "materialId": "core_wood",
             "amount": 4
           }
         ]
@@ -19624,11 +19624,11 @@
             "amount": 3
           },
           {
-            "materialId": "finewood",
+            "materialId": "fine_wood",
             "amount": 30
           },
           {
-            "materialId": "corewood",
+            "materialId": "core_wood",
             "amount": 6
           }
         ]
@@ -19644,7 +19644,7 @@
       "stationLevel": 1,
       "materials": [
         {
-          "materialId": "corewood",
+          "materialId": "core_wood",
           "amount": 5
         },
         {
@@ -19743,7 +19743,7 @@
           "amount": 6
         },
         {
-          "materialId": "corewood",
+          "materialId": "core_wood",
           "amount": 4
         }
       ]
@@ -19834,7 +19834,7 @@
       "stationLevel": 1,
       "materials": [
         {
-          "materialId": "finewood",
+          "materialId": "fine_wood",
           "amount": 5
         },
         {

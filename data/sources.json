@@ -294,7 +294,7 @@
     "biomeIds": [
       "swamp"
     ],
-    "requirement": "Llave de los Pantanos"
+    "requirement": "Llave de Swamp"
   },
   {
     "id": "ancient_trees",
@@ -330,7 +330,7 @@
   {
     "id": "swamp_thistle",
     "name": {
-      "es": "Suelo de Pantanos",
+      "es": "Suelo de Swamp",
       "en": "Swamp floor"
     },
     "biomeIds": [
@@ -372,7 +372,7 @@
   {
     "id": "meadows_dandelions",
     "name": {
-      "es": "Suelo de Praderas",
+      "es": "Suelo de Meadows",
       "en": "Meadows floor"
     },
     "biomeIds": [
@@ -526,7 +526,7 @@
     "biomeIds": [
       "mountains"
     ],
-    "requirement": "Derrotar al jefe de Montañas"
+    "requirement": "Derrotar al jefe de Mountains"
   },
   {
     "id": "draugr_elite",
@@ -741,7 +741,7 @@
   {
     "id": "mistlands_plants",
     "name": {
-      "es": "Vegetación de las Tierras de Niebla",
+      "es": "Vegetación de Mistlands",
       "en": "Mistlands plants"
     },
     "biomeIds": [
@@ -778,7 +778,7 @@
     "biomeIds": [
       "mistlands"
     ],
-    "requirement": "Derrotar al jefe de Tierras de Niebla"
+    "requirement": "Derrotar al jefe de Mistlands"
   },
   {
     "id": "black_forge_production",
@@ -794,7 +794,7 @@
   {
     "id": "ashlands_trees",
     "name": {
-      "es": "Árboles de Tierras Cenicientas",
+      "es": "Árboles de Ashlands",
       "en": "Ashlands trees"
     },
     "biomeIds": [
@@ -856,7 +856,7 @@
   {
     "id": "ashlands_plants",
     "name": {
-      "es": "Vegetación de Tierras Cenicientas",
+      "es": "Vegetación de Ashlands",
       "en": "Ashlands plants"
     },
     "biomeIds": [
@@ -1013,7 +1013,7 @@
   {
     "id": "ashlands_ground",
     "name": {
-      "es": "Suelo y ruinas de Tierras Cenicientas",
+      "es": "Suelo y ruinas de Ashlands",
       "en": "Ashlands terrain and ruins"
     },
     "biomeIds": [
@@ -1054,7 +1054,7 @@
   {
     "id": "mountain_caves",
     "name": {
-      "es": "Cuevas de las Montañas",
+      "es": "Cuevas de Mountains",
       "en": "Mountain caves"
     },
     "biomeIds": [
@@ -1161,7 +1161,7 @@
   {
     "id": "dn_weapon_mould",
     "name": {
-      "es": "Aldeas abandonadas, Mörkhalla y túneles del Extremo Norte",
+      "es": "Aldeas abandonadas, Mörkhalla y túneles del Deep North",
       "en": "Weapon Mould"
     },
     "biomeIds": [
@@ -1171,7 +1171,7 @@
   {
     "id": "dn_timber",
     "name": {
-      "es": "Árboles del Extremo Norte",
+      "es": "Árboles del Deep North",
       "en": "Timber"
     },
     "biomeIds": [
@@ -1181,7 +1181,7 @@
   {
     "id": "dn_north",
     "name": {
-      "es": "Extremo Norte (ubicación exacta sin verificar)",
+      "es": "Deep North (ubicación exacta sin verificar)",
       "en": "North"
     },
     "biomeIds": [
@@ -1201,7 +1201,7 @@
   {
     "id": "dn_moose",
     "name": {
-      "es": "Alces del Extremo Norte",
+      "es": "Alces del Deep North",
       "en": "Moose"
     },
     "biomeIds": [
@@ -1261,7 +1261,7 @@
   {
     "id": "dn_food_moose_meat",
     "name": {
-      "es": "Alces del Extremo Norte",
+      "es": "Alces del Deep North",
       "en": "Moose Meat source"
     },
     "biomeIds": [
@@ -1281,7 +1281,7 @@
   {
     "id": "dn_food_oats",
     "name": {
-      "es": "Extremo Norte (cultivo)",
+      "es": "Deep North (cultivo)",
       "en": "Oats source"
     },
     "biomeIds": [
@@ -1291,7 +1291,7 @@
   {
     "id": "dn_food_kale",
     "name": {
-      "es": "Cultivo en huertas del Extremo Norte",
+      "es": "Cultivo en huertas del Deep North",
       "en": "Kale source"
     },
     "biomeIds": [
@@ -1311,7 +1311,7 @@
   {
     "id": "dn_food_lingonberries",
     "name": {
-      "es": "Recolección en el Extremo Norte",
+      "es": "Recolección en el Deep North",
       "en": "Lingonberries source"
     },
     "biomeIds": [
@@ -1339,330 +1339,330 @@
     ]
   },
   {
-    "id": "dn_rest_long_claws",
+    "id": "origin_frozen_branch",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Long Claws source"
+      "es": "Deep North (verificar)",
+      "en": "Deep North (verificar)"
     },
     "biomeIds": [
       "deep_north"
     ]
   },
   {
-    "id": "dn_rest_crown_jewel",
+    "id": "origin_ice",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Crown Jewel source"
+      "es": "Bloques de hielo de Deep North",
+      "en": "Bloques de hielo de Deep North"
     },
     "biomeIds": [
       "deep_north"
     ]
   },
   {
-    "id": "dn_rest_sealbreaker_fragment",
+    "id": "origin_long_claws",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Sealbreaker Fragment source"
+      "es": "Criaturas de Deep North (verificar)",
+      "en": "Criaturas de Deep North (verificar)"
     },
     "biomeIds": [
       "deep_north"
     ]
   },
   {
-    "id": "dn_rest_embers",
+    "id": "origin_crown_jewel",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Embers source"
+      "es": "Deep North (verificar)",
+      "en": "Deep North (verificar)"
     },
     "biomeIds": [
       "deep_north"
     ]
   },
   {
-    "id": "dn_rest_frostcore",
+    "id": "origin_sealbreaker_fragment",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Frostcore source"
-    },
-    "biomeIds": [
-      "deep_north"
-    ]
-  },
-  {
-    "id": "src_pend_bear_meat",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Bear Meat source"
-    },
-    "biomeIds": [
-      "black_forest"
-    ]
-  },
-  {
-    "id": "src_pend_chicken_meat",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Chicken Meat source"
+      "es": "Pedestales en Infested Mines",
+      "en": "Pedestales en Infested Mines"
     },
     "biomeIds": [
       "mistlands"
     ]
   },
   {
-    "id": "src_pend_bonemaw_meat",
+    "id": "origin_embers",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Bonemaw Meat source"
+      "es": "Deep North (verificar)",
+      "en": "Deep North (verificar)"
     },
     "biomeIds": [
-      "ashlands"
+      "deep_north"
     ]
   },
   {
-    "id": "src_pend_volture_egg",
+    "id": "origin_frostcore",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Volture Egg source"
+      "es": "Deep North (verificar)",
+      "en": "Deep North (verificar)"
     },
     "biomeIds": [
-      "ashlands"
+      "deep_north"
     ]
   },
   {
-    "id": "src_pend_bell_fragment",
+    "id": "origin_bear_meat",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Bell Fragment source"
-    },
-    "biomeIds": [
-      "mountains"
-    ]
-  },
-  {
-    "id": "src_pend_lox_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Lox Trophy source"
-    },
-    "biomeIds": [
-      "plains"
-    ]
-  },
-  {
-    "id": "src_pend_morgen_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Morgen Trophy source"
-    },
-    "biomeIds": [
-      "ashlands"
-    ]
-  },
-  {
-    "id": "src_pend_bear_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Bear Trophy source"
+      "es": "Osos",
+      "en": "Osos"
     },
     "biomeIds": [
       "black_forest"
     ]
   },
   {
-    "id": "src_pend_ruby",
+    "id": "origin_chicken_meat",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Ruby source"
-    },
-    "biomeIds": [
-      "black_forest"
-    ]
-  },
-  {
-    "id": "src_pend_fenring_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Fenring Trophy source"
-    },
-    "biomeIds": [
-      "mountains"
-    ]
-  },
-  {
-    "id": "src_pend_stone_golem_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Stone Golem Trophy source"
-    },
-    "biomeIds": [
-      "mountains"
-    ]
-  },
-  {
-    "id": "src_pend_fuling_berserker_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Fuling Berserker Trophy source"
-    },
-    "biomeIds": [
-      "plains"
-    ]
-  },
-  {
-    "id": "src_pend_fenris_claw",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Fenris Claw source"
-    },
-    "biomeIds": [
-      "mountains"
-    ]
-  },
-  {
-    "id": "src_pend_ancient_seed",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Ancient Seed source"
-    },
-    "biomeIds": [
-      "black_forest"
-    ]
-  },
-  {
-    "id": "src_pend_greydwarf_shaman_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Greydwarf Shaman Trophy source"
-    },
-    "biomeIds": [
-      "black_forest"
-    ]
-  },
-  {
-    "id": "src_pend_warrior_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Warrior Trophy source"
-    },
-    "biomeIds": [
-      "ashlands"
-    ]
-  },
-  {
-    "id": "src_pend_leech_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Leech Trophy source"
-    },
-    "biomeIds": [
-      "swamp"
-    ]
-  },
-  {
-    "id": "src_pend_fallen_valkyrie_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Fallen Valkyrie Trophy source"
-    },
-    "biomeIds": [
-      "ashlands"
-    ]
-  },
-  {
-    "id": "src_pend_withered_bone",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Withered Bone source"
-    },
-    "biomeIds": [
-      "swamp"
-    ]
-  },
-  {
-    "id": "src_pend_surtling_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Surtling Trophy source"
-    },
-    "biomeIds": [
-      "swamp"
-    ]
-  },
-  {
-    "id": "src_pend_gjall_trophy",
-    "name": {
-      "es": "Origen sin verificar",
-      "en": "Gjall Trophy source"
+      "es": "Gallinas criadas a partir de huevos",
+      "en": "Gallinas criadas a partir de huevos"
     },
     "biomeIds": [
       "mistlands"
     ]
   },
   {
-    "id": "src_pend_seeker_trophy",
+    "id": "origin_bonemaw_meat",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Seeker Trophy source"
+      "es": "Bonemaw",
+      "en": "Bonemaw"
     },
     "biomeIds": [
-      "mistlands"
+      "ashlands"
     ]
   },
   {
-    "id": "src_pend_scythe_handle",
+    "id": "origin_volture_egg",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Scythe Handle source"
+      "es": "Nidos de Volture",
+      "en": "Nidos de Volture"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "origin_bell_fragment",
+    "name": {
+      "es": "Verificar en el juego",
+      "en": "Verificar en el juego"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "origin_lox_trophy",
+    "name": {
+      "es": "Lox",
+      "en": "Lox"
     },
     "biomeIds": [
       "plains"
     ]
   },
   {
-    "id": "src_pend_abomination_trophy",
+    "id": "origin_morgen_trophy",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Abomination Trophy source"
+      "es": "Morgen",
+      "en": "Morgen"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "origin_bear_trophy",
+    "name": {
+      "es": "Osos",
+      "en": "Osos"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "origin_ruby",
+    "name": {
+      "es": "Cofres y cámaras de tesoro",
+      "en": "Cofres y cámaras de tesoro"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "origin_fenring_trophy",
+    "name": {
+      "es": "Fenring",
+      "en": "Fenring"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "origin_stone_golem_trophy",
+    "name": {
+      "es": "Stone Golem",
+      "en": "Stone Golem"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "origin_fuling_berserker_trophy",
+    "name": {
+      "es": "Fuling Berserker",
+      "en": "Fuling Berserker"
+    },
+    "biomeIds": [
+      "plains"
+    ]
+  },
+  {
+    "id": "origin_fenris_claw",
+    "name": {
+      "es": "Cuevas heladas",
+      "en": "Cuevas heladas"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "origin_ancient_seed",
+    "name": {
+      "es": "Nidos de Greydwarf y Greydwarf Brute",
+      "en": "Nidos de Greydwarf y Greydwarf Brute"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "origin_greydwarf_shaman_trophy",
+    "name": {
+      "es": "Greydwarf Shaman",
+      "en": "Greydwarf Shaman"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "origin_warrior_trophy",
+    "name": {
+      "es": "Charred Warrior (verificar)",
+      "en": "Charred Warrior (verificar)"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "origin_leech_trophy",
+    "name": {
+      "es": "Sanguijuelas",
+      "en": "Sanguijuelas"
     },
     "biomeIds": [
       "swamp"
     ]
   },
   {
-    "id": "src_pend_fuling_trophy",
+    "id": "origin_fallen_valkyrie_trophy",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Fuling Trophy source"
+      "es": "Fallen Valkyrie",
+      "en": "Fallen Valkyrie"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "origin_withered_bone",
+    "name": {
+      "es": "Sunken Crypts",
+      "en": "Sunken Crypts"
+    },
+    "biomeIds": [
+      "swamp"
+    ]
+  },
+  {
+    "id": "origin_surtling_trophy",
+    "name": {
+      "es": "Surtlings",
+      "en": "Surtlings"
+    },
+    "biomeIds": [
+      "swamp"
+    ]
+  },
+  {
+    "id": "origin_gjall_trophy",
+    "name": {
+      "es": "Gjall",
+      "en": "Gjall"
+    },
+    "biomeIds": [
+      "mistlands"
+    ]
+  },
+  {
+    "id": "origin_seeker_trophy",
+    "name": {
+      "es": "Seekers",
+      "en": "Seekers"
+    },
+    "biomeIds": [
+      "mistlands"
+    ]
+  },
+  {
+    "id": "origin_scythe_handle",
+    "name": {
+      "es": "Verificar en el juego",
+      "en": "Verificar en el juego"
     },
     "biomeIds": [
       "plains"
     ]
   },
   {
-    "id": "src_pend_finewood",
+    "id": "origin_abomination_trophy",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Finewood source"
+      "es": "Abomination",
+      "en": "Abomination"
     },
     "biomeIds": [
-      "meadows"
+      "swamp"
     ]
   },
   {
-    "id": "src_pend_corewood",
+    "id": "origin_fuling_trophy",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Corewood source"
+      "es": "Fulings",
+      "en": "Fulings"
     },
     "biomeIds": [
-      "meadows"
+      "plains"
     ]
   },
   {
-    "id": "src_pend_thunder_stone",
+    "id": "origin_thunder_stone",
     "name": {
-      "es": "Origen sin verificar",
-      "en": "Thunder Stone source"
+      "es": "Comerciante Haldor",
+      "en": "Comerciante Haldor"
     },
     "biomeIds": [
       "black_forest"
