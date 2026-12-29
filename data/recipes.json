@@ -17922,5 +17922,370 @@
       ]
     },
     "upgrades": []
+  },
+  {
+    "itemId": "bloodgold_arrow",
+    "stationId": "black_forge",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 1
+        },
+        {
+          "materialId": "feathers",
+          "amount": 2
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 8
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "bloodgold_bolt",
+    "stationId": "black_forge",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 1
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 8
+        },
+        {
+          "materialId": "feathers",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "bloodgold_missile",
+    "stationId": "artisan_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "timberwood",
+          "amount": 10
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "bloodgold_payload",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "ice",
+          "amount": 2
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 2
+        },
+        {
+          "materialId": "proustite_powder",
+          "amount": 3
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "neckstabber",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        },
+        {
+          "materialId": "long_claws",
+          "amount": 5
+        },
+        {
+          "materialId": "moose_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "witch_crown",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 5
+        },
+        {
+          "materialId": "hexen_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "moose_saddle",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 2,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 4
+        },
+        {
+          "materialId": "seal_pelt",
+          "amount": 5
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 5
+        },
+        {
+          "materialId": "linen_thread",
+          "amount": 15
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "crown_of_valheim",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 4,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        },
+        {
+          "materialId": "crown_jewel",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "sealbreaker",
+    "stationId": "galdr_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "sealbreaker_fragment",
+          "amount": 9
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "ember_charge",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "seal_pelt",
+          "amount": 2
+        },
+        {
+          "materialId": "embers",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "smith_s_aprons",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 8
+        },
+        {
+          "materialId": "moose_hide",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "smoker",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bloodgold",
+          "amount": 5
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 6
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "standing_loom",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "timberwood",
+          "amount": 5
+        },
+        {
+          "materialId": "nornathread",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "frost_foundry",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "iron",
+          "amount": 15
+        },
+        {
+          "materialId": "stone",
+          "amount": 20
+        },
+        {
+          "materialId": "frostcore",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "frigid_kiln",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "stone",
+          "amount": 20
+        },
+        {
+          "materialId": "frostcore",
+          "amount": 10
+        },
+        {
+          "materialId": "ice",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "timberwood_gate",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "timberwood",
+          "amount": 24
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "timberwood_drawbridge",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "flametal",
+          "amount": 2
+        },
+        {
+          "materialId": "bloodgold",
+          "amount": 2
+        },
+        {
+          "materialId": "timberwood",
+          "amount": 24
+        }
+      ]
+    },
+    "upgrades": []
   }
 ]

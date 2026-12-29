@@ -41,7 +41,7 @@ test("la búsqueda, filtros y estado vacío mantienen un detalle coherente", asy
 
   await page.getByRole("button", { name: "Limpiar filtros" }).last().click();
   await expect(search).toHaveValue("");
-  await expect(page.getByText("426 objetos")).toBeVisible();
+  await expect(page.getByText("443 objetos")).toBeVisible();
 
   await page.getByRole("button", { name: "Comida", exact: true }).click();
   await expect(page.getByRole("group", { name: "Filtrar Comida" })).toBeVisible();

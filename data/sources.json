@@ -1337,5 +1337,55 @@
     "biomeIds": [
       "deep_north"
     ]
+  },
+  {
+    "id": "dn_rest_long_claws",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Long Claws source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_rest_crown_jewel",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Crown Jewel source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_rest_sealbreaker_fragment",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Sealbreaker Fragment source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_rest_embers",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Embers source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "dn_rest_frostcore",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Frostcore source"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
   }
 ]

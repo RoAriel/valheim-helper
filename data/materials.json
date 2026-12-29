@@ -2836,5 +2836,60 @@
     "sourceIds": [
       "dn_food_seasoning_of_the_gourd"
     ]
+  },
+  {
+    "id": "long_claws",
+    "name": {
+      "es": "Garras largas",
+      "en": "Long Claws"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_rest_long_claws"
+    ]
+  },
+  {
+    "id": "crown_jewel",
+    "name": {
+      "es": "Joya de la corona",
+      "en": "Crown Jewel"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_rest_crown_jewel"
+    ]
+  },
+  {
+    "id": "sealbreaker_fragment",
+    "name": {
+      "es": "Fragmento de rompesellos",
+      "en": "Sealbreaker Fragment"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_rest_sealbreaker_fragment"
+    ]
+  },
+  {
+    "id": "embers",
+    "name": {
+      "es": "Brasas",
+      "en": "Embers"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_rest_embers"
+    ]
+  },
+  {
+    "id": "frostcore",
+    "name": {
+      "es": "Núcleo de escarcha",
+      "en": "Frostcore"
+    },
+    "icon": "◈",
+    "sourceIds": [
+      "dn_rest_frostcore"
+    ]
   }
 ]

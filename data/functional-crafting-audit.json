@@ -160,14 +160,17 @@
     },
     {
       "biomeId": "deep_north",
-      "expectedRecipeCount": 70,
+      "expectedRecipeCount": 87,
       "requiredItemIds": [
         "nord_sword",
         "spirit_caller",
         "breastplate_of_the_protector",
         "seal_meat_soup",
         "oatmeal",
-        "northern_morning_fare"
+        "northern_morning_fare",
+        "bloodgold_arrow",
+        "bloodgold_bolt",
+        "bloodgold_missile"
       ]
     }
   ]

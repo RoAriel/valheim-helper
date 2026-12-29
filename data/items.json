@@ -4684,5 +4684,192 @@
     "category": "Comida",
     "description": "Banquete de 10 porciones; se habilita tras vencer al jefe del Extremo Norte.",
     "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "bloodgold_arrow",
+    "name": {
+      "es": "Flecha de oro de sangre",
+      "en": "Bloodgold Arrow"
+    },
+    "icon": "⚒️",
+    "category": "Armas",
+    "description": "Novedad de la 1.0.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "bloodgold_bolt",
+    "name": {
+      "es": "Virote de oro de sangre",
+      "en": "Bloodgold Bolt"
+    },
+    "icon": "⚒️",
+    "category": "Armas",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "bloodgold_missile",
+    "name": {
+      "es": "Proyectil de oro de sangre",
+      "en": "Bloodgold Missile"
+    },
+    "icon": "⚒️",
+    "category": "Armas",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "bloodgold_payload",
+    "name": {
+      "es": "Carga de oro de sangre",
+      "en": "Bloodgold Payload"
+    },
+    "icon": "⚒️",
+    "category": "Armas",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "neckstabber",
+    "name": {
+      "es": "Apuñalacuellos (abalorio)",
+      "en": "Neckstabber"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Novedad de la 1.0.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "witch_crown",
+    "name": {
+      "es": "Corona de bruja (abalorio)",
+      "en": "Witch Crown"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Novedad de la 1.0.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "moose_saddle",
+    "name": {
+      "es": "Montura de alce",
+      "en": "Moose Saddle"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Novedad de la 1.0.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "crown_of_valheim",
+    "name": {
+      "es": "Corona de Valheim",
+      "en": "Crown of Valheim"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Novedad de la 1.0.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "sealbreaker",
+    "name": {
+      "es": "Rompesellos",
+      "en": "Sealbreaker"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "ember_charge",
+    "name": {
+      "es": "Carga de brasas",
+      "en": "Ember Charge"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "smith_s_aprons",
+    "name": {
+      "es": "Delantales de herrero",
+      "en": "Smith's Aprons"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "smoker",
+    "name": {
+      "es": "Ahumadero",
+      "en": "Smoker"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "standing_loom",
+    "name": {
+      "es": "Telar vertical",
+      "en": "Standing Loom"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frost_foundry",
+    "name": {
+      "es": "Fundición de escarcha",
+      "en": "Frost Foundry"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "frigid_kiln",
+    "name": {
+      "es": "Horno gélido",
+      "en": "Frigid Kiln"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "timberwood_gate",
+    "name": {
+      "es": "Portón de madera maciza",
+      "en": "Timberwood Gate"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "timberwood_drawbridge",
+    "name": {
+      "es": "Puente levadizo de madera maciza",
+      "en": "Timberwood Drawbridge"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
+    "stageBiomeId": "deep_north"
   }
 ]

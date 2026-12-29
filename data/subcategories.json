@@ -120,7 +120,11 @@
       "blob_bomb_lava",
       "basalt_bomb",
       "smoke_bomb",
-      "explosive_payload"
+      "explosive_payload",
+      "bloodgold_arrow",
+      "bloodgold_bolt",
+      "bloodgold_missile",
+      "bloodgold_payload"
     ]
   },
   {
