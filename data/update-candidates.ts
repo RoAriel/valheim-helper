@@ -75,7 +75,7 @@ export function validateUpdateCandidates(value: UpdateCandidates = updateCandida
   const errors: string[] = [];
   if (value.schemaVersion !== 1) errors.push("Versión de candidatos no soportada");
   if (value.catalogVersion !== manifestData.catalogVersion) errors.push("Los candidatos no corresponden al catálogo instalado");
-  if (value.gameVersion !== manifestData.gameVersion) errors.push("Los candidatos no corresponden a la versión de Valheim instalada");
+  if (value.gameVersion !== manifestData.auditedGameVersion) errors.push("Los candidatos no corresponden a la versión de Valheim instalada");
   const ids = new Set<string>();
   for (const candidate of value.candidates) {
     if (ids.has(candidate.id)) errors.push(`Candidato duplicado: ${candidate.id}`);

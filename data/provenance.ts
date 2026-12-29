@@ -19,7 +19,7 @@ export function validateProvenance(value: Provenance = provenance) {
   const errors: string[] = [];
   if (value.schemaVersion !== 1) errors.push("Versión de contrato de procedencia no soportada");
   if (value.catalogVersion !== manifestData.catalogVersion) errors.push("La procedencia no coincide con la versión del catálogo");
-  if (value.gameVersion !== manifestData.gameVersion) errors.push("La procedencia no coincide con la versión de Valheim");
+  if (value.gameVersion !== manifestData.auditedGameVersion) errors.push("La procedencia no coincide con la versión de Valheim");
 
   const sourceIds = new Set<string>();
   for (const source of value.sources) {

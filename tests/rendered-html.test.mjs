@@ -9,7 +9,7 @@ test("renderiza el catálogo ampliado de Valheim Helper", async () => {
   try {
     const { default: Workbench } = await server.ssrLoadModule("/app/workbench.tsx");
     const html = renderToString(createElement(Workbench));
-    for (const pattern of [/Mantenimiento/, /Valheim <!-- -->0\.221\.12/, /Buscar por objeto o nombre en inglés/,
+    for (const pattern of [/Mantenimiento/, /Valheim <!-- -->1\.0\.7/, /Buscar por objeto o nombre en inglés/,
       /Progresión por bioma/, /443<!-- --> objetos/, /Hacha de sílex/]) assert.match(html, pattern);
   } finally {
     await server.close();

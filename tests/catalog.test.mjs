@@ -17,7 +17,7 @@ test("acepta el catálogo piloto válido", () => {
 test("registra procedencia sin presentar la cobertura heredada como verificada", () => {
   assert.deepEqual(validateProvenance(), []);
   assert.equal(provenance.catalogVersion, manifest.catalogVersion);
-  assert.equal(provenance.gameVersion, manifest.gameVersion);
+  assert.equal(provenance.gameVersion, manifest.auditedGameVersion);
   assert.deepEqual(provenanceSummary(), { verified: 6, partially_verified: 1, legacy_unattributed: 1 });
 
   const invalid = structuredClone(provenance);
@@ -35,7 +35,7 @@ test("mantiene los candidatos editoriales separados y coherentes con el catálog
 });
 
 test("mantiene incorporados los 9 consumibles y 51 equipos aprobados", () => {
-  assert.equal(approvedIncorporations.gameVersion, manifest.gameVersion);
+  assert.equal(approvedIncorporations.gameVersion, manifest.auditedGameVersion);
   assert.equal(approvedIncorporations.catalogVersion, manifest.catalogVersion);
   assert.equal(approvedIncorporations.consumables.length, 9);
   assert.equal(approvedIncorporations.equipment.length, 51);
@@ -49,7 +49,7 @@ test("mantiene incorporados los 9 consumibles y 51 equipos aprobados", () => {
 });
 
 test("exige las recetas reconciliadas y documenta las excepciones de fuente", () => {
-  assert.equal(recipeReconciliation.gameVersion, manifest.gameVersion);
+  assert.equal(recipeReconciliation.gameVersion, manifest.auditedGameVersion);
   assert.equal(recipeReconciliation.catalogVersion, manifest.catalogVersion);
   assert.equal(recipeReconciliation.requiredCompleteItemIds.length, 35);
   for (const itemId of recipeReconciliation.requiredCompleteItemIds) {
@@ -263,7 +263,7 @@ test("rechaza dependencias circulares entre materiales", () => {
 });
 
 test("mantiene la cobertura auditada de objetos funcionales fabricables", () => {
-  assert.equal(manifest.gameVersion, audit.gameVersion);
+  assert.equal(manifest.auditedGameVersion, audit.gameVersion);
   assert.equal(catalog.recipes.length, catalog.items.length, "cada objeto visible debe tener una receta");
 
   const auditedBiomeIds = new Set(audit.biomes.map((biome) => biome.biomeId));

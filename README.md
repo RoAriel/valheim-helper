@@ -8,7 +8,7 @@ Aplicación de consulta para saber qué se necesita para fabricar y mejorar obje
 
 - Versión de la aplicación: `1.2.0`.
 - Versión del catálogo de datos: `0.1.25`.
-- Versión de referencia de Valheim: `0.221.12`.
+- Datos de referencia de Valheim: `1.0.7` (catálogo 1.0 parcial; auditoría completa solo hasta `0.221.12`).
 - Interfaz en español.
 - Nombres de entidades en español e inglés.
 - Catálogo funcional de los biomas jugables actuales, con equipo, estaciones, comida, transporte y construcciones no decorativas.
