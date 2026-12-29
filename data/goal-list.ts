@@ -43,8 +43,13 @@ export function summarizeList({ goals, owned }: GoalList) {
     const material = materials.find((entry) => entry.id === materialId)!;
     const from = sources.filter((source) => material.sourceIds.includes(source.id));
     const have = owned[materialId] ?? 0;
-    return { materialId, material, amount, have, missing: Math.max(0, amount - have), from };
+    const biome = biomes.find((entry) => from.some((source) => source.biomeIds.includes(entry.id)));
+    return { materialId, material, amount, have, missing: Math.max(0, amount - have), from, biome: biome?.name.es ?? "Otros" };
   }).sort((a, b) => Number(a.missing === 0) - Number(b.missing === 0) || a.material.name.es.localeCompare(b.material.name.es, "es"));
   const biomeNames = biomes.filter((biome) => rows.some((row) => row.missing > 0 && row.from.some((source) => source.biomeIds.includes(biome.id)))).map((biome) => biome.name.es);
-  return { rows, stations: Array.from(stations, ([id, level]) => ({ id, level })), biomeNames };
+  // Ruta de recolección: cada material en el primer bioma donde aparece, en orden de progresión.
+  const route = [...biomes.map((biome) => biome.name.es), "Otros"]
+    .map((name) => ({ name, rows: rows.filter((row) => row.biome === name) }))
+    .filter((group) => group.rows.length);
+  return { rows, route, stations: Array.from(stations, ([id, level]) => ({ id, level })), biomeNames };
 }

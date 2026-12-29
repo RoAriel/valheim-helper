@@ -1,27 +1,48 @@
 import { byId, items, stations } from "@/data/catalog";
-import { summarizeList, type GoalList } from "@/data/goal-list";
+import { summarizeList, type Goal, type GoalList } from "@/data/goal-list";
 
-export function GoalListView({ list, onChange, onOpenItem }: { list: GoalList; onChange: (list: GoalList) => void; onOpenItem: (itemId: string) => void }) {
-  const { rows, stations: needed, biomeNames } = summarizeList(list);
-  if (!list.goals.length) return <div className="goal-list"><h2>Mi lista</h2><p>Todavía no agregaste objetivos. Abrí una ficha del catálogo y usá «Agregar a mi lista».</p></div>;
+type Props = { list: GoalList; onChange: (list: GoalList) => void; onOpenItem: (itemId: string) => void };
+const whole = (value: string, min: number) => Math.max(min, Math.floor(Number(value)) || 0);
+
+export function GoalListView({ list, onChange, onOpenItem }: Props) {
+  if (!list.goals.length) return <div className="goal-list goal-empty"><h2>Tu lista está vacía</h2><p>Abrí una ficha del catálogo y tocá «Agregar a mi lista». Acá vas a ver qué juntar y dónde.</p></div>;
+
+  const { rows, route, stations: needed } = summarizeList(list);
+  const complete = rows.filter((row) => !row.missing).length;
+  const setOwned = (id: string, amount: number) => onChange({ ...list, owned: { ...list.owned, [id]: amount } });
+  const setGoal = (itemId: string, change: Partial<Goal>) => onChange({ ...list, goals: list.goals.map((goal) => goal.itemId === itemId ? { ...goal, ...change } : goal) });
+
   return <div className="goal-list">
-    <h2>Mi lista</h2>
-    <ul>{list.goals.map((goal) => <li key={goal.itemId}>
-      <button className="field-related-link" onClick={() => onOpenItem(goal.itemId)}>{byId(items, goal.itemId)!.name.es}</button>
-      <span>Nivel {goal.level}</span>
-      <label>Veces <input type="number" min={1} value={goal.times} onChange={(event) => onChange({ ...list, goals: list.goals.map((entry) => entry.itemId === goal.itemId ? { ...entry, times: Math.max(1, Math.floor(Number(event.target.value)) || 1) } : entry) })} /></label>
-      <button aria-label={`Quitar ${byId(items, goal.itemId)!.name.es}`} onClick={() => onChange({ ...list, goals: list.goals.filter((entry) => entry.itemId !== goal.itemId) })}>Quitar</button>
-    </li>)}</ul>
-    <h3>Estaciones</h3>
-    <div className="field-tags">{needed.map((station) => <span key={station.id}>⚒ {byId(stations, station.id)?.name.es} · nivel {station.level}</span>)}</div>
-    <h3>Biomas a visitar</h3>
-    <div className="field-tags">{biomeNames.length ? biomeNames.map((name) => <span key={name}>{name}</span>) : <span>Ya tenés todo</span>}</div>
-    <h3>Materiales</h3>
-    <ul>{rows.map((row) => <li key={row.materialId} className={row.missing ? "" : "done"}>
-      <span><strong>{row.material.name.es}</strong><small>{row.from.map((source) => source.name.es).join(" · ")}</small></span>
-      <span>Necesito {row.amount}</span>
-      <label>Tengo <input type="number" min={0} aria-label={`Tengo ${row.material.name.es}`} value={row.have || ""} placeholder="0" onChange={(event) => onChange({ ...list, owned: { ...list.owned, [row.materialId]: Math.max(0, Math.floor(Number(event.target.value)) || 0) } })} /></label>
-      <b>{row.missing ? `Faltan ${row.missing}` : "✓ Completo"}</b>
-    </li>)}</ul>
+    <header className="goal-summary">
+      <h2>Mi lista</h2>
+      <p>{complete === rows.length ? "Tenés todo. A fabricar." : `${complete} de ${rows.length} materiales completos`}</p>
+      <progress value={complete} max={rows.length} aria-label="Materiales completos" />
+    </header>
+    <aside>
+      <h3>Objetivos</h3>
+      <ul>{list.goals.map((goal) => {
+        const item = byId(items, goal.itemId)!;
+        return <li key={goal.itemId} className="goal-card">
+          <span aria-hidden="true">{item.icon}</span>
+          <div><button className="goal-name" onClick={() => onOpenItem(goal.itemId)}>{item.name.es}</button><small>Nivel {goal.level}</small></div>
+          <label>Veces <input type="number" min={1} value={goal.times} onChange={(event) => setGoal(goal.itemId, { times: whole(event.target.value, 1) })} /></label>
+          <button className="goal-remove" aria-label={`Quitar ${item.name.es}`} onClick={() => onChange({ ...list, goals: list.goals.filter((entry) => entry.itemId !== goal.itemId) })}>✕</button>
+        </li>;
+      })}</ul>
+      <h3>Estaciones</h3>
+      <ul>{needed.map((station) => <li key={station.id} className="goal-station"><span>{byId(stations, station.id)?.name.es}</span><b>Nivel {station.level}</b></li>)}</ul>
+    </aside>
+    <section aria-label="Materiales por bioma">
+      {route.map((group) => <div key={group.name} className="goal-biome">
+        <h3>{group.name}<small>{group.rows.some((row) => row.missing) ? `${group.rows.filter((row) => row.missing).length} por juntar` : "Completo"}</small></h3>
+        <ul>{group.rows.map((row) => <li key={row.materialId} className={row.missing ? "goal-row" : "goal-row done"}>
+          <div><strong>{row.material.name.es}</strong><small>{row.from.map((source) => source.name.es).join(", ")}</small></div>
+          <label>Tengo <input type="number" min={0} aria-label={`Tengo ${row.material.name.es}`} value={row.have || ""} placeholder="0" onChange={(event) => setOwned(row.materialId, whole(event.target.value, 0))} /> de {row.amount}</label>
+          <button className="goal-check" aria-pressed={!row.missing} aria-label={`Marcar ${row.material.name.es} como completo`} onClick={() => setOwned(row.materialId, row.missing ? row.amount : 0)}>✓</button>
+          <b>{row.missing ? `Faltan ${row.missing}` : "Completo"}</b>
+          <progress value={Math.min(row.have, row.amount)} max={row.amount} aria-hidden="true" />
+        </li>)}</ul>
+      </div>)}
+    </section>
   </div>;
 }

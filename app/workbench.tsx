@@ -16,7 +16,8 @@ import { UpdateDialog } from "./components/update-dialog";
 import { MaintenanceWorkspace } from "./components/maintenance-workspace";
 import { ItemDetail } from "./components/item-detail";
 import { AppHeader, BiomeNavigation, ItemList } from "./components/catalog-navigation";
-import { CatalogFilters, catalogCategories } from "./components/catalog-filters";
+import { catalogCategories } from "./catalog-categories";
+import { CatalogFilters } from "./components/catalog-filters";
 
 type NavigationState = {
   biomeId: string;

@@ -1,7 +1,7 @@
+import { catalogCategories } from "../catalog-categories";
 import { biomes, byId, subcategories } from "@/data/catalog";
 import type { CatalogCategory, FoodFocus, InfrastructureFocus } from "@/data/catalog-filters";
 
-export const catalogCategories: CatalogCategory[] = ["Todos", "Armas", "Herramientas", "Construcción", "Comida", "Defensa"];
 
 type Props = {
   biomeId: string;
