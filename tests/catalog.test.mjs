@@ -28,9 +28,9 @@ test("registra procedencia sin presentar la cobertura heredada como verificada",
 test("mantiene los candidatos editoriales separados y coherentes con el catálogo", () => {
   assert.deepEqual(validateUpdateCandidates(), []);
   assert.equal(updateCandidates.candidates.length, 399);
-  assert.equal(updateCandidates.candidates.filter((entry) => entry.reviewStatus === "pending").length, 180);
-  assert.equal(updateCandidates.candidates.filter((entry) => entry.reviewStatus === "approved").length, 0);
-  assert.equal(updateCandidates.candidates.filter((entry) => entry.reviewStatus === "rejected").length, 19);
+  assert.equal(updateCandidates.candidates.filter((entry) => entry.reviewStatus === "pending").length, 0);
+  assert.equal(updateCandidates.candidates.filter((entry) => entry.reviewStatus === "approved").length, 68);
+  assert.equal(updateCandidates.candidates.filter((entry) => entry.reviewStatus === "rejected").length, 131);
   assert.ok(updateCandidates.candidates.every((entry) => entry.externalIds.length > 0));
 });
 
@@ -67,7 +67,8 @@ test("exige las recetas reconciliadas y documenta las excepciones de fuente", ()
 
 test("registra decisiones editoriales y las conserva al regenerar candidatos", async () => {
   const copy = structuredClone(updateCandidates);
-  const pending = copy.candidates.find((entry) => entry.reviewStatus === "pending");
+  const pending = copy.candidates.find((entry) => entry.reviewStatus === "approved");
+  if (pending) Object.assign(pending, { reviewStatus: "pending", reviewedAt: undefined });
   assert.ok(pending);
   reviewCandidate(copy, pending.id, "approved", "2026-08-12T12:00:00.000Z");
   assert.equal(pending.reviewStatus, "approved");
@@ -146,7 +147,7 @@ test("agrupa estaciones, extensiones y procesadores bajo un filtro funcional", (
 
 test("incluye el bloque completo de progresión normal de Praderas", () => {
   const meadowsItems = catalog.items.filter((item) => item.stageBiomeId === "meadows");
-  assert.equal(meadowsItems.length, 69);
+  assert.equal(meadowsItems.length, 72);
   for (const itemId of ["antler_pickaxe", "leather_tunic", "beehive", "raft", "thatch_roof_45", "stakewall"]) {
     assert.ok(meadowsItems.some((item) => item.id === itemId), `falta ${itemId}`);
   }

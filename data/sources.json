@@ -1387,5 +1387,285 @@
     "biomeIds": [
       "deep_north"
     ]
+  },
+  {
+    "id": "src_pend_bear_meat",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Bear Meat source"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "src_pend_chicken_meat",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Chicken Meat source"
+    },
+    "biomeIds": [
+      "mistlands"
+    ]
+  },
+  {
+    "id": "src_pend_bonemaw_meat",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Bonemaw Meat source"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "src_pend_volture_egg",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Volture Egg source"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "src_pend_bell_fragment",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Bell Fragment source"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "src_pend_lox_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Lox Trophy source"
+    },
+    "biomeIds": [
+      "plains"
+    ]
+  },
+  {
+    "id": "src_pend_morgen_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Morgen Trophy source"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "src_pend_bear_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Bear Trophy source"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "src_pend_ruby",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Ruby source"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "src_pend_fenring_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Fenring Trophy source"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "src_pend_stone_golem_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Stone Golem Trophy source"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "src_pend_fuling_berserker_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Fuling Berserker Trophy source"
+    },
+    "biomeIds": [
+      "plains"
+    ]
+  },
+  {
+    "id": "src_pend_fenris_claw",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Fenris Claw source"
+    },
+    "biomeIds": [
+      "mountains"
+    ]
+  },
+  {
+    "id": "src_pend_ancient_seed",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Ancient Seed source"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "src_pend_greydwarf_shaman_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Greydwarf Shaman Trophy source"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
+  },
+  {
+    "id": "src_pend_warrior_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Warrior Trophy source"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "src_pend_leech_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Leech Trophy source"
+    },
+    "biomeIds": [
+      "swamp"
+    ]
+  },
+  {
+    "id": "src_pend_fallen_valkyrie_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Fallen Valkyrie Trophy source"
+    },
+    "biomeIds": [
+      "ashlands"
+    ]
+  },
+  {
+    "id": "src_pend_withered_bone",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Withered Bone source"
+    },
+    "biomeIds": [
+      "swamp"
+    ]
+  },
+  {
+    "id": "src_pend_surtling_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Surtling Trophy source"
+    },
+    "biomeIds": [
+      "swamp"
+    ]
+  },
+  {
+    "id": "src_pend_gjall_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Gjall Trophy source"
+    },
+    "biomeIds": [
+      "mistlands"
+    ]
+  },
+  {
+    "id": "src_pend_seeker_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Seeker Trophy source"
+    },
+    "biomeIds": [
+      "mistlands"
+    ]
+  },
+  {
+    "id": "src_pend_scythe_handle",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Scythe Handle source"
+    },
+    "biomeIds": [
+      "plains"
+    ]
+  },
+  {
+    "id": "src_pend_abomination_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Abomination Trophy source"
+    },
+    "biomeIds": [
+      "swamp"
+    ]
+  },
+  {
+    "id": "src_pend_fuling_trophy",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Fuling Trophy source"
+    },
+    "biomeIds": [
+      "plains"
+    ]
+  },
+  {
+    "id": "src_pend_finewood",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Finewood source"
+    },
+    "biomeIds": [
+      "meadows"
+    ]
+  },
+  {
+    "id": "src_pend_corewood",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Corewood source"
+    },
+    "biomeIds": [
+      "meadows"
+    ]
+  },
+  {
+    "id": "src_pend_thunder_stone",
+    "name": {
+      "es": "Origen sin verificar",
+      "en": "Thunder Stone source"
+    },
+    "biomeIds": [
+      "black_forest"
+    ]
   }
 ]

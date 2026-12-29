@@ -4871,5 +4871,687 @@
     "category": "Construcción",
     "description": "Novedad de la 1.0. Estación y nivel sin verificar.",
     "stageBiomeId": "deep_north"
+  },
+  {
+    "id": "cooked_bear_meat",
+    "name": {
+      "es": "Carne de oso cocinada",
+      "en": "Cooked Bear Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "cooked_wolf_meat",
+    "name": {
+      "es": "Carne de lobo cocinada",
+      "en": "Cooked Wolf Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "cooked_lox_meat",
+    "name": {
+      "es": "Carne de lox cocinada",
+      "en": "Cooked Lox Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "cooked_chicken_meat",
+    "name": {
+      "es": "Carne de pollo cocinada",
+      "en": "Cooked Chicken Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "cooked_hare_meat",
+    "name": {
+      "es": "Carne de liebre cocinada",
+      "en": "Cooked Hare Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "cooked_volture_meat",
+    "name": {
+      "es": "Carne de buitre cocinada",
+      "en": "Cooked Volture Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "cooked_bonemaw_meat",
+    "name": {
+      "es": "Carne de Bonemaw cocinada",
+      "en": "Cooked Bonemaw Meat"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "frosted_sweetbread",
+    "name": {
+      "es": "Pan dulce glaseado",
+      "en": "Frosted Sweetbread"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "mushroom_omelette",
+    "name": {
+      "es": "Tortilla de hongos",
+      "en": "Mushroom Omelette"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "fish_n_bread",
+    "name": {
+      "es": "Pescado con pan",
+      "en": "Fish 'n' Bread"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "honey_glazed_chicken",
+    "name": {
+      "es": "Pollo glaseado con miel",
+      "en": "Honey Glazed Chicken"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "sizzling_berry_broth",
+    "name": {
+      "es": "Caldo de bayas ardiente",
+      "en": "Sizzling Berry Broth"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "sparkling_shroomshake",
+    "name": {
+      "es": "Batido de hongos chispeante",
+      "en": "Sparkling Shroomshake"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "spicy_marmalade",
+    "name": {
+      "es": "Mermelada picante",
+      "en": "Spicy Marmalade"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "marinated_greens",
+    "name": {
+      "es": "Verduras marinadas",
+      "en": "Marinated Greens"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "roasted_crust_pie",
+    "name": {
+      "es": "Pastel de costra asada",
+      "en": "Roasted Crust Pie"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "fiery_svinstew",
+    "name": {
+      "es": "Estofado de svin ardiente",
+      "en": "Fiery Svinstew"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Comida.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "piquant_pie",
+    "name": {
+      "es": "Pastel picante",
+      "en": "Piquant Pie"
+    },
+    "icon": "🍲",
+    "category": "Comida",
+    "description": "Se prepara en la mesa y se termina en el horno de piedra.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "bell",
+    "name": {
+      "es": "Campana",
+      "en": "Bell"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "black_metal_missile",
+    "name": {
+      "es": "Proyectil de metal negro",
+      "en": "Black Metal Missile"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "bracelets_of_the_brave",
+    "name": {
+      "es": "Brazaletes del valiente",
+      "en": "Bracelets of the Brave"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "brimstone",
+    "name": {
+      "es": "Azufre ardiente (abalorio)",
+      "en": "Brimstone"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "bronze_pendant",
+    "name": {
+      "es": "Colgante de bronce",
+      "en": "Bronze Pendant"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "cold_fishing_bait",
+    "name": {
+      "es": "Carnada fría",
+      "en": "Cold Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "crystal_heart",
+    "name": {
+      "es": "Corazón de cristal",
+      "en": "Crystal Heart"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "evasion_mantle",
+    "name": {
+      "es": "Manto de evasión",
+      "en": "Evasion Mantle"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "fins_of_destiny",
+    "name": {
+      "es": "Aletas del destino",
+      "en": "Fins of Destiny"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "swamp"
+  },
+  {
+    "id": "flesh_rippers",
+    "name": {
+      "es": "Desgarradores",
+      "en": "Flesh Rippers"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "frosty_fishing_bait",
+    "name": {
+      "es": "Carnada helada",
+      "en": "Frosty Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "grausten_payload",
+    "name": {
+      "es": "Carga de grausten",
+      "en": "Grausten Payload"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "heart_of_the_forest",
+    "name": {
+      "es": "Corazón del bosque",
+      "en": "Heart of the Forest"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "horn_of_celebration",
+    "name": {
+      "es": "Cuerno de celebración",
+      "en": "Horn of Celebration"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "swamp"
+  },
+  {
+    "id": "hot_fishing_bait",
+    "name": {
+      "es": "Carnada caliente",
+      "en": "Hot Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "iron_brooch",
+    "name": {
+      "es": "Broche de hierro",
+      "en": "Iron Brooch"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "swamp"
+  },
+  {
+    "id": "j_rmundling",
+    "name": {
+      "es": "Jörmundling (abalorio)",
+      "en": "Jörmundling"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "misty_fishing_bait",
+    "name": {
+      "es": "Carnada brumosa",
+      "en": "Misty Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "mossy_fishing_bait",
+    "name": {
+      "es": "Carnada musgosa",
+      "en": "Mossy Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "nidh_gg",
+    "name": {
+      "es": "Nidhögg",
+      "en": "Nidhögg"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "nimble_anklet",
+    "name": {
+      "es": "Tobillera ágil",
+      "en": "Nimble Anklet"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "swamp"
+  },
+  {
+    "id": "paws_of_the_bear",
+    "name": {
+      "es": "Zarpas del oso",
+      "en": "Paws of the Bear"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "pulsating_earrings",
+    "name": {
+      "es": "Pendientes palpitantes",
+      "en": "Pulsating Earrings"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "resounding_shackle",
+    "name": {
+      "es": "Grillete resonante",
+      "en": "Resounding Shackle"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "scythe",
+    "name": {
+      "es": "Guadaña",
+      "en": "Scythe"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "sticky_fishing_bait",
+    "name": {
+      "es": "Carnada pegajosa",
+      "en": "Sticky Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "swamp"
+  },
+  {
+    "id": "stingy_fishing_bait",
+    "name": {
+      "es": "Carnada punzante",
+      "en": "Stingy Fishing Bait"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "tankard",
+    "name": {
+      "es": "Jarra",
+      "en": "Tankard"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "meadows"
+  },
+  {
+    "id": "vilebone_maulclaws",
+    "name": {
+      "es": "Garras de hueso vil",
+      "en": "Vilebone Maulclaws"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "plains"
+  },
+  {
+    "id": "wisplight",
+    "name": {
+      "es": "Luz de fuego fatuo",
+      "en": "Wisplight"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "wolf_sight",
+    "name": {
+      "es": "Visión del lobo",
+      "en": "Wolf Sight"
+    },
+    "icon": "⚒️",
+    "category": "Herramientas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "mountains"
+  },
+  {
+    "id": "wooden_greatsword",
+    "name": {
+      "es": "Espadón de madera",
+      "en": "Wooden Greatsword"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "meadows"
+  },
+  {
+    "id": "wooden_missile",
+    "name": {
+      "es": "Proyectil de madera",
+      "en": "Wooden Missile"
+    },
+    "icon": "⚔️",
+    "category": "Armas",
+    "description": "Estación y nivel sin verificar.",
+    "stageBiomeId": "meadows"
+  },
+  {
+    "id": "ashwood_door",
+    "name": {
+      "es": "Puerta de madera de fresno",
+      "en": "Ashwood Door"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "darkwood_gate",
+    "name": {
+      "es": "Portón de madera oscura",
+      "en": "Darkwood Gate"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "flametal_gate",
+    "name": {
+      "es": "Portón de flametal",
+      "en": "Flametal Gate"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "hexagonal_gate",
+    "name": {
+      "es": "Portón hexagonal",
+      "en": "Hexagonal Gate"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "sharp_stakes",
+    "name": {
+      "es": "Estacas afiladas",
+      "en": "Sharp Stakes"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "dvergr_sharp_stakes",
+    "name": {
+      "es": "Estacas afiladas dvergr",
+      "en": "Dvergr Sharp Stakes"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "dvergr_stakewall",
+    "name": {
+      "es": "Empalizada dvergr",
+      "en": "Dvergr Stakewall"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "mistlands"
+  },
+  {
+    "id": "ashwood_stakewall",
+    "name": {
+      "es": "Empalizada de fresno",
+      "en": "Ashwood Stakewall"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "ashlands"
+  },
+  {
+    "id": "trap",
+    "name": {
+      "es": "Trampa",
+      "en": "Trap"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "ward",
+    "name": {
+      "es": "Guardián de protección",
+      "en": "Ward"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "black_forest"
+  },
+  {
+    "id": "obliterator",
+    "name": {
+      "es": "Obliterador",
+      "en": "Obliterator"
+    },
+    "icon": "🏗️",
+    "category": "Construcción",
+    "description": "Estación requerida sin verificar.",
+    "stageBiomeId": "black_forest"
   }
 ]

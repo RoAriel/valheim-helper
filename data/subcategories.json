@@ -124,7 +124,10 @@
       "bloodgold_arrow",
       "bloodgold_bolt",
       "bloodgold_missile",
-      "bloodgold_payload"
+      "bloodgold_payload",
+      "black_metal_missile",
+      "grausten_payload",
+      "wooden_missile"
     ]
   },
   {
@@ -156,7 +159,9 @@
       "thunderblood_sword",
       "frostfire_sword",
       "thunderblood_greatsword",
-      "frostfire_greatsword"
+      "frostfire_greatsword",
+      "nidh_gg",
+      "wooden_greatsword"
     ]
   },
   {
@@ -257,7 +262,10 @@
       "root_fang",
       "nord_knucklechains",
       "thunderblood_knucklechains",
-      "frostfire_knucklechains"
+      "frostfire_knucklechains",
+      "flesh_rippers",
+      "paws_of_the_bear",
+      "vilebone_maulclaws"
     ]
   },
   {
@@ -320,7 +328,25 @@
       "baked_poteitr",
       "oven_pancake",
       "kale_chips",
-      "northern_morning_fare"
+      "northern_morning_fare",
+      "cooked_bear_meat",
+      "cooked_wolf_meat",
+      "cooked_lox_meat",
+      "cooked_chicken_meat",
+      "cooked_hare_meat",
+      "cooked_volture_meat",
+      "cooked_bonemaw_meat",
+      "frosted_sweetbread",
+      "mushroom_omelette",
+      "fish_n_bread",
+      "honey_glazed_chicken",
+      "sizzling_berry_broth",
+      "sparkling_shroomshake",
+      "spicy_marmalade",
+      "marinated_greens",
+      "roasted_crust_pie",
+      "fiery_svinstew",
+      "piquant_pie"
     ]
   },
   {

@@ -548,5 +548,134 @@
     "effects": [
       "Banquete compartido: 10 porciones"
     ]
+  },
+  {
+    "itemId": "cooked_bear_meat",
+    "health": 40,
+    "stamina": 13,
+    "healing": 2,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_wolf_meat",
+    "health": 45,
+    "stamina": 15,
+    "healing": 3,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_lox_meat",
+    "health": 50,
+    "stamina": 16,
+    "healing": 4,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_chicken_meat",
+    "health": 60,
+    "stamina": 20,
+    "healing": 5,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_hare_meat",
+    "health": 60,
+    "stamina": 20,
+    "healing": 5,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_volture_meat",
+    "health": 70,
+    "stamina": 24,
+    "healing": 6,
+    "durationSeconds": 1200
+  },
+  {
+    "itemId": "cooked_bonemaw_meat",
+    "health": 90,
+    "stamina": 30,
+    "healing": 6,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "frosted_sweetbread",
+    "health": 43,
+    "stamina": 43,
+    "healing": 2,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "mushroom_omelette",
+    "health": 28,
+    "stamina": 85,
+    "healing": 3,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "fish_n_bread",
+    "health": 30,
+    "stamina": 90,
+    "healing": 3,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "honey_glazed_chicken",
+    "health": 80,
+    "stamina": 26,
+    "healing": 5,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "sizzling_berry_broth",
+    "health": 28,
+    "stamina": 14,
+    "eitr": 85,
+    "healing": 4,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "sparkling_shroomshake",
+    "health": 30,
+    "stamina": 15,
+    "eitr": 90,
+    "healing": 4,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "spicy_marmalade",
+    "health": 30,
+    "stamina": 90,
+    "healing": 4,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "marinated_greens",
+    "health": 32,
+    "stamina": 16,
+    "eitr": 95,
+    "healing": 4,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "roasted_crust_pie",
+    "health": 34,
+    "stamina": 100,
+    "healing": 4,
+    "durationSeconds": 1800
+  },
+  {
+    "itemId": "fiery_svinstew",
+    "health": 95,
+    "stamina": 32,
+    "healing": 6,
+    "durationSeconds": 1500
+  },
+  {
+    "itemId": "piquant_pie",
+    "health": 105,
+    "stamina": 35,
+    "healing": 6,
+    "durationSeconds": 1800
   }
 ]

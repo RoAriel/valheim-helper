@@ -5,7 +5,7 @@
   "biomes": [
     {
       "biomeId": "meadows",
-      "expectedRecipeCount": 69,
+      "expectedRecipeCount": 72,
       "requiredItemIds": [
         "antler_pickaxe",
         "raft",
@@ -18,7 +18,7 @@
     },
     {
       "biomeId": "black_forest",
-      "expectedRecipeCount": 50,
+      "expectedRecipeCount": 61,
       "requiredItemIds": [
         "portal",
         "karve",
@@ -36,7 +36,7 @@
     },
     {
       "biomeId": "swamp",
-      "expectedRecipeCount": 45,
+      "expectedRecipeCount": 50,
       "requiredItemIds": [
         "stonecutter",
         "longship",
@@ -58,7 +58,7 @@
     },
     {
       "biomeId": "mountains",
-      "expectedRecipeCount": 32,
+      "expectedRecipeCount": 39,
       "requiredItemIds": [
         "artisan_table_piece",
         "draugr_fang",
@@ -80,7 +80,7 @@
     },
     {
       "biomeId": "plains",
-      "expectedRecipeCount": 31,
+      "expectedRecipeCount": 39,
       "requiredItemIds": [
         "blast_furnace",
         "windmill",
@@ -96,7 +96,7 @@
     },
     {
       "biomeId": "mistlands",
-      "expectedRecipeCount": 51,
+      "expectedRecipeCount": 62,
       "requiredItemIds": [
         "eitr_refinery",
         "galdr_table",
@@ -119,7 +119,7 @@
     },
     {
       "biomeId": "ashlands",
-      "expectedRecipeCount": 69,
+      "expectedRecipeCount": 86,
       "requiredItemIds": [
         "drakkar",
         "catapult",

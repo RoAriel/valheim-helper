@@ -41,7 +41,7 @@ test("la búsqueda, filtros y estado vacío mantienen un detalle coherente", asy
 
   await page.getByRole("button", { name: "Limpiar filtros" }).last().click();
   await expect(search).toHaveValue("");
-  await expect(page.getByText("443 objetos")).toBeVisible();
+  await expect(page.getByText("505 objetos")).toBeVisible();
 
   await page.getByRole("button", { name: "Comida", exact: true }).click();
   await expect(page.getByRole("group", { name: "Filtrar Comida" })).toBeVisible();
@@ -266,7 +266,7 @@ test("la revisión de datos separa candidatos pendientes del catálogo", async (
   await page.getByRole("button", { name: "Abrir revisión de datos" }).click();
   await expect(page.getByRole("heading", { name: "Objetos pendientes" })).toBeVisible();
   await expect(page.getByText("Vista de solo lectura")).toBeVisible();
-  await expect(page.getByText("180", { exact: true }).first()).toBeVisible();
+  await expect(page.getByText("0", { exact: true }).first()).toBeVisible();
 
   await page.getByRole("button", { name: "Funcionales", exact: true }).click();
   await page.getByLabel("Mostrar aprobados, rechazados, conocidos y excluidos").check();

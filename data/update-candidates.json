@@ -2893,7 +2893,7 @@
       "nameEn": "Archery Target",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_ArcheryTarget"
@@ -2901,14 +2901,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood arch",
       "nameEn": "Ashwood Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_arch_big"
@@ -2916,14 +2917,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood arched wall",
       "nameEn": "Ashwood Arched Wall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_arch"
@@ -2931,14 +2933,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood beam 1 m",
       "nameEn": "Ashwood Beam 1 m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_beam_1m"
@@ -2946,14 +2949,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood beam 2 m",
       "nameEn": "Ashwood Beam 2 m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_beam_2m"
@@ -2961,14 +2965,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood beam 26",
       "nameEn": "Ashwood Beam 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_beam_26"
@@ -2976,14 +2981,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood beam 45",
       "nameEn": "Ashwood Beam 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_beam_45"
@@ -2991,14 +2997,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood divider",
       "nameEn": "Ashwood Divider",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_decowall_divider"
@@ -3006,14 +3013,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood door",
       "nameEn": "Ashwood Door",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_door"
@@ -3021,14 +3029,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood floor 1x1",
       "nameEn": "Ashwood Floor 1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_floor_1x1"
@@ -3036,14 +3045,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood floor 2x2",
       "nameEn": "Ashwood Floor 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_floor_2x2"
@@ -3051,14 +3061,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood half wall",
       "nameEn": "Ashwood Half Wall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_halfwall_1x2"
@@ -3066,14 +3077,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood pole 1 m",
       "nameEn": "Ashwood Pole 1 m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_pole_1m"
@@ -3081,14 +3093,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood pole 2 m",
       "nameEn": "Ashwood Pole 2 m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_pole_2m"
@@ -3096,14 +3109,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood quarter wall",
       "nameEn": "Ashwood Quarter Wall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_quarterwall_1x1"
@@ -3111,14 +3125,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood roof cross 26",
       "nameEn": "Ashwood Roof Cross 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_cross_26"
@@ -3126,14 +3141,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood roof cross 45",
       "nameEn": "Ashwood Roof Cross 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_cross_45"
@@ -3141,14 +3157,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood stack",
       "nameEn": "Ashwood Stack",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackwood_stack"
@@ -3156,14 +3173,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood stair",
       "nameEn": "Ashwood Stair",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_stair"
@@ -3171,14 +3189,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood stakewall",
       "nameEn": "Ashwood Stakewall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_stakewall_blackwood"
@@ -3186,14 +3205,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood wall",
       "nameEn": "Ashwood Wall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_2x2"
@@ -3201,14 +3221,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood wall 26",
       "nameEn": "Ashwood Wall 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_roof_26"
@@ -3216,14 +3237,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood wall 26 inverted",
       "nameEn": "Ashwood Wall 26 (Inverted)",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_roof_26_upsidedown"
@@ -3231,14 +3253,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood wall 45",
       "nameEn": "Ashwood Wall 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_roof_45"
@@ -3246,14 +3269,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ashwood wall 45 inverted",
       "nameEn": "Ashwood Wall 45 (Inverted)",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "ashwood_wall_roof_45_upsidedown"
@@ -3261,14 +3285,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:bell",
       "nameEn": "Bell",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_Bell"
@@ -3276,14 +3301,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble 1x1x1",
       "nameEn": "Black Marble 1x1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_1x1"
@@ -3291,14 +3317,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble 2x1x1",
       "nameEn": "Black Marble 2x1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_2x1x1"
@@ -3306,14 +3333,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble 2x2x2",
       "nameEn": "Black Marble 2x2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_2x2x2"
@@ -3321,14 +3349,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble arch",
       "nameEn": "Black Marble Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_arch"
@@ -3336,14 +3365,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble column small",
       "nameEn": "Black Marble Column Small",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_column_1"
@@ -3351,14 +3381,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble column wide",
       "nameEn": "Black Marble Column Wide",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_column_2"
@@ -3366,14 +3397,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble cornice",
       "nameEn": "Black Marble Cornice",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_out_1"
@@ -3381,14 +3413,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble cornice corner",
       "nameEn": "Black Marble Cornice Corner",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_outcorner"
@@ -3396,14 +3429,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble floor",
       "nameEn": "Black Marble Floor",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_floor"
@@ -3411,14 +3445,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble floor triangle",
       "nameEn": "Black Marble Floor Triangle",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_floor_triangle"
@@ -3426,14 +3461,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble pile",
       "nameEn": "Black Marble Pile",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_pile"
@@ -3441,14 +3477,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble plinth",
       "nameEn": "Black Marble Plinth",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_base_1"
@@ -3456,14 +3493,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble plinth corner",
       "nameEn": "Black Marble Plinth Corner",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_basecorner"
@@ -3471,14 +3509,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble quarter spire",
       "nameEn": "Black Marble Quarter Spire",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_tip"
@@ -3486,14 +3525,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:black marble stair",
       "nameEn": "Black Marble Stair",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "blackmarble_stair"
@@ -3501,14 +3541,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:black metal missile",
       "nameEn": "Black Metal Missile",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TurretBolt"
@@ -3516,14 +3557,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:blue jute drapes",
       "nameEn": "Blue Jute Drapes",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_cloth_hanging_door_blue"
@@ -3531,14 +3573,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:bone stack",
       "nameEn": "Bone Stack",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "bone_stack"
@@ -3546,14 +3589,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:bracelets of the brave",
       "nameEn": "Bracelets of the Brave",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketBlackDamageHealth"
@@ -3561,14 +3605,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:brimstone",
       "nameEn": "Brimstone",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketFlametalStaminaHealth"
@@ -3576,14 +3621,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:bronze pendant",
       "nameEn": "Bronze Pendant",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketBronzeStamina"
@@ -3591,7 +3637,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:bronze plate leggings",
@@ -3630,7 +3677,7 @@
       "nameEn": "Bukeperries",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Pukeberries"
@@ -3638,14 +3685,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cage floor 1x1",
       "nameEn": "Cage Floor 1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "iron_floor_1x1_v2"
@@ -3653,14 +3701,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cage floor 2x2",
       "nameEn": "Cage Floor 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "iron_floor_2x2"
@@ -3668,14 +3717,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cage wall 1x1",
       "nameEn": "Cage Wall 1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "iron_wall_1x1"
@@ -3683,14 +3733,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cage wall 2x2",
       "nameEn": "Cage Wall 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "iron_wall_2x2"
@@ -3698,14 +3749,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:carved darkwood divider",
       "nameEn": "Carved Darkwood Divider",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_decowall"
@@ -3713,14 +3765,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:coal pile",
       "nameEn": "Coal Pile",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "coal_pile"
@@ -3728,14 +3781,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:cold fishing bait",
       "nameEn": "Cold Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitCave"
@@ -3743,14 +3797,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked bear meat",
       "nameEn": "Cooked Bear Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedBjornMeat"
@@ -3758,14 +3813,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked bonemaw meat",
       "nameEn": "Cooked Bonemaw Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedBoneMawSerpentMeat"
@@ -3773,14 +3829,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked chicken meat",
       "nameEn": "Cooked Chicken Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedChickenMeat"
@@ -3788,14 +3845,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked hare meat",
       "nameEn": "Cooked Hare Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedHareMeat"
@@ -3803,14 +3861,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked lox meat",
       "nameEn": "Cooked Lox Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedLoxMeat"
@@ -3818,14 +3877,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked volture meat",
       "nameEn": "Cooked Volture Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedVoltureMeat"
@@ -3833,14 +3893,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:cooked wolf meat",
       "nameEn": "Cooked Wolf Meat",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "CookedWolfMeat"
@@ -3848,14 +3909,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:crystal heart",
       "nameEn": "Crystal Heart",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketSilverResist"
@@ -3863,14 +3925,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:crystal wall 1x1",
       "nameEn": "Crystal Wall 1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "crystal_wall_1x1"
@@ -3878,14 +3941,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood arch",
       "nameEn": "Darkwood Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_arch"
@@ -3893,14 +3957,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood beam 2 m",
       "nameEn": "Darkwood Beam 2 m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_beam"
@@ -3908,14 +3973,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood beam 26",
       "nameEn": "Darkwood Beam 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_beam_26"
@@ -3923,14 +3989,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood beam 4 m",
       "nameEn": "Darkwood Beam 4 m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_beam4x4"
@@ -3938,14 +4005,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood beam 45",
       "nameEn": "Darkwood Beam 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_beam_45"
@@ -3953,14 +4021,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood gate",
       "nameEn": "Darkwood Gate",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_gate"
@@ -3968,14 +4037,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood pole 2m",
       "nameEn": "Darkwood Pole 2m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_pole"
@@ -3983,14 +4053,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:darkwood pole 4m",
       "nameEn": "Darkwood Pole 4m",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_pole4"
@@ -3998,14 +4069,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:dvergr metal wall",
       "nameEn": "Dvergr Metal Wall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_dvergr_metal_wall_2x2"
@@ -4013,14 +4085,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:dvergr sharp stakes",
       "nameEn": "Dvergr Sharp Stakes",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_dvergr_sharpstakes"
@@ -4028,14 +4101,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:dvergr spiral staircase left",
       "nameEn": "Dvergr Spiral Staircase Left",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_dvergr_spiralstair"
@@ -4043,14 +4117,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:dvergr spiral staircase right",
       "nameEn": "Dvergr Spiral Staircase Right",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_dvergr_spiralstair_right"
@@ -4058,14 +4133,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:dvergr stakewall",
       "nameEn": "Dvergr Stakewall",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_dvergr_stake_wall"
@@ -4073,14 +4149,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:evasion mantle",
       "nameEn": "Evasion Mantle",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketBlackStamina"
@@ -4088,7 +4165,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:extravagant green cap",
@@ -4127,7 +4205,7 @@
       "nameEn": "Fiery Svinstew",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FierySvinstew",
@@ -4137,14 +4215,15 @@
         "recipe",
         "piece"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:finewood stack",
       "nameEn": "Finewood Stack",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "wood_fine_stack"
@@ -4152,14 +4231,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:fins of destiny",
       "nameEn": "Fins of Destiny",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketChitinSwim"
@@ -4167,14 +4247,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:fire resistance barley wine",
       "nameEn": "Fire Resistance Barley Wine",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "BarleyWine"
@@ -4182,14 +4263,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:fish n bread",
       "nameEn": "Fish 'n' Bread",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "FishAndBread"
@@ -4197,14 +4279,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:flametal beam",
       "nameEn": "Flametal Beam",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_flametal_beam"
@@ -4212,14 +4295,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:flametal gate",
       "nameEn": "Flametal Gate",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "flametal_gate"
@@ -4227,14 +4311,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:flametal pillar",
       "nameEn": "Flametal Pillar",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_flametal_pillar"
@@ -4242,14 +4327,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:flesh rippers",
       "nameEn": "Flesh Rippers",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FistFenrirClaw"
@@ -4257,14 +4343,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:frosted sweetbread",
       "nameEn": "Frosted Sweetbread",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "VikingCupcake"
@@ -4272,14 +4359,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:frosty fishing bait",
       "nameEn": "Frosty Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitDeepNorth"
@@ -4287,14 +4375,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten arched roof",
       "nameEn": "Grausten Arched Roof",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_grausten_roof_45_arch"
@@ -4302,14 +4391,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten arched roof corner",
       "nameEn": "Grausten Arched Roof Corner",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_grausten_roof_45_arch_corner",
@@ -4318,14 +4408,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten floor 1x1",
       "nameEn": "Grausten Floor 1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_floor_1x1"
@@ -4333,14 +4424,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten floor 2x2",
       "nameEn": "Grausten Floor 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_floor_2x2"
@@ -4348,14 +4440,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten floor 4x4",
       "nameEn": "Grausten Floor 4x4",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_floor_4x4"
@@ -4363,14 +4456,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten medium arch",
       "nameEn": "Grausten Medium Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillar_arch"
@@ -4378,14 +4472,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten medium beam",
       "nameEn": "Grausten Medium Beam",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillarbeam_medium"
@@ -4393,14 +4488,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten medium pillar",
       "nameEn": "Grausten Medium Pillar",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillarbase_medium"
@@ -4408,14 +4504,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:grausten payload",
       "nameEn": "Grausten Payload",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_CatapultPayload_Grausten"
@@ -4423,14 +4520,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "ammunition"
+      "functionalFamily": "ammunition",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten pile",
       "nameEn": "Grausten Pile",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "grausten_pile"
@@ -4438,14 +4536,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten roof",
       "nameEn": "Grausten Roof",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_grausten_roof_45"
@@ -4453,14 +4552,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten roof corner",
       "nameEn": "Grausten Roof Corner",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_grausten_roof_45_corner",
@@ -4469,14 +4569,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten small arch",
       "nameEn": "Grausten Small Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillar_arch_small"
@@ -4484,14 +4585,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten small beam",
       "nameEn": "Grausten Small Beam",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillarbeam_small"
@@ -4499,14 +4601,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten small pillar",
       "nameEn": "Grausten Small Pillar",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillarbase_small"
@@ -4514,14 +4617,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten stairs",
       "nameEn": "Grausten Stairs",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_grausten_stonestair"
@@ -4529,14 +4633,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten steep stairs",
       "nameEn": "Grausten Steep Stairs",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_stone_ladder"
@@ -4544,14 +4649,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten tapered pillar",
       "nameEn": "Grausten Tapered Pillar",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillarbase_tapered"
@@ -4559,14 +4665,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten tapered pillar inverted",
       "nameEn": "Grausten Tapered Pillar (Inverted)",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_pillarbase_tapered_inverted"
@@ -4574,14 +4681,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten wall 1x2",
       "nameEn": "Grausten Wall 1x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_wall_1x2"
@@ -4589,14 +4697,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten wall 2x2",
       "nameEn": "Grausten Wall 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_wall_2x2"
@@ -4604,14 +4713,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten wall 4x2",
       "nameEn": "Grausten Wall 4x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_wall_4x2"
@@ -4619,14 +4729,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten wall arch",
       "nameEn": "Grausten Wall Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_wall_arch"
@@ -4634,14 +4745,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten wall arch inverted",
       "nameEn": "Grausten Wall Arch (Inverted)",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_wall_arch_inverted"
@@ -4649,14 +4761,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten window 2x2",
       "nameEn": "Grausten Window 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_window_2x2"
@@ -4664,14 +4777,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:grausten window 4x2",
       "nameEn": "Grausten Window 4x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "Piece_grausten_window_4x2"
@@ -4679,7 +4793,8 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:harvest tunic",
@@ -4702,7 +4817,7 @@
       "nameEn": "Heart of the Forest",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketBronzeHealth"
@@ -4710,14 +4825,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:hexagonal gate",
       "nameEn": "Hexagonal Gate",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_hexagonal_door"
@@ -4725,14 +4841,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:honey glazed chicken",
       "nameEn": "Honey Glazed Chicken",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "HoneyGlazedChicken"
@@ -4740,14 +4857,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:horn of celebration",
       "nameEn": "Horn of Celebration",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TankardAnniversary"
@@ -4755,14 +4873,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:hot fishing bait",
       "nameEn": "Hot Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitAshlands"
@@ -4770,14 +4889,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:iron brooch",
       "nameEn": "Iron Brooch",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketIronHealth"
@@ -4785,14 +4905,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:jrmundling",
       "nameEn": "Jrmundling",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketFlametalEitr"
@@ -4800,7 +4921,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:leather trousers",
@@ -4823,7 +4945,7 @@
       "nameEn": "Log Beam 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "wood_log_26"
@@ -4831,14 +4953,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:log beam 45",
       "nameEn": "Log Beam 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "wood_log_45"
@@ -4846,14 +4969,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:love potion",
       "nameEn": "Love Potion",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "MeadTrollPheromones"
@@ -4861,14 +4985,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe-piece:marinated greens",
       "nameEn": "Marinated Greens",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_MarinatedGreens",
@@ -4878,14 +5003,15 @@
         "recipe",
         "piece"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:misty fishing bait",
       "nameEn": "Misty Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitMistlands"
@@ -4893,14 +5019,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:mossy fishing bait",
       "nameEn": "Mossy Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitForest"
@@ -4908,14 +5035,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe-piece:mushroom omelette",
       "nameEn": "Mushroom Omelette",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_MushroomOmelette",
@@ -4925,14 +5053,15 @@
         "recipe",
         "piece"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:nidhgg",
       "nameEn": "Nidhgg",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_SwordNiedhogg"
@@ -4940,14 +5069,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:nimble anklet",
       "nameEn": "Nimble Anklet",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketIronStamina"
@@ -4955,14 +5085,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:obliterator",
       "nameEn": "Obliterator",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "incinerator"
@@ -4970,14 +5101,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:paved road",
       "nameEn": "Paved Road",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "paved_road_v2"
@@ -4985,14 +5117,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:paws of the bear",
       "nameEn": "Paws of the Bear",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FistBjornClaw"
@@ -5000,14 +5133,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:piquant pie",
       "nameEn": "Piquant Pie",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "PiquantPie"
@@ -5015,7 +5149,8 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:pointy hat",
@@ -5038,7 +5173,7 @@
       "nameEn": "Pulsating Earrings",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketCarapaceEitr"
@@ -5046,7 +5181,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:rag trousers",
@@ -5069,7 +5205,7 @@
       "nameEn": "Resounding Shackle",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketScaleStaminaDamage"
@@ -5077,14 +5213,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:roasted crust pie",
       "nameEn": "Roasted Crust Pie",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "RoastedCrustPie"
@@ -5092,14 +5229,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:scythe",
       "nameEn": "Scythe",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_Scythe"
@@ -5107,14 +5245,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:sealbreaker",
       "nameEn": "Sealbreaker",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_DvergrKey"
@@ -5122,7 +5261,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:serving tray",
@@ -5145,7 +5285,7 @@
       "nameEn": "Sharp Stakes",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_sharpstakes"
@@ -5153,14 +5293,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof 26",
       "nameEn": "Shingle Roof 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof"
@@ -5168,14 +5309,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof 45",
       "nameEn": "Shingle Roof 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_45"
@@ -5183,14 +5325,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof inner corner 26",
       "nameEn": "Shingle Roof Inner Corner 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_icorner"
@@ -5198,14 +5341,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof inner corner 45",
       "nameEn": "Shingle Roof Inner Corner 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_icorner_45"
@@ -5213,14 +5357,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof outer corner 26",
       "nameEn": "Shingle Roof Outer Corner 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_ocorner"
@@ -5228,14 +5373,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof outer corner 45",
       "nameEn": "Shingle Roof Outer Corner 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_ocorner_45"
@@ -5243,14 +5389,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof ridge 26",
       "nameEn": "Shingle Roof Ridge 26",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_top"
@@ -5258,14 +5405,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:shingle roof ridge 45",
       "nameEn": "Shingle Roof Ridge 45",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "darkwood_roof_top_45"
@@ -5273,7 +5421,8 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:simple purple cap",
@@ -5312,7 +5461,7 @@
       "nameEn": "Sizzling Berry Broth",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_SizzlingBerryBroth",
@@ -5322,14 +5471,15 @@
         "recipe",
         "piece"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe-piece:sparkling shroomshake",
       "nameEn": "Sparkling Shroomshake",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_SparklingShroomshake",
@@ -5339,14 +5489,15 @@
         "recipe",
         "piece"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe-piece:spicy marmalade",
       "nameEn": "Spicy Marmalade",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_SpiceInducedMarmalade",
@@ -5356,14 +5507,15 @@
         "recipe",
         "piece"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:sticky fishing bait",
       "nameEn": "Sticky Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitSwamp"
@@ -5371,14 +5523,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:stingy fishing bait",
       "nameEn": "Stingy Fishing Bait",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishingBaitPlains"
@@ -5386,14 +5539,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone arch",
       "nameEn": "Stone Arch",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_arch"
@@ -5401,14 +5555,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone floor 2x2",
       "nameEn": "Stone Floor 2x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_floor_2x2"
@@ -5416,14 +5571,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone pillar",
       "nameEn": "Stone Pillar",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_pillar"
@@ -5431,14 +5587,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone stair",
       "nameEn": "Stone Stair",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_stair"
@@ -5446,14 +5603,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone wall 1x1",
       "nameEn": "Stone Wall 1x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_wall_1x1"
@@ -5461,14 +5619,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone wall 2x1",
       "nameEn": "Stone Wall 2x1",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_wall_2x1"
@@ -5476,14 +5635,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:stone wall 4x2",
       "nameEn": "Stone Wall 4x2",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "stone_wall_4x2"
@@ -5491,7 +5651,8 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:straw hat",
@@ -5514,7 +5675,7 @@
       "nameEn": "Tankard",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_Tankard"
@@ -5522,14 +5683,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:trap",
       "nameEn": "Trap",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "piece_trap_troll"
@@ -5537,14 +5699,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:unbaked sweetbread",
       "nameEn": "Unbaked Sweetbread",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_VikingCupcake"
@@ -5552,14 +5715,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:uncooked fish n bread",
       "nameEn": "Uncooked Fish 'n' Bread",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FishAndBread"
@@ -5567,14 +5731,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:uncooked honey glazed chicken",
       "nameEn": "Uncooked Honey Glazed Chicken",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_HoneyGlazedChicken"
@@ -5582,14 +5747,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:uncooked piquant pie",
       "nameEn": "Uncooked Piquant Pie",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_PiquantPie"
@@ -5597,14 +5763,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:uncooked roasted crust pie",
       "nameEn": "Uncooked Roasted Crust Pie",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_RoastedCrustPie"
@@ -5612,14 +5779,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:vilebone maulclaws",
       "nameEn": "Vilebone Maulclaws",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_FistUnbjornClaw"
@@ -5627,14 +5795,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:ward",
       "nameEn": "Ward",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "guard_stone"
@@ -5642,14 +5811,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:wisplight",
       "nameEn": "Wisplight",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_Demister"
@@ -5657,14 +5827,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:wolf sight",
       "nameEn": "Wolf Sight",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TrinketSilverDamage"
@@ -5672,14 +5843,15 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:wood iron beam",
       "nameEn": "Wood Iron Beam",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "woodiron_beam"
@@ -5687,14 +5859,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:wood iron pole",
       "nameEn": "Wood Iron Pole",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "woodiron_pole"
@@ -5702,14 +5875,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:wood shutter",
       "nameEn": "Wood Shutter",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "wood_window"
@@ -5717,7 +5891,8 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:wooden atgeir",
@@ -5772,7 +5947,7 @@
       "nameEn": "Wooden Greatsword",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_THSwordWood"
@@ -5780,7 +5955,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:wooden knife",
@@ -5819,7 +5995,7 @@
       "nameEn": "Wooden Missile",
       "classification": "functional_candidate",
       "confidence": "high",
-      "reviewStatus": "pending",
+      "reviewStatus": "approved",
       "reason": "Posee una receta de una familia funcional reconocida de equipo, arma, munición, consumible o herramienta.",
       "externalIds": [
         "Recipe_TurretBoltWood"
@@ -5827,7 +6003,8 @@
       "sourceKinds": [
         "recipe"
       ],
-      "functionalFamily": "equipment"
+      "functionalFamily": "equipment",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:wooden sledge",
@@ -5866,7 +6043,7 @@
       "nameEn": "Yggdrasil Wood Stack",
       "classification": "functional_candidate",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "La pieza pertenece a una familia funcional reconocida de estación, transporte o infraestructura.",
       "externalIds": [
         "wood_yggdrasil_stack"
@@ -5874,14 +6051,15 @@
       "sourceKinds": [
         "piece"
       ],
-      "functionalFamily": "infrastructure"
+      "functionalFamily": "infrastructure",
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:wood iron beam 26",
       "nameEn": "Wood Iron Beam 26",
       "classification": "probable_alias",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "El nombre es suficientemente similar a una entidad local, pero requiere confirmar que sea la misma.",
       "externalIds": [
         "woodiron_beam_26"
@@ -5894,14 +6072,15 @@
         "id": "wood_beam_26",
         "nameEn": "Wood beam 26",
         "similarity": 0.75
-      }
+      },
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "piece:wood iron beam 45",
       "nameEn": "Wood Iron Beam 45",
       "classification": "probable_alias",
       "confidence": "medium",
-      "reviewStatus": "pending",
+      "reviewStatus": "rejected",
       "reason": "El nombre es suficientemente similar a una entidad local, pero requiere confirmar que sea la misma.",
       "externalIds": [
         "woodiron_beam_45"
@@ -5914,7 +6093,8 @@
         "id": "wood_beam_45",
         "nameEn": "Wood beam 45",
         "similarity": 0.75
-      }
+      },
+      "reviewedAt": "2026-12-29T12:00:00.000Z"
     },
     {
       "id": "recipe:item torchmist",

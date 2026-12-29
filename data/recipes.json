@@ -18287,5 +18287,1589 @@
       ]
     },
     "upgrades": []
+  },
+  {
+    "itemId": "cooked_bear_meat",
+    "stationId": "cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bear_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_wolf_meat",
+    "stationId": "cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "wolf_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_lox_meat",
+    "stationId": "iron_cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "lox_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_chicken_meat",
+    "stationId": "iron_cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "chicken_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_hare_meat",
+    "stationId": "iron_cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "hare_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_volture_meat",
+    "stationId": "iron_cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "volture_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cooked_bonemaw_meat",
+    "stationId": "iron_cooking_station",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bonemaw_meat",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "frosted_sweetbread",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "cloudberries",
+          "amount": 2
+        },
+        {
+          "materialId": "egg",
+          "amount": 1
+        },
+        {
+          "materialId": "barley_flour",
+          "amount": 1
+        },
+        {
+          "materialId": "honey",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "mushroom_omelette",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 5,
+      "materials": [
+        {
+          "materialId": "egg",
+          "amount": 3
+        },
+        {
+          "materialId": "jotun_puffs",
+          "amount": 3
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "fish_n_bread",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "anglerfish",
+          "amount": 1
+        },
+        {
+          "materialId": "bread_dough",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "honey_glazed_chicken",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "chicken_meat",
+          "amount": 1
+        },
+        {
+          "materialId": "honey",
+          "amount": 3
+        },
+        {
+          "materialId": "jotun_puffs",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "sizzling_berry_broth",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 5,
+      "materials": [
+        {
+          "materialId": "sap",
+          "amount": 3
+        },
+        {
+          "materialId": "fiddlehead",
+          "amount": 2
+        },
+        {
+          "materialId": "vineberry_cluster",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "sparkling_shroomshake",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 6,
+      "materials": [
+        {
+          "materialId": "sap",
+          "amount": 4
+        },
+        {
+          "materialId": "vineberry_cluster",
+          "amount": 2
+        },
+        {
+          "materialId": "smoke_puff",
+          "amount": 2
+        },
+        {
+          "materialId": "magecap",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "spicy_marmalade",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 5,
+      "materials": [
+        {
+          "materialId": "vineberry_cluster",
+          "amount": 3
+        },
+        {
+          "materialId": "honey",
+          "amount": 1
+        },
+        {
+          "materialId": "fiddlehead",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "marinated_greens",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 6,
+      "materials": [
+        {
+          "materialId": "sap",
+          "amount": 3
+        },
+        {
+          "materialId": "magecap",
+          "amount": 2
+        },
+        {
+          "materialId": "fiddlehead",
+          "amount": 2
+        },
+        {
+          "materialId": "smoke_puff",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "roasted_crust_pie",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "volture_egg",
+          "amount": 1
+        },
+        {
+          "materialId": "vineberry_cluster",
+          "amount": 2
+        },
+        {
+          "materialId": "barley_flour",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "fiery_svinstew",
+    "stationId": "cauldron",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 5,
+      "materials": [
+        {
+          "materialId": "asksvin_tail",
+          "amount": 1
+        },
+        {
+          "materialId": "vineberry_cluster",
+          "amount": 2
+        },
+        {
+          "materialId": "smoke_puff",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "piquant_pie",
+    "stationId": "food_preparation_table",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "asksvin_tail",
+          "amount": 2
+        },
+        {
+          "materialId": "vineberry_cluster",
+          "amount": 2
+        },
+        {
+          "materialId": "barley_flour",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "bell",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bell_fragment",
+          "amount": 3
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "black_metal_missile",
+    "stationId": "artisan_table",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "wood",
+          "amount": 10
+        },
+        {
+          "materialId": "black_metal",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "bracelets_of_the_brave",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "black_metal",
+          "amount": 5
+        },
+        {
+          "materialId": "lox_pelt",
+          "amount": 5
+        },
+        {
+          "materialId": "lox_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "brimstone",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "flametal",
+          "amount": 5
+        },
+        {
+          "materialId": "sulfur",
+          "amount": 5
+        },
+        {
+          "materialId": "molten_core",
+          "amount": 1
+        },
+        {
+          "materialId": "morgen_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "bronze_pendant",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bronze",
+          "amount": 5
+        },
+        {
+          "materialId": "bear_trophy",
+          "amount": 1
+        },
+        {
+          "materialId": "ruby",
+          "amount": 3
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "cold_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "fenring_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "crystal_heart",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "silver",
+          "amount": 5
+        },
+        {
+          "materialId": "crystal",
+          "amount": 5
+        },
+        {
+          "materialId": "stone_golem_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "evasion_mantle",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "black_metal",
+          "amount": 5
+        },
+        {
+          "materialId": "fuling_berserker_trophy",
+          "amount": 1
+        },
+        {
+          "materialId": "linen_thread",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "fins_of_destiny",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "chitin",
+          "amount": 5
+        },
+        {
+          "materialId": "serpent_scale",
+          "amount": 5
+        },
+        {
+          "materialId": "serpent_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "flesh_rippers",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fenris_hair",
+          "amount": 10
+        },
+        {
+          "materialId": "fenris_claw",
+          "amount": 6
+        },
+        {
+          "materialId": "silver",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 2,
+        "materials": [
+          {
+            "materialId": "fenris_hair",
+            "amount": 1
+          },
+          {
+            "materialId": "fenris_claw",
+            "amount": 1
+          },
+          {
+            "materialId": "silver",
+            "amount": 1
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 3,
+        "materials": [
+          {
+            "materialId": "fenris_hair",
+            "amount": 2
+          },
+          {
+            "materialId": "fenris_claw",
+            "amount": 2
+          },
+          {
+            "materialId": "silver",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 4,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "fenris_hair",
+            "amount": 3
+          },
+          {
+            "materialId": "fenris_claw",
+            "amount": 3
+          },
+          {
+            "materialId": "silver",
+            "amount": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "frosty_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "drake_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "grausten_payload",
+    "stationId": "artisan_table",
+    "outputAmount": 5,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "grausten",
+          "amount": 10
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "heart_of_the_forest",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bronze",
+          "amount": 5
+        },
+        {
+          "materialId": "ancient_seed",
+          "amount": 5
+        },
+        {
+          "materialId": "greydwarf_shaman_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "horn_of_celebration",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bronze",
+          "amount": 2
+        },
+        {
+          "materialId": "troll_hide",
+          "amount": 2
+        },
+        {
+          "materialId": "iron",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "hot_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "warrior_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "iron_brooch",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "iron",
+          "amount": 5
+        },
+        {
+          "materialId": "ancient_bark",
+          "amount": 5
+        },
+        {
+          "materialId": "leech_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "j_rmundling",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "flametal",
+          "amount": 5
+        },
+        {
+          "materialId": "refined_eitr",
+          "amount": 5
+        },
+        {
+          "materialId": "bloodstone",
+          "amount": 1
+        },
+        {
+          "materialId": "fallen_valkyrie_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "misty_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "lox_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "mossy_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "troll_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "nidh_gg",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "charred_bone",
+          "amount": 3
+        },
+        {
+          "materialId": "flametal",
+          "amount": 12
+        },
+        {
+          "materialId": "asksvin_hide",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 2,
+        "materials": [
+          {
+            "materialId": "flametal",
+            "amount": 10
+          },
+          {
+            "materialId": "asksvin_hide",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 3,
+        "materials": [
+          {
+            "materialId": "flametal",
+            "amount": 20
+          },
+          {
+            "materialId": "asksvin_hide",
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "targetLevel": 4,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "flametal",
+            "amount": 30
+          },
+          {
+            "materialId": "asksvin_hide",
+            "amount": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "nimble_anklet",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "iron",
+          "amount": 5
+        },
+        {
+          "materialId": "withered_bone",
+          "amount": 5
+        },
+        {
+          "materialId": "surtling_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "paws_of_the_bear",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bear_hide",
+          "amount": 2
+        },
+        {
+          "materialId": "bear_paw",
+          "amount": 2
+        },
+        {
+          "materialId": "leather_scraps",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 2,
+        "materials": [
+          {
+            "materialId": "bear_hide",
+            "amount": 2
+          },
+          {
+            "materialId": "leather_scraps",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 3,
+        "materials": [
+          {
+            "materialId": "bear_hide",
+            "amount": 4
+          },
+          {
+            "materialId": "leather_scraps",
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "targetLevel": 4,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "bear_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "leather_scraps",
+            "amount": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "pulsating_earrings",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "carapace",
+          "amount": 5
+        },
+        {
+          "materialId": "refined_eitr",
+          "amount": 5
+        },
+        {
+          "materialId": "gjall_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "resounding_shackle",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "refined_eitr",
+          "amount": 5
+        },
+        {
+          "materialId": "scale_hide",
+          "amount": 5
+        },
+        {
+          "materialId": "mandible",
+          "amount": 1
+        },
+        {
+          "materialId": "seeker_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "scythe",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "scythe_handle",
+          "amount": 1
+        },
+        {
+          "materialId": "silver",
+          "amount": 6
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 2,
+        "materials": [
+          {
+            "materialId": "silver",
+            "amount": 5
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 3,
+        "materials": [
+          {
+            "materialId": "silver",
+            "amount": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "sticky_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "abomination_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "stingy_fishing_bait",
+    "stationId": "cauldron",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "fishing_bait",
+          "amount": 20
+        },
+        {
+          "materialId": "fuling_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "tankard",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "finewood",
+          "amount": 5
+        },
+        {
+          "materialId": "resin",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "vilebone_maulclaws",
+    "stationId": "black_forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "bear_hide",
+          "amount": 2
+        },
+        {
+          "materialId": "vile_ribcage",
+          "amount": 2
+        },
+        {
+          "materialId": "black_metal",
+          "amount": 2
+        },
+        {
+          "materialId": "linen_thread",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 2,
+        "materials": [
+          {
+            "materialId": "bear_hide",
+            "amount": 1
+          },
+          {
+            "materialId": "vile_ribcage",
+            "amount": 1
+          },
+          {
+            "materialId": "black_metal",
+            "amount": 1
+          },
+          {
+            "materialId": "linen_thread",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 3,
+        "materials": [
+          {
+            "materialId": "bear_hide",
+            "amount": 2
+          },
+          {
+            "materialId": "vile_ribcage",
+            "amount": 2
+          },
+          {
+            "materialId": "black_metal",
+            "amount": 2
+          },
+          {
+            "materialId": "linen_thread",
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "targetLevel": 4,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "bear_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "vile_ribcage",
+            "amount": 3
+          },
+          {
+            "materialId": "black_metal",
+            "amount": 3
+          },
+          {
+            "materialId": "linen_thread",
+            "amount": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "wisplight",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "silver",
+          "amount": 1
+        },
+        {
+          "materialId": "wisp",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "wolf_sight",
+    "stationId": "forge",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "silver",
+          "amount": 5
+        },
+        {
+          "materialId": "wolf_fang",
+          "amount": 5
+        },
+        {
+          "materialId": "fenring_trophy",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "wooden_greatsword",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "wood",
+          "amount": 5
+        },
+        {
+          "materialId": "finewood",
+          "amount": 3
+        },
+        {
+          "materialId": "corewood",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 2,
+        "materials": [
+          {
+            "materialId": "wood",
+            "amount": 1
+          },
+          {
+            "materialId": "finewood",
+            "amount": 10
+          },
+          {
+            "materialId": "corewood",
+            "amount": 2
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 3,
+        "materials": [
+          {
+            "materialId": "wood",
+            "amount": 2
+          },
+          {
+            "materialId": "finewood",
+            "amount": 20
+          },
+          {
+            "materialId": "corewood",
+            "amount": 4
+          }
+        ]
+      },
+      {
+        "targetLevel": 4,
+        "stationLevel": 4,
+        "materials": [
+          {
+            "materialId": "wood",
+            "amount": 3
+          },
+          {
+            "materialId": "finewood",
+            "amount": 30
+          },
+          {
+            "materialId": "corewood",
+            "amount": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "itemId": "wooden_missile",
+    "stationId": "artisan_table",
+    "outputAmount": 20,
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "corewood",
+          "amount": 5
+        },
+        {
+          "materialId": "feathers",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "ashwood_door",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "flametal",
+          "amount": 1
+        },
+        {
+          "materialId": "ashwood",
+          "amount": 5
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "darkwood_gate",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "wood",
+          "amount": 16
+        },
+        {
+          "materialId": "iron",
+          "amount": 4
+        },
+        {
+          "materialId": "tar",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "flametal_gate",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "flametal",
+          "amount": 16
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "hexagonal_gate",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "yggdrasil_wood",
+          "amount": 8
+        },
+        {
+          "materialId": "copper",
+          "amount": 8
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "sharp_stakes",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "wood",
+          "amount": 6
+        },
+        {
+          "materialId": "corewood",
+          "amount": 4
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "dvergr_sharp_stakes",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "yggdrasil_wood",
+          "amount": 5
+        },
+        {
+          "materialId": "iron",
+          "amount": 2
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "dvergr_stakewall",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "yggdrasil_wood",
+          "amount": 8
+        },
+        {
+          "materialId": "iron",
+          "amount": 8
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "ashwood_stakewall",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "ashwood",
+          "amount": 6
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "trap",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "black_metal",
+          "amount": 5
+        },
+        {
+          "materialId": "bronze_nails",
+          "amount": 10
+        },
+        {
+          "materialId": "mechanical_spring",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "ward",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "finewood",
+          "amount": 5
+        },
+        {
+          "materialId": "greydwarf_eye",
+          "amount": 5
+        },
+        {
+          "materialId": "surtling_core",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
+  },
+  {
+    "itemId": "obliterator",
+    "stationId": "workbench",
+    "craft": {
+      "targetLevel": 1,
+      "stationLevel": 1,
+      "materials": [
+        {
+          "materialId": "iron",
+          "amount": 8
+        },
+        {
+          "materialId": "copper",
+          "amount": 4
+        },
+        {
+          "materialId": "thunder_stone",
+          "amount": 1
+        }
+      ]
+    },
+    "upgrades": []
   }
 ]
