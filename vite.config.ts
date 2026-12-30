@@ -19,6 +19,7 @@ const localApi: Plugin = {
 export default defineConfig({
   plugins: [react(), localApi],
   resolve: { alias: { "@": fileURLToPath(new URL(".", import.meta.url)) } },
-  server: { port: 3000 },
-  preview: { port: 3000 },
+  // Puerto fijo: la lista se guarda por dirección, así que no debe cambiar solo.
+  server: { port: 3001, strictPort: true },
+  preview: { port: 3001, strictPort: true },
 });

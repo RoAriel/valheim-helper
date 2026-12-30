@@ -10,6 +10,7 @@
     "dev": "vite",
     "build": "vite build",
     "start": "vite preview",
+    "app": "vite build && vite preview",
     "data:check": "node --experimental-strip-types scripts/data-check.mts",
     "data:snapshot": "node --experimental-strip-types scripts/data-snapshot.mts",
     "data:diff": "node --experimental-strip-types scripts/data-diff.mts",

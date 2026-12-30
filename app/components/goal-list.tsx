@@ -1,11 +1,35 @@
 import { byId, items, stations } from "@/data/catalog";
-import { summarizeList, type Goal, type GoalList } from "@/data/goal-list";
+import { sanitizeList, summarizeList, type Goal, type GoalList } from "@/data/goal-list";
 
 type Props = { list: GoalList; onChange: (list: GoalList) => void; onOpenItem: (itemId: string) => void };
 const whole = (value: string, min: number) => Math.max(min, Math.floor(Number(value)) || 0);
 
+function download(list: GoalList) {
+  const url = URL.createObjectURL(new Blob([JSON.stringify(list, null, 2)], { type: "application/json" }));
+  Object.assign(document.createElement("a"), { href: url, download: "valheim-mi-lista.json" }).click();
+  URL.revokeObjectURL(url);
+}
+
+function Backup({ list, onChange }: Pick<Props, "list" | "onChange">) {
+  return <div className="goal-backup">
+    {list.goals.length > 0 && <button onClick={() => download(list)}>Exportar lista</button>}
+    <label>Importar lista (reemplaza la actual) <input type="file" accept="application/json" onChange={async (event) => {
+      const file = event.target.files?.[0];
+      event.target.value = "";
+      if (!file) return;
+      try {
+        const next = sanitizeList(JSON.parse(await file.text()));
+        if (next.goals.length) onChange(next);
+        else window.alert("El archivo no tiene objetivos válidos.");
+      } catch {
+        window.alert("No se pudo leer el archivo.");
+      }
+    }} /></label>
+  </div>;
+}
+
 export function GoalListView({ list, onChange, onOpenItem }: Props) {
-  if (!list.goals.length) return <div className="goal-list goal-empty"><h2>Tu lista está vacía</h2><p>Abrí una ficha del catálogo y tocá «Agregar a mi lista». Acá vas a ver qué juntar y dónde.</p></div>;
+  if (!list.goals.length) return <div className="goal-list goal-empty"><h2>Tu lista está vacía</h2><p>Abrí una ficha del catálogo y tocá «Agregar a mi lista». Acá vas a ver qué juntar y dónde.</p><Backup list={list} onChange={onChange} /></div>;
 
   const { rows, route, stations: needed } = summarizeList(list);
   const complete = rows.filter((row) => !row.missing).length;
@@ -19,6 +43,7 @@ export function GoalListView({ list, onChange, onOpenItem }: Props) {
       <progress value={complete} max={rows.length} aria-label="Materiales completos" />
     </header>
     <aside>
+      <Backup list={list} onChange={onChange} />
       <h3>Objetivos</h3>
       <ul>{list.goals.map((goal) => {
         const item = byId(items, goal.itemId)!;

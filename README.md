@@ -71,7 +71,7 @@ pnpm dev
 La aplicación queda disponible normalmente en:
 
 ```text
-http://localhost:3000/
+http://localhost:3001/
 ```
 
 Para ejecutar la validación automatizada del catálogo y la compilación:
