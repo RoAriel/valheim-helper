@@ -166,3 +166,15 @@ El flujo de mantenimiento puede generar un snapshot externo temporal con `pnpm d
 El catálogo cubre los biomas jugables actuales dentro del alcance funcional: Praderas, Bosque Negro, Pantanos, Montañas, Llanuras, Tierras de Niebla, Tierras Cenicientas y Océano.
 
 La versión queda en mantenimiento estable hasta la publicación de Valheim `1.0`. Mientras tanto sólo corresponden correcciones concretas, seguridad y documentación. Cuando cambie el juego se reactivará el [flujo de actualización](docs/actualizacion-de-datos.md), siempre con revisión humana antes de modificar los JSON productivos.
+
+## Uso diario
+
+- `pnpm app`: compila y sirve la app en `http://localhost:3001/`. El puerto es fijo porque la lista se guarda por dirección; si está ocupado, el arranque falla en lugar de usar otro.
+- **Mi lista → Exportar / Importar:** respaldo en un archivo JSON.
+- **Sin verificar:** las fichas dudosas lo indican y se listan en Mantenimiento. «Ya lo confirmé» se guarda en tu navegador.
+
+## Después de un parche del juego
+
+1. `pnpm data:novedades` muestra lo nuevo, cambiado o quitado en Jötunn desde la última revisión.
+2. Actualizá los JSON de `data/` y corré `pnpm test`.
+3. `pnpm data:novedades --aceptar` guarda ese estado como la nueva base.
