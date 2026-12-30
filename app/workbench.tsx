@@ -1,3 +1,4 @@
+import { UnverifiedList } from "./components/unverified";
 import { addGoal } from "@/data/goal-list";
 import { useGoalList } from "./use-goal-list";
 import { GoalListView } from "./components/goal-list";
@@ -256,6 +257,7 @@ export default function Workbench() {
       {activeView === "list" ? <div id="list-panel" role="tabpanel" aria-labelledby="list-tab">
         <GoalListView list={goalList} onChange={setGoalList} onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
       </div> : activeView !== "catalog" ? <div id="maintenance-panel" role="tabpanel" aria-labelledby="maintenance-tab">
+        <UnverifiedList onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
         {activeView === "review"
           ? <ReviewWorkspace onBack={() => setActiveView("maintenance")} />
           : <MaintenanceWorkspace loading={updateLoading} onCheckUpdates={checkUpdates} onOpenReview={() => setActiveView("review")} updateButtonRef={updateButtonRef} />}

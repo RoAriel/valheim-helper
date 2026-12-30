@@ -5,6 +5,7 @@ import {
   stationRequirement, stations,
 } from "@/data/catalog";
 import { forgeDataVersion, forgeIdol } from "@/data/forge-idols";
+import { UnverifiedNotice } from "./unverified";
 
 export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, listLevel, onAddGoal }: { listLevel?: number; onAddGoal: (level: number) => void; itemId: string; detailRef: Ref<HTMLElement>; onBackToResults: () => void; onSelectItem: (itemId: string) => void }) {
   const selected = byId(items, itemId)!;
@@ -32,6 +33,7 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, l
       {recipe.craft.materials.map((cost) => <Ingredient key={ingredientKey(cost)} cost={cost} onSelectItem={onSelectItem} />)}
     </section>
     <GoalPlanSection key={selected.id} itemId={selected.id} listLevel={listLevel} onAddGoal={onAddGoal} />
+    <UnverifiedNotice itemId={selected.id} />
     {idol && <section className="field-block" aria-label="Forja del Potencial">
       <div className="field-block-title"><h3>Forja del Potencial</h3><span>Montaña</span></div>
       <p className="field-output"><strong>×1 {idol.nameEs}</strong> ({idol.nameEn}) por intento, sin otros materiales.</p>
