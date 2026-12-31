@@ -1159,40 +1159,10 @@
     ]
   },
   {
-    "id": "dn_weapon_mould",
-    "name": {
-      "es": "Aldeas abandonadas, Mörkhalla y túneles del Deep North",
-      "en": "Weapon Mould"
-    },
-    "biomeIds": [
-      "deep_north"
-    ]
-  },
-  {
     "id": "dn_timber",
     "name": {
       "es": "Árboles del Deep North",
       "en": "Timber"
-    },
-    "biomeIds": [
-      "deep_north"
-    ]
-  },
-  {
-    "id": "dn_north",
-    "name": {
-      "es": "Deep North (ubicación exacta sin verificar)",
-      "en": "North"
-    },
-    "biomeIds": [
-      "deep_north"
-    ]
-  },
-  {
-    "id": "dn_armor_mould",
-    "name": {
-      "es": "Krigen y Hexen",
-      "en": "Armor Mould"
     },
     "biomeIds": [
       "deep_north"
@@ -1666,6 +1636,36 @@
     },
     "biomeIds": [
       "black_forest"
+    ]
+  },
+  {
+    "id": "mould_weapon",
+    "name": {
+      "es": "Winding Tunnels, Memorial Sites, Mörkhalla y Abandoned Villages",
+      "en": "Winding Tunnels, Memorial Sites, Mörkhalla y Abandoned Villages"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "mould_krigen",
+    "name": {
+      "es": "Krigen",
+      "en": "Krigen"
+    },
+    "biomeIds": [
+      "deep_north"
+    ]
+  },
+  {
+    "id": "mould_hexen",
+    "name": {
+      "es": "Hexen",
+      "en": "Hexen"
+    },
+    "biomeIds": [
+      "deep_north"
     ]
   }
 ]

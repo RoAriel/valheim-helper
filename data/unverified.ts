@@ -1,3 +1,4 @@
+import checked from "./wiki-checked.json" with { type: "json" };
 import { tn } from "./language.ts";
 import { items, materials, recipes, sources } from "./catalog.ts";
 
@@ -7,7 +8,9 @@ export function unverifiedReasons(itemId: string): string[] {
   const recipe = recipes.find((entry) => entry.itemId === itemId);
   if (!item || !recipe) return [];
   const reasons = new Set<string>();
-  if (item.stageBiomeId === "deep_north") reasons.add("Contenido 1.0: receta, estación y nivel");
+  const inWiki = checked.itemIds.includes(itemId);
+  if (item.stageBiomeId === "deep_north" && !inWiki) reasons.add("Contenido 1.0: receta, estación y nivel");
+  else if (inWiki && recipe.upgrades.length && !item.name.en.includes("Protector")) reasons.add("Niveles de mejora");
   if (item.description.includes("sin verificar")) reasons.add("Estación y nivel");
   for (const step of [recipe.craft, ...recipe.upgrades]) {
     for (const cost of step.materials) {

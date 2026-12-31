@@ -14991,16 +14991,16 @@
       "stationLevel": 4,
       "materials": [
         {
-          "materialId": "bloodgold",
-          "amount": 20
-        },
-        {
           "materialId": "mould_nord_knucklechains",
           "amount": 1
         },
         {
-          "materialId": "timberwood",
-          "amount": 10
+          "materialId": "bloodgold",
+          "amount": 20
+        },
+        {
+          "materialId": "long_claws",
+          "amount": 2
         }
       ]
     },
@@ -17512,7 +17512,36 @@
         }
       ]
     },
-    "upgrades": []
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 15
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 30
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "itemId": "breastplate_of_the_protector",
@@ -17539,7 +17568,44 @@
         }
       ]
     },
-    "upgrades": []
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 15
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "leather_straps",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 30
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "leather_straps",
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "itemId": "trousers_of_the_protector",
@@ -17566,7 +17632,44 @@
         }
       ]
     },
-    "upgrades": []
+    "upgrades": [
+      {
+        "targetLevel": 2,
+        "stationLevel": 5,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 15
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 3
+          },
+          {
+            "materialId": "leather_straps",
+            "amount": 3
+          }
+        ]
+      },
+      {
+        "targetLevel": 3,
+        "stationLevel": 6,
+        "materials": [
+          {
+            "materialId": "bloodgold",
+            "amount": 30
+          },
+          {
+            "materialId": "moose_hide",
+            "amount": 6
+          },
+          {
+            "materialId": "leather_straps",
+            "amount": 6
+          }
+        ]
+      }
+    ]
   },
   {
     "itemId": "cooked_moose_meat",
