@@ -318,7 +318,8 @@ export function buildGoalPlan(itemId: string, targetLevel = 1): GoalPlan {
         if (!itemRecipe) throw new Error(`Objeto ingrediente sin receta: ${cost.itemId}`);
         resolvingItems.add(cost.itemId);
         stationIds.add(itemRecipe.stationId);
-        expandIngredients(itemRecipe.craft.materials, multiplier * cost.amount);
+        // Si la receta intermedia rinde varias unidades, solo se fabrica lo necesario.
+        expandIngredients(itemRecipe.craft.materials, Math.ceil((multiplier * cost.amount) / (itemRecipe.outputAmount ?? 1)));
         resolvingItems.delete(cost.itemId);
         return;
       }
