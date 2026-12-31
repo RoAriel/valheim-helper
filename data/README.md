@@ -59,24 +59,12 @@ La visión general del proyecto y el mapa de documentos se encuentran en [`../do
 
 Al ampliar el catálogo, se debe actualizar también `functional-crafting-audit.json` después de contrastar el inventario con la fuente de referencia. La prueba impide publicar objetos sin clasificar, recetas ausentes o una cobertura distinta de la auditada.
 
-Los datos que no puedan verificarse no se inventan ni se publican: se dejan fuera del catálogo hasta contar con una fuente confirmable.
+Lo que no pueda confirmarse se publica solo si queda marcado como sin verificar (ver `unverified.ts`).
 
-## Diagnóstico de versiones
+## Archivos agregados en 1.0
 
-El chequeo de solo lectura reutilizado por la interfaz también está disponible en terminal:
+- `forge-idols.json`: ídolo de la Forja del Potencial por objeto (lo genera `scripts/forge-idols.mts`).
+- `wiki-checked.json`: fichas contrastadas con la wiki.
+- `jotunn-baseline.json`: base de comparación de `pnpm data:novedades`.
 
-```bash
-pnpm data:check
-pnpm data:check --json
-pnpm data:check --strict
-```
-
-El modo `--strict` devuelve código `1` cuando recomienda una revisión, código `2` si ninguna fuente permite concluir y `0` cuando no detecta versiones posteriores. El comando no modifica archivos.
-
-Cuando el diagnóstico recomiende revisar, `pnpm data:snapshot` genera fuera de `data/` un inventario temporal normalizado de recetas y construcciones de Jötunn. `pnpm data:diff` lo compara con el catálogo y `pnpm data:classify` agrupa las entradas externas pendientes con evidencia y confianza. Ninguno de estos comandos aplica diferencias automáticamente.
-
-Después de revisar el informe, `pnpm data:candidates --write` actualiza explícitamente `update-candidates.json` para que la pestaña **Revisión de datos** pueda mostrar el inventario. `--write` es obligatorio para evitar sobrescrituras accidentales.
-
-`pnpm data:review` permite aprobar, rechazar u omitir cada pendiente en terminal. Las decisiones son editoriales, se conservan al regenerar el archivo y nunca modifican automáticamente el catálogo productivo.
-
-El procedimiento completo, la matriz de verificación y los criterios para publicar una nueva versión se mantienen en [`../docs/actualizacion-de-datos.md`](../docs/actualizacion-de-datos.md).
+`update-candidates.json` se conserva como registro histórico. El proceso tras un parche está en [`../docs/actualizacion-de-datos.md`](../docs/actualizacion-de-datos.md).

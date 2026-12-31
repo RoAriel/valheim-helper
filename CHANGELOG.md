@@ -1,5 +1,29 @@
 # Cambios
 
+## Sin versionar · diciembre 2026
+
+### Plataforma
+- De vinext + Cloudflare Workers a Vite + React, solo local. Se quitaron Docker y el despliegue web.
+- Puerto fijo 3001 y `pnpm app` para compilar y servir.
+
+### Catálogo (505 objetos, datos Jötunn 1.0.7)
+- Forja del Potencial e ídolos por objeto.
+- Deep North: armas, armaduras, comidas, munición, estaciones y objetos especiales.
+- Se resolvieron los 180 candidatos editoriales pendientes.
+- Recetas de fabricación contrastadas con la wiki y mejoras de Protector.
+- La auditoría completa sigue referida a 0.221.12.
+
+### Funciones
+- Mi lista: objetivos, inventario, ruta por bioma, exportar e importar.
+- Selector ES / EN para nombres del juego; biomas siempre en inglés.
+- Pestaña Por confirmar y marca «Ya lo confirmé».
+- `pnpm data:novedades` para revisar parches.
+- Se quitaron Mantenimiento, la revisión editorial y el chequeo contra GitHub.
+
+### Correcciones
+- Detección de versiones 1.x.
+- Los objetos intermedios que rinden varias unidades ya no inflan los materiales.
+
 ## Infraestructura — 2026-08-15
 
 - Se añadió una configuración reproducible para publicar la aplicación `1.2.0` en Cloudflare Workers sin depender del router doméstico.
