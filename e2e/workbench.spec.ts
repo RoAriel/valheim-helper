@@ -212,74 +212,19 @@ test("las tarjetas de comida muestran propiedades comparables", async ({ page })
   await expect(seekerAspic).toContainText("25 min");
 });
 
-test("el chequeo informa novedades sin modificar el catálogo", async ({ page }) => {
-  await page.route("**/api/update-status", async (route) => route.fulfill({
-    contentType: "application/json",
-    body: JSON.stringify({
-      checkedAt: "2026-08-12T17:00:00.000Z",
-      current: { appVersion: "1.0.1", catalogVersion: "0.1.20", gameVersion: "0.221.12", dataUpdatedAt: "2026-08-07" },
-      latest: { appVersion: "1.0.2", catalogVersion: "0.1.21", stableGameVersion: "0.222.1", jotunnGameVersion: "0.222.1" },
-      updates: { app: true, catalog: true, gameData: true },
-      status: "review-recommended",
-      recommendation: "Hay novedades respecto de esta instalación. Actualizá el repositorio o revisá las fuentes antes de regenerar la información base.",
-      sources: [
-        { id: "valheim_official", label: "Noticias oficiales de Valheim en Steam", url: "https://store.steampowered.com/news/app/892970", status: "available", version: "0.222.1", detail: "Última versión estable anunciada: 0.222.1" },
-        { id: "jotunn_recipes", label: "Inventario de recetas de Jötunn", url: "https://valheim-modding.github.io/Jotunn/data/objects/recipe-list.html", status: "available", version: "0.222.1", detail: "Volcado generado para Valheim 0.222.1" },
-        { id: "github_catalog", label: "Catálogo publicado en GitHub", url: "https://github.com/RoAriel/valheim-helper", status: "available", version: "0.1.21", detail: "App 1.0.2 · catálogo 0.1.21 · Valheim 0.222.1" },
-      ],
-    }),
-  }));
-  await page.goto("/");
-  await page.getByRole("tab", { name: /Mantenimiento/ }).click();
-  const updateButton = page.getByRole("button", { name: "Comprobar ahora" });
-  await updateButton.click();
-  const panel = page.getByRole("dialog", { name: "Actualizaciones" });
-  await expect(panel).toBeVisible();
-  await expect(page.getByRole("button", { name: "Cerrar estado de actualizaciones" })).toBeFocused();
-  await expect(panel).toContainText("Revisión recomendada");
-  await expect(panel).toContainText("Estable detectada: 0.222.1");
-  await expect(panel).toContainText("no cambia los datos instalados");
-  await page.keyboard.press("Escape");
-  await expect(panel).toBeHidden();
-  await expect(updateButton).toBeFocused();
-});
-
 test("las pestañas responden a teclado y exponen sus paneles", async ({ page }) => {
   await page.goto("/");
   const catalogTab = page.getByRole("tab", { name: "Catálogo" });
-  const maintenanceTab = page.getByRole("tab", { name: /Mantenimiento/ });
+  const maintenanceTab = page.getByRole("tab", { name: /Por confirmar/ });
   await catalogTab.focus();
   await page.keyboard.press("ArrowRight");
   await expect(page.getByRole("tab", { name: "Mi lista" })).toBeFocused();
   await page.keyboard.press("ArrowRight");
   await expect(maintenanceTab).toBeFocused();
   await expect(maintenanceTab).toHaveAttribute("aria-selected", "true");
-  await expect(page.getByRole("tabpanel", { name: /Mantenimiento/ })).toBeVisible();
+  await expect(page.getByRole("tabpanel", { name: /Por confirmar/ })).toBeVisible();
   await page.keyboard.press("Home");
   await expect(catalogTab).toBeFocused();
   await expect(page.getByRole("tabpanel", { name: "Catálogo" })).toBeVisible();
 });
 
-test("la revisión de datos separa candidatos pendientes del catálogo", async ({ page }) => {
-  await page.goto("/");
-  await page.getByRole("tab", { name: /Mantenimiento/ }).click();
-  await page.getByRole("button", { name: "Abrir revisión de datos" }).click();
-  await expect(page.getByRole("heading", { name: "Objetos pendientes" })).toBeVisible();
-  await expect(page.getByText("Vista de solo lectura")).toBeVisible();
-  await expect(page.getByText("0", { exact: true }).first()).toBeVisible();
-
-  await page.getByRole("button", { name: "Funcionales", exact: true }).click();
-  await page.getByLabel("Mostrar aprobados, rechazados, conocidos y excluidos").check();
-  await page.getByLabel("Familia").selectOption("consumable");
-  await expect(page.locator(".field-candidate").first()).toBeVisible();
-  await expect(page.locator(".field-candidate-grid")).toContainText("Consumibles");
-
-  const search = page.getByRole("textbox", { name: "Buscar candidatos" });
-  await search.fill("Recipe_Feaster");
-  await expect(page.getByRole("heading", { name: "Serving Tray" })).toBeVisible();
-
-  await page.getByRole("button", { name: "Volver a Mantenimiento" }).click();
-  await expect(page.getByRole("heading", { name: "Mantenimiento", exact: true })).toBeVisible();
-  await page.getByRole("tab", { name: "Catálogo" }).click();
-  await expect(page.getByRole("heading", { name: "¿Qué querés preparar?" })).toBeVisible();
-});

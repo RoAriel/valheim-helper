@@ -1,11 +1,11 @@
 import { useSyncExternalStore } from "react";
 import { getLanguage, setLanguage, subscribeLanguage } from "@/data/language";
 import { tn } from "@/data/language";
-import { UnverifiedList } from "./components/unverified";
+import { UnverifiedList, usePendingCount } from "./components/unverified";
 import { addGoal } from "@/data/goal-list";
 import { useGoalList } from "./use-goal-list";
 import { GoalListView } from "./components/goal-list";
-import { useCallback, useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import {
   biomes,
   byId,
@@ -13,11 +13,6 @@ import {
   subcategories,
 } from "@/data/catalog";
 import { filterCatalogItems, resolveSelectedItem, type CatalogCategory, type FoodFocus, type InfrastructureFocus } from "@/data/catalog-filters";
-import type { UpdateDiagnosis } from "@/data/update-check";
-import { updateCandidates } from "@/data/update-candidates";
-import { ReviewWorkspace } from "./components/review-workspace";
-import { UpdateDialog } from "./components/update-dialog";
-import { MaintenanceWorkspace } from "./components/maintenance-workspace";
 import { ItemDetail } from "./components/item-detail";
 import { AppHeader, BiomeNavigation, ItemList } from "./components/catalog-navigation";
 import { catalogCategories } from "./catalog-categories";
@@ -66,7 +61,7 @@ function urlForNavigation(state: NavigationState) {
 }
 
 export default function Workbench() {
-  const [activeView, setActiveView] = useState<"catalog" | "list" | "maintenance" | "review">("catalog");
+  const [activeView, setActiveView] = useState<"catalog" | "list" | "verify">("catalog");
   const [biomeId, setBiomeId] = useState("all");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CatalogCategory>("Todos");
@@ -76,13 +71,9 @@ export default function Workbench() {
   const [selectedId, setSelectedId] = useState(items[0].id);
   const [goalList, setGoalList] = useGoalList();
   const language = useSyncExternalStore(subscribeLanguage, getLanguage, getLanguage);
-  const [updateDiagnosis, setUpdateDiagnosis] = useState<UpdateDiagnosis | null>(null);
-  const [updateOpen, setUpdateOpen] = useState(false);
-  const [updateLoading, setUpdateLoading] = useState(false);
-  const [updateError, setUpdateError] = useState("");
+  const pending = usePendingCount();
   const detailRef = useRef<HTMLElement>(null);
   const catalogRef = useRef<HTMLElement>(null);
-  const updateButtonRef = useRef<HTMLButtonElement>(null);
   const navigationReady = useRef(false);
 
   const filteredItems = useMemo(
@@ -149,9 +140,8 @@ export default function Workbench() {
     return () => window.removeEventListener("keydown", handleEscape);
   }, [biomeId, category, foodFocus, infrastructureFocus, query, selectedId, subcategoryId]);
 
-  const closeUpdates = useCallback(() => setUpdateOpen(false), []);
 
-  function selectSection(nextSection: "catalog" | "list" | "maintenance") {
+  function selectSection(nextSection: "catalog" | "list" | "verify") {
     setActiveView(nextSection);
     requestAnimationFrame(() => document.getElementById(`${nextSection}-tab`)?.focus());
   }
@@ -160,9 +150,9 @@ export default function Workbench() {
     if (!(["ArrowLeft", "ArrowRight", "Home", "End"] as string[]).includes(event.key)) return;
     event.preventDefault();
     if (event.key === "Home") return selectSection("catalog");
-    if (event.key === "End") return selectSection("maintenance");
-    const tabs = ["catalog", "list", "maintenance"] as const;
-    const current = tabs.indexOf(activeView === "review" ? "maintenance" : activeView);
+    if (event.key === "End") return selectSection("verify");
+    const tabs = ["catalog", "list", "verify"] as const;
+    const current = tabs.indexOf(activeView);
     selectSection(tabs[(current + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length]);
   }
 
@@ -236,35 +226,17 @@ export default function Workbench() {
     setInfrastructureFocus(nextFocus);
   }
 
-  async function checkUpdates() {
-    setUpdateOpen(true);
-    setUpdateLoading(true);
-    setUpdateError("");
-    try {
-      const response = await fetch("/api/update-status", { cache: "no-store" });
-      if (!response.ok) throw new Error(`El servidor respondió HTTP ${response.status}`);
-      setUpdateDiagnosis(await response.json() as UpdateDiagnosis);
-    } catch (error) {
-      setUpdateError(error instanceof Error ? error.message : "No se pudo completar el diagnóstico");
-    } finally {
-      setUpdateLoading(false);
-    }
-  }
 
   return (
     <main className="field-sample">
       <p className="sr-only" aria-live="polite">{selected ? `Objeto seleccionado: ${tn(selected.name)}` : "No hay objetos en los resultados"}</p>
-      <AppHeader language={language} onLanguage={setLanguage} activeView={activeView} pending={updateCandidates.candidates.filter((entry) => entry.reviewStatus === "pending").length} onSelect={selectSection} onKeyDown={navigateTabs} />
+      <AppHeader language={language} onLanguage={setLanguage} activeView={activeView} pending={pending} onSelect={selectSection} onKeyDown={navigateTabs} />
 
-      {updateOpen && <UpdateDialog diagnosis={updateDiagnosis} loading={updateLoading} error={updateError} onRetry={checkUpdates} onClose={closeUpdates} returnFocusRef={updateButtonRef} />}
 
       {activeView === "list" ? <div id="list-panel" role="tabpanel" aria-labelledby="list-tab">
         <GoalListView list={goalList} onChange={setGoalList} onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
-      </div> : activeView !== "catalog" ? <div id="maintenance-panel" role="tabpanel" aria-labelledby="maintenance-tab">
+      </div> : activeView === "verify" ? <div id="verify-panel" role="tabpanel" aria-labelledby="verify-tab">
         <UnverifiedList onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
-        {activeView === "review"
-          ? <ReviewWorkspace onBack={() => setActiveView("maintenance")} />
-          : <MaintenanceWorkspace loading={updateLoading} onCheckUpdates={checkUpdates} onOpenReview={() => setActiveView("review")} updateButtonRef={updateButtonRef} />}
       </div> : <section id="catalog-panel" role="tabpanel" aria-labelledby="catalog-tab" className="field-layout">
         <BiomeNavigation selectedId={biomeId} onSelect={selectBiome} />
 

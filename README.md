@@ -40,7 +40,7 @@ Aplicación de consulta para saber qué se necesita para fabricar y mejorar obje
 - Navegación por teclado y anuncios accesibles en pestañas, resultados, selección y diagnóstico de actualizaciones.
 - Regreso directo desde la ficha móvil a los resultados del catálogo.
 - Diagnóstico de actualizaciones bajo demanda, con comparación de la app, el catálogo y la versión estable de Valheim sin modificar los datos instalados.
-- Sección **Mantenimiento** separada del catálogo para diagnóstico y revisión editorial ocasional.
+- Sección **Por confirmar**: fichas cuyos datos conviene verificar en el juego.
 
 ## Recursos visuales
 
@@ -114,12 +114,11 @@ El punto de entrada para toda la documentación es [`docs/README.md`](docs/READM
 - `app/components/catalog-navigation.tsx`: cabecera, progresión por bioma y lista de resultados.
 - `app/components/catalog-filters.tsx`: búsqueda, filtros contextuales, resumen y filtros activos.
 - `app/components/maintenance-workspace.tsx`: entrada a diagnóstico y revisión editorial.
-- `app/components/review-workspace.tsx`: inventario editorial de candidatos externos.
 - `app/components/update-dialog.tsx`: diagnóstico accesible de versiones.
 - `data/catalog-filters.ts`: lógica pura de filtrado y resolución de selección.
 - `app/globals.css`: diseño visual y adaptación para móvil.
 - `app/main.tsx` e `index.html`: punto de entrada y metadatos.
-- `vite.config.ts`: servidor local y ruta `/api/update-status`.
+- `vite.config.ts`: configuración del servidor local.
 - `data/manifest.json`: versión de la aplicación, del juego y del conjunto de datos.
 - `CHANGELOG.md`: historial de cambios publicados del catálogo y la aplicación.
 - `data/items.json`: objetos del catálogo.
@@ -165,13 +164,13 @@ El flujo de mantenimiento puede generar un snapshot externo temporal con `pnpm d
 
 El catálogo cubre los biomas jugables actuales dentro del alcance funcional: Praderas, Bosque Negro, Pantanos, Montañas, Llanuras, Tierras de Niebla, Tierras Cenicientas y Océano.
 
-La versión queda en mantenimiento estable hasta la publicación de Valheim `1.0`. Mientras tanto sólo corresponden correcciones concretas, seguridad y documentación. Cuando cambie el juego se reactivará el [flujo de actualización](docs/actualizacion-de-datos.md), siempre con revisión humana antes de modificar los JSON productivos.
+Para incorporar parches nuevos, seguí el [flujo de actualización](docs/actualizacion-de-datos.md).
 
 ## Uso diario
 
 - `pnpm app`: compila y sirve la app en `http://localhost:3001/`. El puerto es fijo porque la lista se guarda por dirección; si está ocupado, el arranque falla en lugar de usar otro.
 - **Mi lista → Exportar / Importar:** respaldo en un archivo JSON.
-- **Sin verificar:** las fichas dudosas lo indican y se listan en Mantenimiento. «Ya lo confirmé» se guarda en tu navegador.
+- **Sin verificar:** las fichas dudosas lo indican y se listan en Por confirmar. «Ya lo confirmé» se guarda en tu navegador.
 
 ## Después de un parche del juego
 

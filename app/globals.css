@@ -326,3 +326,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-v
 .language { display: flex; border: 1px solid var(--soft-border); border-radius: 99px; overflow: hidden; }
 .language button { background: none; border: 0; color: var(--muted); padding: 4px 10px; font: inherit; font-size: 0.75rem; cursor: pointer; }
 .language button[aria-pressed="true"] { background: var(--gold); color: var(--night); font-weight: 700; }
+.field-detail section[aria-label="Forja del Potencial"] p { font-size: 0.9rem; line-height: 1.45; margin: 8px 0 0; }
+.field-detail section[aria-label="Forja del Potencial"] .field-output { display: block; }
+.unverified-list h2 { margin: 24px 0 4px; }
+.unverified-list summary { cursor: pointer; padding: 10px 0; color: var(--gold); border-bottom: 1px solid var(--soft-border); }

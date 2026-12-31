@@ -1864,7 +1864,7 @@
       "es": "Cola de asksvin cocinada",
       "en": "Cooked Asksvin Tail"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -1875,7 +1875,7 @@
       "es": "Scorching Medley",
       "en": "Scorching Medley"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -1886,7 +1886,7 @@
       "es": "Polvo de especias ardientes",
       "en": "Fiery Spice Powder"
     },
-    "icon": "◈",
+    "icon": "🧂",
     "sourceIds": [
       "bog_witch"
     ]
@@ -1897,7 +1897,7 @@
       "es": "Deer Stew",
       "en": "Deer Stew"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -1908,7 +1908,7 @@
       "es": "Queen's Jam",
       "en": "Queen's Jam"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -1919,7 +1919,7 @@
       "es": "Mezcla de hierbas del bosque",
       "en": "Woodland Herb Blend"
     },
-    "icon": "◈",
+    "icon": "🪵",
     "sourceIds": [
       "bog_witch"
     ]
@@ -1930,7 +1930,7 @@
       "es": "Huevo",
       "en": "Egg"
     },
-    "icon": "◈",
+    "icon": "🥚",
     "sourceIds": [
       "hens_and_haldor"
     ]
@@ -1941,7 +1941,7 @@
       "es": "Pluma celestial",
       "en": "Celestial Feather"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "fallen_valkyries"
     ]
@@ -1952,7 +1952,7 @@
       "es": "Fragmento de empuñadura de Dyrnwyn",
       "en": "Dyrnwyn Hilt Fragment"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "charred_fortresses"
     ]
@@ -1963,7 +1963,7 @@
       "es": "Fragmento de hoja de Dyrnwyn",
       "en": "Dyrnwyn Blade Fragment"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "charred_fortresses"
     ]
@@ -1974,7 +1974,7 @@
       "es": "Fragmento de punta de Dyrnwyn",
       "en": "Dyrnwyn Tip Fragment"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "charred_fortresses"
     ]
@@ -1985,7 +1985,7 @@
       "es": "Cabeza de hacha curiosa",
       "en": "Curious Axe Head"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "abandoned_houses"
     ]
@@ -1996,7 +1996,7 @@
       "es": "Cabeza de hacha misteriosa",
       "en": "Mysterious Axe Head"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "abandoned_houses"
     ]
@@ -2007,7 +2007,7 @@
       "es": "Pelo de Fenris",
       "en": "Fenris Hair"
     },
-    "icon": "◈",
+    "icon": "🧵",
     "sourceIds": [
       "mountain_caves"
     ]
@@ -2018,7 +2018,7 @@
       "es": "Trofeo de cultista",
       "en": "Cultist Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "mountain_caves"
     ]
@@ -2029,7 +2029,7 @@
       "es": "Lucio",
       "en": "Pike"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2040,7 +2040,7 @@
       "es": "Atún",
       "en": "Tuna"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2051,7 +2051,7 @@
       "es": "Tetra",
       "en": "Tetra"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2062,7 +2062,7 @@
       "es": "Arenque gigante",
       "en": "Giant Herring"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2073,7 +2073,7 @@
       "es": "Bacalao coralino",
       "en": "Coral Cod"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2084,7 +2084,7 @@
       "es": "Rape abisal",
       "en": "Anglerfish"
     },
-    "icon": "◈",
+    "icon": "🐟",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2095,7 +2095,7 @@
       "es": "Salmón del norte",
       "en": "Northern Salmon"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2106,7 +2106,7 @@
       "es": "Pez magma",
       "en": "Magmafish"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2117,7 +2117,7 @@
       "es": "Pez globo",
       "en": "Pufferfish"
     },
-    "icon": "◈",
+    "icon": "🌿",
     "sourceIds": [
       "world_fishing"
     ]
@@ -2128,7 +2128,7 @@
       "es": "Wolf Skewer",
       "en": "Wolf Skewer"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2139,7 +2139,7 @@
       "es": "Onion Soup",
       "en": "Onion Soup"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2150,7 +2150,7 @@
       "es": "Polvo de pimienta de las cumbres",
       "en": "Mountain Peak Pepper Powder"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "bog_witch"
     ]
@@ -2161,7 +2161,7 @@
       "es": "Piel de oso",
       "en": "Bear Hide"
     },
-    "icon": "◈",
+    "icon": "🟫",
     "sourceIds": [
       "bear"
     ]
@@ -2172,7 +2172,7 @@
       "es": "Misthare Supreme",
       "en": "Misthare Supreme"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2183,7 +2183,7 @@
       "es": "Carne de buscador cocinada",
       "en": "Cooked Seeker Meat"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2194,7 +2194,7 @@
       "es": "Yggdrasil Porridge",
       "en": "Yggdrasil Porridge"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2205,7 +2205,7 @@
       "es": "Hierbas de las colinas ocultas",
       "en": "Herbs of the Hidden Hills"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "bog_witch"
     ]
@@ -2216,7 +2216,7 @@
       "es": "Pata de oso",
       "en": "Bear Paw"
     },
-    "icon": "◈",
+    "icon": "🦴",
     "sourceIds": [
       "bear"
     ]
@@ -2227,7 +2227,7 @@
       "es": "Bread",
       "en": "Bread"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2238,7 +2238,7 @@
       "es": "Lox Meat Pie",
       "en": "Lox Meat Pie"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2249,7 +2249,7 @@
       "es": "Cosecha del herbolario de Plains",
       "en": "Grasslands Herbalist Harvest"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "bog_witch"
     ]
@@ -2260,7 +2260,7 @@
       "es": "Hierbas del navegante",
       "en": "Seafarer's Herbs"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "bog_witch"
     ]
@@ -2271,7 +2271,7 @@
       "es": "Sausages",
       "en": "Sausages"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2282,7 +2282,7 @@
       "es": "Turnip Stew",
       "en": "Turnip Stew"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2293,7 +2293,7 @@
       "es": "Trofeo de trol",
       "en": "Troll Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2304,7 +2304,7 @@
       "es": "Caja torácica vil",
       "en": "Vile Ribcage"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "vile"
     ]
@@ -2315,7 +2315,7 @@
       "es": "Trofeo vil",
       "en": "Vile Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "vile"
     ]
@@ -2326,7 +2326,7 @@
       "es": "Carne de jabalí cocinada",
       "en": "Cooked Boar Meat"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "food_preparation"
     ]
@@ -2337,7 +2337,7 @@
       "es": "Oro de sangre",
       "en": "Bloodgold"
     },
-    "icon": "◈",
+    "icon": "🔩",
     "sourceIds": [
       "dn_bloodgold"
     ]
@@ -2348,7 +2348,7 @@
       "es": "Molde: Atgeir nórdico",
       "en": "Mould: Nord Atgeir"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2359,7 +2359,7 @@
       "es": "Madera maciza",
       "en": "Timberwood"
     },
-    "icon": "◈",
+    "icon": "🪵",
     "sourceIds": [
       "dn_timber"
     ]
@@ -2370,7 +2370,7 @@
       "es": "Molde: Hacha nórdica",
       "en": "Mould: Nord Axe"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2381,7 +2381,7 @@
       "es": "Molde: Gran hacha nórdica",
       "en": "Mould: Nord Greataxe"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2392,7 +2392,7 @@
       "es": "Molde: Arco nórdico",
       "en": "Mould: Nord Bow"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2403,7 +2403,7 @@
       "es": "Molde: Ballesta nórdica",
       "en": "Mould: Nord Crossbow"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2414,7 +2414,7 @@
       "es": "Molde: Puños con cadenas nórdico",
       "en": "Mould: Nord Knucklechains"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2425,7 +2425,7 @@
       "es": "Molde: Daga nórdica",
       "en": "Mould: Nord Dagger"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2436,7 +2436,7 @@
       "es": "Molde: Maza nórdica",
       "en": "Mould: Nord Mace"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2447,7 +2447,7 @@
       "es": "Molde: Broquel nórdico",
       "en": "Mould: Nord Buckler"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2458,7 +2458,7 @@
       "es": "Molde: Escudo nórdico",
       "en": "Mould: Nord Shield"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2469,7 +2469,7 @@
       "es": "Molde: Gran escudo nórdico",
       "en": "Mould: Nord Greatshield"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2480,7 +2480,7 @@
       "es": "Molde: Mazo nórdico",
       "en": "Mould: Nord Sledge"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2491,7 +2491,7 @@
       "es": "Molde: Lanza nórdica",
       "en": "Mould: Nord Spear"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2502,7 +2502,7 @@
       "es": "Molde: Espada nórdica",
       "en": "Mould: Nord Sword"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2513,7 +2513,7 @@
       "es": "Molde: Espadón nórdico",
       "en": "Mould: Nord Greatsword"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_weapon"
     ]
@@ -2524,7 +2524,7 @@
       "es": "Rama congelada",
       "en": "Frozen Branch"
     },
-    "icon": "◈",
+    "icon": "🪵",
     "sourceIds": [
       "origin_frozen_branch"
     ]
@@ -2535,7 +2535,7 @@
       "es": "Molde: Túnica del Invocador",
       "en": "Mould: Robes of the Caller"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_hexen"
     ]
@@ -2546,7 +2546,7 @@
       "es": "Piel de alce",
       "en": "Moose Hide"
     },
-    "icon": "◈",
+    "icon": "🟫",
     "sourceIds": [
       "dn_moose"
     ]
@@ -2557,7 +2557,7 @@
       "es": "Hilo de norna",
       "en": "Nornathread"
     },
-    "icon": "◈",
+    "icon": "🧵",
     "sourceIds": [
       "dn_hexen"
     ]
@@ -2568,7 +2568,7 @@
       "es": "Molde: Pantalones del Invocador",
       "en": "Mould: Trousers of the Caller"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_hexen"
     ]
@@ -2579,7 +2579,7 @@
       "es": "Molde: Coraza de la Vanguardia",
       "en": "Mould: Chestpiece of the Vanguard"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_krigen"
     ]
@@ -2590,7 +2590,7 @@
       "es": "Mechón de pelo de Elaking",
       "en": "Elaking Hair Bundle"
     },
-    "icon": "◈",
+    "icon": "🧵",
     "sourceIds": [
       "dn_elaking"
     ]
@@ -2601,7 +2601,7 @@
       "es": "Correas de cuero",
       "en": "Leather Straps"
     },
-    "icon": "◈",
+    "icon": "🟫",
     "sourceIds": [
       "dn_krigen"
     ]
@@ -2612,7 +2612,7 @@
       "es": "Molde: Pantalones de la Vanguardia",
       "en": "Mould: Trousers of the Vanguard"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_krigen"
     ]
@@ -2623,7 +2623,7 @@
       "es": "Piel de foca",
       "en": "Seal Pelt"
     },
-    "icon": "◈",
+    "icon": "🟫",
     "sourceIds": [
       "dn_seal"
     ]
@@ -2634,7 +2634,7 @@
       "es": "Esencia de sangre de trueno",
       "en": "Thunderblood Essence"
     },
-    "icon": "◈",
+    "icon": "🔮",
     "sourceIds": [
       "dn_memorial"
     ]
@@ -2645,7 +2645,7 @@
       "es": "Esencia de fuego gélido",
       "en": "Frostfire Essence"
     },
-    "icon": "◈",
+    "icon": "🔮",
     "sourceIds": [
       "dn_memorial"
     ]
@@ -2656,7 +2656,7 @@
       "es": "Tendón de alce",
       "en": "Moose Sinew"
     },
-    "icon": "◈",
+    "icon": "🧵",
     "sourceIds": [
       "dn_moose"
     ]
@@ -2667,7 +2667,7 @@
       "es": "Molde: Tocado del Invocador",
       "en": "Mould: Headdress of the Caller"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_hexen"
     ]
@@ -2678,7 +2678,7 @@
       "es": "Trofeo de alce",
       "en": "Moose Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "dn_moose"
     ]
@@ -2689,7 +2689,7 @@
       "es": "Molde: Capucha de la Vanguardia",
       "en": "Mould: Hood of the Vanguard"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_krigen"
     ]
@@ -2700,7 +2700,7 @@
       "es": "Hielo",
       "en": "Ice"
     },
-    "icon": "◈",
+    "icon": "🧊",
     "sourceIds": [
       "origin_ice"
     ]
@@ -2711,7 +2711,7 @@
       "es": "Trofeo de Hexen",
       "en": "Hexen Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "dn_hexen"
     ]
@@ -2722,7 +2722,7 @@
       "es": "Molde: Yelmo del Protector",
       "en": "Mould: Helmet of the Protector"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_krigen"
     ]
@@ -2733,7 +2733,7 @@
       "es": "Molde: Peto del Protector",
       "en": "Mould: Breastplate of the Protector"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_krigen"
     ]
@@ -2744,7 +2744,7 @@
       "es": "Molde: Pantalones del Protector",
       "en": "Mould: Trousers of the Protector"
     },
-    "icon": "◈",
+    "icon": "🧩",
     "sourceIds": [
       "mould_krigen"
     ]
@@ -2755,7 +2755,7 @@
       "es": "Carne de alce",
       "en": "Moose Meat"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "dn_food_moose_meat"
     ]
@@ -2766,7 +2766,7 @@
       "es": "Grasa de foca",
       "en": "Seal Blubber"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "dn_food_seal_blubber"
     ]
@@ -2777,7 +2777,7 @@
       "es": "Avena",
       "en": "Oats"
     },
-    "icon": "◈",
+    "icon": "🌿",
     "sourceIds": [
       "dn_food_oats"
     ]
@@ -2788,7 +2788,7 @@
       "es": "Col rizada",
       "en": "Kale"
     },
-    "icon": "◈",
+    "icon": "🌿",
     "sourceIds": [
       "dn_food_kale"
     ]
@@ -2799,7 +2799,7 @@
       "es": "Harina de avena",
       "en": "Oat Flour"
     },
-    "icon": "◈",
+    "icon": "🌿",
     "sourceIds": [
       "dn_food_oat_flour"
     ]
@@ -2810,7 +2810,7 @@
       "es": "Arándanos rojos",
       "en": "Lingonberries"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "dn_food_lingonberries"
     ]
@@ -2821,7 +2821,7 @@
       "es": "Poteitr (tubérculo)",
       "en": "Poteitr"
     },
-    "icon": "◈",
+    "icon": "🌿",
     "sourceIds": [
       "dn_food_poteitr"
     ]
@@ -2832,7 +2832,7 @@
       "es": "Condimento de la calabaza",
       "en": "Seasoning of the Gourd"
     },
-    "icon": "◈",
+    "icon": "🧂",
     "sourceIds": [
       "dn_food_seasoning_of_the_gourd"
     ]
@@ -2843,7 +2843,7 @@
       "es": "Garras largas",
       "en": "Long Claws"
     },
-    "icon": "◈",
+    "icon": "🦴",
     "sourceIds": [
       "origin_long_claws"
     ]
@@ -2854,7 +2854,7 @@
       "es": "Joya de la corona",
       "en": "Crown Jewel"
     },
-    "icon": "◈",
+    "icon": "💎",
     "sourceIds": [
       "origin_crown_jewel"
     ]
@@ -2865,7 +2865,7 @@
       "es": "Fragmento de rompesellos",
       "en": "Sealbreaker Fragment"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "origin_sealbreaker_fragment"
     ]
@@ -2876,7 +2876,7 @@
       "es": "Brasas",
       "en": "Embers"
     },
-    "icon": "◈",
+    "icon": "🔥",
     "sourceIds": [
       "origin_embers"
     ]
@@ -2887,7 +2887,7 @@
       "es": "Núcleo de escarcha",
       "en": "Frostcore"
     },
-    "icon": "◈",
+    "icon": "🔮",
     "sourceIds": [
       "origin_frostcore"
     ]
@@ -2898,7 +2898,7 @@
       "es": "Carne de oso",
       "en": "Bear Meat"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "origin_bear_meat"
     ]
@@ -2909,7 +2909,7 @@
       "es": "Carne de pollo",
       "en": "Chicken Meat"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "origin_chicken_meat"
     ]
@@ -2920,7 +2920,7 @@
       "es": "Carne de Bonemaw",
       "en": "Bonemaw Meat"
     },
-    "icon": "◈",
+    "icon": "🥩",
     "sourceIds": [
       "origin_bonemaw_meat"
     ]
@@ -2931,7 +2931,7 @@
       "es": "Huevo de buitre",
       "en": "Volture Egg"
     },
-    "icon": "◈",
+    "icon": "🥚",
     "sourceIds": [
       "origin_volture_egg"
     ]
@@ -2942,7 +2942,7 @@
       "es": "Fragmento de campana",
       "en": "Bell Fragment"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "origin_bell_fragment"
     ]
@@ -2953,7 +2953,7 @@
       "es": "Trofeo de lox",
       "en": "Lox Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_lox_trophy"
     ]
@@ -2964,7 +2964,7 @@
       "es": "Trofeo de Morgen",
       "en": "Morgen Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_morgen_trophy"
     ]
@@ -2975,7 +2975,7 @@
       "es": "Trofeo de oso",
       "en": "Bear Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_bear_trophy"
     ]
@@ -2986,7 +2986,7 @@
       "es": "Rubí",
       "en": "Ruby"
     },
-    "icon": "◈",
+    "icon": "💎",
     "sourceIds": [
       "origin_ruby"
     ]
@@ -2997,7 +2997,7 @@
       "es": "Trofeo de Fenring",
       "en": "Fenring Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_fenring_trophy"
     ]
@@ -3008,7 +3008,7 @@
       "es": "Trofeo de gólem de piedra",
       "en": "Stone Golem Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_stone_golem_trophy"
     ]
@@ -3019,7 +3019,7 @@
       "es": "Trofeo de Fuling Berserker",
       "en": "Fuling Berserker Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_fuling_berserker_trophy"
     ]
@@ -3030,7 +3030,7 @@
       "es": "Garra de Fenris",
       "en": "Fenris Claw"
     },
-    "icon": "◈",
+    "icon": "🦴",
     "sourceIds": [
       "origin_fenris_claw"
     ]
@@ -3041,7 +3041,7 @@
       "es": "Semilla antigua",
       "en": "Ancient Seed"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "origin_ancient_seed"
     ]
@@ -3052,7 +3052,7 @@
       "es": "Trofeo de chamán Greydwarf",
       "en": "Greydwarf Shaman Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_greydwarf_shaman_trophy"
     ]
@@ -3063,7 +3063,7 @@
       "es": "Trofeo de guerrero",
       "en": "Warrior Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_warrior_trophy"
     ]
@@ -3074,7 +3074,7 @@
       "es": "Trofeo de sanguijuela",
       "en": "Leech Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_leech_trophy"
     ]
@@ -3085,7 +3085,7 @@
       "es": "Trofeo de valquiria caída",
       "en": "Fallen Valkyrie Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_fallen_valkyrie_trophy"
     ]
@@ -3096,7 +3096,7 @@
       "es": "Hueso marchito",
       "en": "Withered Bone"
     },
-    "icon": "◈",
+    "icon": "🦴",
     "sourceIds": [
       "origin_withered_bone"
     ]
@@ -3107,7 +3107,7 @@
       "es": "Trofeo de Surtling",
       "en": "Surtling Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_surtling_trophy"
     ]
@@ -3118,7 +3118,7 @@
       "es": "Trofeo de Gjall",
       "en": "Gjall Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_gjall_trophy"
     ]
@@ -3129,7 +3129,7 @@
       "es": "Trofeo de Seeker",
       "en": "Seeker Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_seeker_trophy"
     ]
@@ -3140,7 +3140,7 @@
       "es": "Mango de guadaña",
       "en": "Scythe Handle"
     },
-    "icon": "◈",
+    "icon": "📦",
     "sourceIds": [
       "origin_scythe_handle"
     ]
@@ -3151,7 +3151,7 @@
       "es": "Trofeo de abominación",
       "en": "Abomination Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_abomination_trophy"
     ]
@@ -3162,7 +3162,7 @@
       "es": "Trofeo de Fuling",
       "en": "Fuling Trophy"
     },
-    "icon": "◈",
+    "icon": "💀",
     "sourceIds": [
       "origin_fuling_trophy"
     ]
@@ -3173,7 +3173,7 @@
       "es": "Piedra de trueno",
       "en": "Thunder Stone"
     },
-    "icon": "◈",
+    "icon": "🪨",
     "sourceIds": [
       "origin_thunder_stone"
     ]
