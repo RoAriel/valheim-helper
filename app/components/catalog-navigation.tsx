@@ -1,12 +1,14 @@
+import type { Language } from "@/data/language";
+import { altName, tn } from "@/data/language";
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent } from "react";
 import { biomes, byId, foodEffects, items, manifest, recipes, stations } from "@/data/catalog";
 
-export function AppHeader({ activeView, pending, onSelect, onKeyDown }: { activeView: "catalog" | "list" | "maintenance" | "review"; pending: number; onSelect: (view: "catalog" | "list" | "maintenance") => void; onKeyDown: (event: ReactKeyboardEvent<HTMLDivElement>) => void }) {
+export function AppHeader({ activeView, pending, onSelect, onKeyDown, language, onLanguage }: { language: Language; onLanguage: (language: Language) => void; activeView: "catalog" | "list" | "maintenance" | "review"; pending: number; onSelect: (view: "catalog" | "list" | "maintenance") => void; onKeyDown: (event: ReactKeyboardEvent<HTMLDivElement>) => void }) {
   return <header className="field-topbar"><span className="field-brand">VALHEIM <b>HELPER</b></span><div className="field-view-tabs" role="tablist" aria-label="Secciones de la aplicación" tabIndex={-1} onKeyDown={onKeyDown}>
     <button id="catalog-tab" role="tab" aria-controls="catalog-panel" aria-selected={activeView === "catalog"} tabIndex={activeView === "catalog" ? 0 : -1} className={activeView === "catalog" ? "active" : ""} onClick={() => onSelect("catalog")}>Catálogo</button>
     <button id="list-tab" role="tab" aria-controls="list-panel" aria-selected={activeView === "list"} tabIndex={activeView === "list" ? 0 : -1} className={activeView === "list" ? "active" : ""} onClick={() => onSelect("list")}>Mi lista</button>
     <button id="maintenance-tab" role="tab" aria-controls="maintenance-panel" aria-selected={activeView === "maintenance" || activeView === "review"} tabIndex={activeView === "maintenance" || activeView === "review" ? 0 : -1} className={activeView === "maintenance" || activeView === "review" ? "active" : ""} onClick={() => onSelect("maintenance")}>Mantenimiento <span>{pending}</span></button>
-  </div><small className="field-header-version">Valheim {manifest.gameVersion}</small></header>;
+  </div><div className="header-end"><div className="language" role="group" aria-label="Idioma de los nombres del juego">{(["es", "en"] as const).map((code) => <button key={code} aria-pressed={language === code} onClick={() => onLanguage(code)}>{code.toUpperCase()}</button>)}</div><small className="field-header-version">Valheim {manifest.gameVersion}</small></div></header>;
 }
 
 export function BiomeNavigation({ selectedId, onSelect }: { selectedId: string; onSelect: (biomeId: string) => void }) {
@@ -14,9 +16,9 @@ export function BiomeNavigation({ selectedId, onSelect }: { selectedId: string; 
     <button className={selectedId === "all" ? "active" : ""} aria-pressed={selectedId === "all"} onClick={() => onSelect("all")}><span>Todos</span><b>{items.length}</b></button>
     <div className="field-biome-list">{biomes.filter((biome) => items.some((item) => item.stageBiomeId === biome.id)).map((biome) => {
       const biomeItems = items.filter((item) => item.stageBiomeId === biome.id);
-      const stationNames = Array.from(new Set(biomeItems.map((item) => recipes.find((entry) => entry.itemId === item.id)?.stationId).filter(Boolean))).slice(0, 2).map((stationId) => byId(stations, stationId!)?.name.es).filter(Boolean);
+      const stationNames = Array.from(new Set(biomeItems.map((item) => recipes.find((entry) => entry.itemId === item.id)?.stationId).filter(Boolean))).slice(0, 2).map((stationId) => tn(byId(stations, stationId!)?.name)).filter(Boolean);
       const style = { "--biome-accent": biome.theme.accent, "--biome-surface": biome.theme.surface } as CSSProperties;
-      return <button key={biome.id} style={style} className={selectedId === biome.id ? "active" : ""} aria-pressed={selectedId === biome.id} onClick={() => onSelect(biome.id)}><i aria-hidden="true">{biome.theme.symbol}</i><span>{biome.name.es}<small>{biome.name.en} · {stationNames.join(" / ")}</small></span><b>{biomeItems.length}</b></button>;
+      return <button key={biome.id} style={style} className={selectedId === biome.id ? "active" : ""} aria-pressed={selectedId === biome.id} onClick={() => onSelect(biome.id)}><i aria-hidden="true">{biome.theme.symbol}</i><span>{tn(biome.name)}<small>{altName(biome.name)} · {stationNames.join(" / ")}</small></span><b>{biomeItems.length}</b></button>;
     })}</div>
   </nav>;
 }
@@ -25,7 +27,7 @@ export function ItemList({ entries, selectedId, onSelect }: { entries: typeof it
   return <div className="field-item-list">{entries.map((item) => {
     const biome = byId(biomes, item.stageBiomeId)!; const recipe = recipes.find((entry) => entry.itemId === item.id)!;
     const style = { "--biome-accent": biome.theme.accent, "--biome-surface": biome.theme.surface } as CSSProperties;
-    return <button key={item.id} style={style} className={selectedId === item.id ? "selected" : ""} aria-pressed={selectedId === item.id} onClick={() => onSelect(item.id)}><span className="field-item-icon" aria-hidden="true">{item.icon}</span><span className="field-item-name"><strong>{item.name.es}</strong><small>{item.name.en}</small>{item.category === "Comida" && <span className="field-item-food-stats">{foodSummary(item.id)}</span>}</span><span className="field-row-meta"><small>ESTACIÓN</small>{byId(stations, recipe.stationId)?.name.es}</span><span className="field-row-biome">{biome.theme.symbol} {biome.name.es}</span><b>›</b></button>;
+    return <button key={item.id} style={style} className={selectedId === item.id ? "selected" : ""} aria-pressed={selectedId === item.id} onClick={() => onSelect(item.id)}><span className="field-item-icon" aria-hidden="true">{item.icon}</span><span className="field-item-name"><strong>{tn(item.name)}</strong><small>{altName(item.name)}</small>{item.category === "Comida" && <span className="field-item-food-stats">{foodSummary(item.id)}</span>}</span><span className="field-row-meta"><small>ESTACIÓN</small>{tn(byId(stations, recipe.stationId)?.name)}</span><span className="field-row-biome">{biome.theme.symbol} {tn(biome.name)}</span><b>›</b></button>;
   })}{!entries.length && <p className="field-empty">No hay objetos que coincidan con estos filtros.</p>}</div>;
 }
 

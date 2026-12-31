@@ -1,3 +1,4 @@
+import { tn } from "./language.ts";
 import { buildGoalPlan, biomes, items, materials, recipes, sources } from "./catalog.ts";
 
 export type Goal = { itemId: string; level: number; times: number };
@@ -44,11 +45,11 @@ export function summarizeList({ goals, owned }: GoalList) {
     const from = sources.filter((source) => material.sourceIds.includes(source.id));
     const have = owned[materialId] ?? 0;
     const biome = biomes.find((entry) => from.some((source) => source.biomeIds.includes(entry.id)));
-    return { materialId, material, amount, have, missing: Math.max(0, amount - have), from, biome: biome?.name.es ?? "Otros" };
-  }).sort((a, b) => Number(a.missing === 0) - Number(b.missing === 0) || a.material.name.es.localeCompare(b.material.name.es, "es"));
-  const biomeNames = biomes.filter((biome) => rows.some((row) => row.missing > 0 && row.from.some((source) => source.biomeIds.includes(biome.id)))).map((biome) => biome.name.es);
+    return { materialId, material, amount, have, missing: Math.max(0, amount - have), from, biome: tn(biome?.name) ?? "Otros" };
+  }).sort((a, b) => Number(a.missing === 0) - Number(b.missing === 0) || tn(a.material.name).localeCompare(tn(b.material.name), "es"));
+  const biomeNames = biomes.filter((biome) => rows.some((row) => row.missing > 0 && row.from.some((source) => source.biomeIds.includes(biome.id)))).map((biome) => tn(biome.name));
   // Ruta de recolección: cada material en el primer bioma donde aparece, en orden de progresión.
-  const route = [...biomes.map((biome) => biome.name.es), "Otros"]
+  const route = [...biomes.map((biome) => tn(biome.name)), "Otros"]
     .map((name) => ({ name, rows: rows.filter((row) => row.biome === name) }))
     .filter((group) => group.rows.length);
   return { rows, route, stations: Array.from(stations, ([id, level]) => ({ id, level })), biomeNames };

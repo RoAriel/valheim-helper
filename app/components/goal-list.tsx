@@ -1,3 +1,4 @@
+import { tn } from "@/data/language";
 import { byId, items, stations } from "@/data/catalog";
 import { sanitizeList, summarizeList, type Goal, type GoalList } from "@/data/goal-list";
 
@@ -49,21 +50,21 @@ export function GoalListView({ list, onChange, onOpenItem }: Props) {
         const item = byId(items, goal.itemId)!;
         return <li key={goal.itemId} className="goal-card">
           <span aria-hidden="true">{item.icon}</span>
-          <div><button className="goal-name" onClick={() => onOpenItem(goal.itemId)}>{item.name.es}</button><small>Nivel {goal.level}</small></div>
+          <div><button className="goal-name" onClick={() => onOpenItem(goal.itemId)}>{tn(item.name)}</button><small>Nivel {goal.level}</small></div>
           <label>Veces <input type="number" min={1} value={goal.times} onChange={(event) => setGoal(goal.itemId, { times: whole(event.target.value, 1) })} /></label>
-          <button className="goal-remove" aria-label={`Quitar ${item.name.es}`} onClick={() => onChange({ ...list, goals: list.goals.filter((entry) => entry.itemId !== goal.itemId) })}>✕</button>
+          <button className="goal-remove" aria-label={`Quitar ${tn(item.name)}`} onClick={() => onChange({ ...list, goals: list.goals.filter((entry) => entry.itemId !== goal.itemId) })}>✕</button>
         </li>;
       })}</ul>
       <h3>Estaciones</h3>
-      <ul>{needed.map((station) => <li key={station.id} className="goal-station"><span>{byId(stations, station.id)?.name.es}</span><b>Nivel {station.level}</b></li>)}</ul>
+      <ul>{needed.map((station) => <li key={station.id} className="goal-station"><span>{tn(byId(stations, station.id)?.name)}</span><b>Nivel {station.level}</b></li>)}</ul>
     </aside>
     <section aria-label="Materiales por bioma">
       {route.map((group) => <div key={group.name} className="goal-biome">
         <h3>{group.name}<small>{group.rows.some((row) => row.missing) ? `${group.rows.filter((row) => row.missing).length} por juntar` : "Completo"}</small></h3>
         <ul>{group.rows.map((row) => <li key={row.materialId} className={row.missing ? "goal-row" : "goal-row done"}>
           <div><strong>{row.material.name.es}</strong><small>{row.from.map((source) => source.name.es).join(", ")}</small></div>
-          <label>Tengo <input type="number" min={0} aria-label={`Tengo ${row.material.name.es}`} value={row.have || ""} placeholder="0" onChange={(event) => setOwned(row.materialId, whole(event.target.value, 0))} /> de {row.amount}</label>
-          <button className="goal-check" aria-pressed={!row.missing} aria-label={`Marcar ${row.material.name.es} como completo`} onClick={() => setOwned(row.materialId, row.missing ? row.amount : 0)}>✓</button>
+          <label>Tengo <input type="number" min={0} aria-label={`Tengo ${tn(row.material.name)}`} value={row.have || ""} placeholder="0" onChange={(event) => setOwned(row.materialId, whole(event.target.value, 0))} /> de {row.amount}</label>
+          <button className="goal-check" aria-pressed={!row.missing} aria-label={`Marcar ${tn(row.material.name)} como completo`} onClick={() => setOwned(row.materialId, row.missing ? row.amount : 0)}>✓</button>
           <b>{row.missing ? `Faltan ${row.missing}` : "Completo"}</b>
           <progress value={Math.min(row.have, row.amount)} max={row.amount} aria-hidden="true" />
         </li>)}</ul>

@@ -1,3 +1,6 @@
+import { useSyncExternalStore } from "react";
+import { getLanguage, setLanguage, subscribeLanguage } from "@/data/language";
+import { tn } from "@/data/language";
 import { UnverifiedList } from "./components/unverified";
 import { addGoal } from "@/data/goal-list";
 import { useGoalList } from "./use-goal-list";
@@ -72,6 +75,7 @@ export default function Workbench() {
   const [infrastructureFocus, setInfrastructureFocus] = useState<InfrastructureFocus>("all");
   const [selectedId, setSelectedId] = useState(items[0].id);
   const [goalList, setGoalList] = useGoalList();
+  const language = useSyncExternalStore(subscribeLanguage, getLanguage, getLanguage);
   const [updateDiagnosis, setUpdateDiagnosis] = useState<UpdateDiagnosis | null>(null);
   const [updateOpen, setUpdateOpen] = useState(false);
   const [updateLoading, setUpdateLoading] = useState(false);
@@ -249,8 +253,8 @@ export default function Workbench() {
 
   return (
     <main className="field-sample">
-      <p className="sr-only" aria-live="polite">{selected ? `Objeto seleccionado: ${selected.name.es}` : "No hay objetos en los resultados"}</p>
-      <AppHeader activeView={activeView} pending={updateCandidates.candidates.filter((entry) => entry.reviewStatus === "pending").length} onSelect={selectSection} onKeyDown={navigateTabs} />
+      <p className="sr-only" aria-live="polite">{selected ? `Objeto seleccionado: ${tn(selected.name)}` : "No hay objetos en los resultados"}</p>
+      <AppHeader language={language} onLanguage={setLanguage} activeView={activeView} pending={updateCandidates.candidates.filter((entry) => entry.reviewStatus === "pending").length} onSelect={selectSection} onKeyDown={navigateTabs} />
 
       {updateOpen && <UpdateDialog diagnosis={updateDiagnosis} loading={updateLoading} error={updateError} onRetry={checkUpdates} onClose={closeUpdates} returnFocusRef={updateButtonRef} />}
 

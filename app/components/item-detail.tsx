@@ -1,3 +1,4 @@
+import { altName, tn } from "@/data/language";
 import { useState, type CSSProperties, type Ref } from "react";
 import {
   biomes, buildGoalPlan, buildUpgradeCostSummaries, byId, foodEffects, items,
@@ -17,9 +18,9 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, l
   const upgradeCosts = buildUpgradeCostSummaries(recipe);
   const extensionGroup = stationExtensions.find((group) => group.stationItemId === selected.id);
 
-  return <aside ref={detailRef} className="field-detail" style={theme} aria-label={`Detalle de ${selected.name.es}`}>
+  return <aside ref={detailRef} className="field-detail" style={theme} aria-label={`Detalle de ${tn(selected.name)}`}>
     <button className="field-back-results" onClick={onBackToResults}>← Volver a resultados</button>
-    <header><span className="field-detail-icon" aria-hidden="true">{selected.icon}</span><div><p className="eyebrow">{selected.category} · {selectedBiome.theme.symbol} {selectedBiome.name.es}</p><h2>{selected.name.es}</h2><small>{selected.name.en}</small><p>{selected.description}</p></div></header>
+    <header><span className="field-detail-icon" aria-hidden="true">{selected.icon}</span><div><p className="eyebrow">{selected.category} · {selectedBiome.theme.symbol} {tn(selectedBiome.name)}</p><h2>{tn(selected.name)}</h2><small>{altName(selected.name)}</small><p>{selected.description}</p></div></header>
     {foodEffect && <section className="field-block field-properties" aria-label="Propiedades del consumible">
       <div className="field-block-title"><h3>Propiedades</h3><span>{formatDuration(foodEffect.durationSeconds)}</span></div>
       <div className="field-stat-grid">
@@ -28,7 +29,7 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, l
       {foodEffect.effects?.length && <ul className="field-effects">{foodEffect.effects.map((effect) => <li key={effect}>{effect}</li>)}</ul>}
     </section>}
     <GoalPlanSection key={selected.id} itemId={selected.id} listLevel={listLevel} onAddGoal={onAddGoal} />
-    <section className="field-block"><div className="field-block-title"><h3>Fabricación</h3><span>{byId(stations, recipe.stationId)?.name.es}</span></div>
+    <section className="field-block"><div className="field-block-title"><h3>Fabricación</h3><span>{tn(byId(stations, recipe.stationId)?.name)}</span></div>
       <StationLevelRequirement stationId={recipe.stationId} stationLevel={recipe.craft.stationLevel} />
       {(recipe.outputAmount ?? 1) > 1 && <p className="field-output">Produce <strong>×{recipe.outputAmount}</strong></p>}
       {recipe.craft.materials.map((cost) => <Ingredient key={ingredientKey(cost)} cost={cost} onSelectItem={onSelectItem} />)}
@@ -40,11 +41,11 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, l
       <p>65 % de subir un nivel. 35 % de destruir el objeto, con devolución parcial de materiales.</p>
       <p><small>Ídolo según datos {forgeDataVersion}; confirmalo en la forja, el parche 1.0.30 corrigió algunos.</small></p>
     </section>}
-    {extensionGroup && <section className="field-block field-station-extensions" aria-label={`Extensiones de ${selected.name.es}`}>
+    {extensionGroup && <section className="field-block field-station-extensions" aria-label={`Extensiones de ${tn(selected.name)}`}>
       <div className="field-block-title"><h3>Mejoras de estación</h3><span>Nivel máximo {extensionGroup.maxLevel}</span></div><p>Cada extensión distinta cercana aumenta un nivel. El orden muestra la progresión habitual.</p>
       {extensionGroup.extensions.map((extension, index) => { const extensionItem = byId(items, extension.itemId)!; const extensionRecipe = recipes.find((entry) => entry.itemId === extension.itemId)!; return <details key={extension.itemId} className="field-extension-detail">
-        <summary><b>Nivel {index + 2}</b><span aria-hidden="true">{extensionItem.icon}</span><span><strong>{extensionItem.name.es}</strong><small>{extensionItem.name.en}</small></span></summary>
-        <div className="field-extension-materials"><p>Construcción · {byId(stations, extensionRecipe.stationId)?.name.es}</p>{extensionRecipe.craft.materials.map((cost) => <Ingredient key={ingredientKey(cost)} cost={cost} onSelectItem={onSelectItem} />)}<button className="field-related-link" onClick={() => onSelectItem(extension.itemId)}>Ver ficha de {extensionItem.name.es} →</button></div>
+        <summary><b>Nivel {index + 2}</b><span aria-hidden="true">{extensionItem.icon}</span><span><strong>{tn(extensionItem.name)}</strong><small>{altName(extensionItem.name)}</small></span></summary>
+        <div className="field-extension-materials"><p>Construcción · {tn(byId(stations, extensionRecipe.stationId)?.name)}</p>{extensionRecipe.craft.materials.map((cost) => <Ingredient key={ingredientKey(cost)} cost={cost} onSelectItem={onSelectItem} />)}<button className="field-related-link" onClick={() => onSelectItem(extension.itemId)}>Ver ficha de {tn(extensionItem.name)} →</button></div>
       </details>; })}
     </section>}
     {recipe.upgrades.length > 0 && <details className="field-block field-disclosure"><summary>Mejoras disponibles <span>{recipe.upgrades.length} niveles</span></summary>
@@ -65,7 +66,7 @@ function GoalPlanSection({ itemId, listLevel, onAddGoal }: { itemId: string; lis
   return <details className="field-block field-plan field-disclosure" open><summary>Plan de objetivo <span>{repeats ? "Elegí nivel y agregalo" : "Materias primas"}</span></summary>
     {levels.length > 1 && <label className="field-goal-level"><span>OBJETIVO</span><select aria-label="Nivel objetivo" value={targetLevel} onChange={(event) => setTargetLevel(Number(event.target.value))}>{levels.map((level) => <option key={level} value={level}>{level === 1 ? "Sólo fabricar · Nivel 1" : level === levels.at(-1) ? `Hasta nivel máximo · ${level}` : `Hasta nivel ${level}`}</option>)}</select></label>}
     <button className="goal-add" onClick={() => onAddGoal(targetLevel)}>{listLevel === undefined ? "＋ Agregar a mi lista" : listLevel === targetLevel ? "✓ En mi lista" : `Actualizar en mi lista (nivel ${targetLevel})`}</button>
-    <div className="field-tags" aria-label="Estaciones necesarias">{goalPlan.stationIds.map((stationId) => <span key={stationId}>⚒ {byId(stations, stationId)?.name.es}</span>)}</div><div className="field-tags" aria-label="Biomas de recolección">{collectionBiomes.map((biome) => <span key={biome.id}>⌖ {biome.name.es}</span>)}</div>
+    <div className="field-tags" aria-label="Estaciones necesarias">{goalPlan.stationIds.map((stationId) => <span key={stationId}>⚒ {tn(byId(stations, stationId)?.name)}</span>)}</div><div className="field-tags" aria-label="Biomas de recolección">{collectionBiomes.map((biome) => <span key={biome.id}>⌖ {tn(biome.name)}</span>)}</div>
     {!repeats && goalPlan.materials.map((cost) => <Cost key={cost.materialId} materialId={cost.materialId} amount={cost.amount} />)}
   </details>;
 }
@@ -73,7 +74,7 @@ function GoalPlanSection({ itemId, listLevel, onAddGoal }: { itemId: string; lis
 function StationLevelRequirement({ stationId, stationLevel }: { stationId: string; stationLevel: number }) {
   const requirement = stationRequirement(stationId, stationLevel);
   if (!requirement) return null;
-  return <details className="field-station-requirement"><summary>Requiere {byId(stations, stationId)?.name.es} nivel {stationLevel}</summary><p>Construí {requirement.extensionCount} {requirement.extensionCount === 1 ? "extensión distinta" : "extensiones distintas"} cerca de la estación.</p><ul>{requirement.group.extensions.map((extension) => <li key={extension.itemId}>{byId(items, extension.itemId)?.name.es}</li>)}</ul></details>;
+  return <details className="field-station-requirement"><summary>Requiere {tn(byId(stations, stationId)?.name)} nivel {stationLevel}</summary><p>Construí {requirement.extensionCount} {requirement.extensionCount === 1 ? "extensión distinta" : "extensiones distintas"} cerca de la estación.</p><ul>{requirement.group.extensions.map((extension) => <li key={extension.itemId}>{tn(byId(items, extension.itemId)?.name)}</li>)}</ul></details>;
 }
 
 function Cost({ materialId, amount }: { materialId: string; amount: number }) {
@@ -81,8 +82,8 @@ function Cost({ materialId, amount }: { materialId: string; amount: number }) {
   const materialSources = material.sourceIds.map((sourceId) => byId(sources, sourceId)).filter((source) => source !== undefined);
   const process = materialRecipes.find((entry) => entry.materialId === materialId);
   const batches = process ? Math.ceil(amount / process.outputAmount) : 0;
-  return <details className="field-cost-detail"><summary className="field-cost"><span aria-hidden="true">{material.icon}</span><span><strong>{material.name.es}</strong><small>{material.name.en}</small></span><b>×{amount}</b></summary><div className="field-source-list">
-    {process && <section className="field-material-process" aria-label={`Proceso de ${material.name.es}`}><div><strong>Proceso de fabricación</strong><small>{byId(stations, process.stationId)?.name.es} · produce ×{process.outputAmount} por lote</small><span>{batches} {batches === 1 ? "lote necesario" : "lotes necesarios"}</span></div><p>Para producir ×{amount}</p>{process.materials.map((cost) => <Cost key={`${materialId}-${cost.materialId}`} materialId={cost.materialId} amount={cost.amount * batches} />)}</section>}
+  return <details className="field-cost-detail"><summary className="field-cost"><span aria-hidden="true">{material.icon}</span><span><strong>{tn(material.name)}</strong><small>{altName(material.name)}</small></span><b>×{amount}</b></summary><div className="field-source-list">
+    {process && <section className="field-material-process" aria-label={`Proceso de ${tn(material.name)}`}><div><strong>Proceso de fabricación</strong><small>{tn(byId(stations, process.stationId)?.name)} · produce ×{process.outputAmount} por lote</small><span>{batches} {batches === 1 ? "lote necesario" : "lotes necesarios"}</span></div><p>Para producir ×{amount}</p>{process.materials.map((cost) => <Cost key={`${materialId}-${cost.materialId}`} materialId={cost.materialId} amount={cost.amount * batches} />)}</section>}
     {materialSources.map((source) => <div key={source.id}><strong>{source.name.es}</strong><small>{source.name.en}</small><span>{source.biomeIds.map((biomeId) => byId(biomes, biomeId)?.name.es).filter(Boolean).join(" · ")}</span>{source.requirement && <em>Requisito: {source.requirement}</em>}</div>)}
   </div></details>;
 }
@@ -92,7 +93,7 @@ function ingredientKey(cost: IngredientCost) { return "materialId" in cost ? `ma
 function Ingredient({ cost, onSelectItem }: { cost: IngredientCost; onSelectItem: (itemId: string) => void }) {
   if ("materialId" in cost) return <Cost materialId={cost.materialId} amount={cost.amount} />;
   const item = byId(items, cost.itemId)!; const recipe = recipes.find((entry) => entry.itemId === cost.itemId)!;
-  return <details className="field-cost-detail"><summary className="field-cost"><span aria-hidden="true">{item.icon}</span><span><strong>{item.name.es}</strong><small>{item.name.en} · objeto base</small></span><b>×{cost.amount}</b></summary><div className="field-source-list"><div><strong>Fabricación previa</strong><small>{byId(stations, recipe.stationId)?.name.es}</small><span>Se expande automáticamente en el Plan de objetivo.</span><button className="field-related-link" onClick={() => onSelectItem(item.id)}>Ver ficha de {item.name.es} →</button></div></div></details>;
+  return <details className="field-cost-detail"><summary className="field-cost"><span aria-hidden="true">{item.icon}</span><span><strong>{tn(item.name)}</strong><small>{altName(item.name)} · objeto base</small></span><b>×{cost.amount}</b></summary><div className="field-source-list"><div><strong>Fabricación previa</strong><small>{tn(byId(stations, recipe.stationId)?.name)}</small><span>Se expande automáticamente en el Plan de objetivo.</span><button className="field-related-link" onClick={() => onSelectItem(item.id)}>Ver ficha de {tn(item.name)} →</button></div></div></details>;
 }
 
 function namesForMaterials(materialIds: string[]) { const biomeIds = new Set<string>(); materialIds.forEach((materialId) => byId(materials, materialId)?.sourceIds.forEach((sourceId) => byId(sources, sourceId)?.biomeIds.forEach((biomeId) => biomeIds.add(biomeId)))); return biomes.filter((biome) => biomeIds.has(biome.id)); }
