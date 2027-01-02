@@ -14,11 +14,14 @@ for (const entry of snapshot.entries) {
   }
 }
 // Las piezas Protector figuran en Jötunn solo como molde; ídolo confirmado en la wiki.
-for (const name of ["Helmet", "Breastplate", "Trousers"]) idolByName.set(normalizedItemName(`${name} of the Protector`), "Bloodgold Protection Idol");
-const byItemId = Object.fromEntries(items.flatMap((item: { id: string; name: { en: string } }) => {
-  const idol = idolByName.get(normalizedItemName(item.name.en));
-  return idol ? [[item.id, idol]] : [];
-}));
+for (const name of ["Helmet", "Breastplate", "Trousers"])
+  idolByName.set(normalizedItemName(`${name} of the Protector`), "Bloodgold Protection Idol");
+const byItemId = Object.fromEntries(
+  items.flatMap((item: { id: string; name: { en: string } }) => {
+    const idol = idolByName.get(normalizedItemName(item.name.en));
+    return idol ? [[item.id, idol]] : [];
+  }),
+);
 const source = snapshot.entries.length ? "Jötunn (recipe-list)" : "";
 await writeFile("data/forge-idols.json", `${JSON.stringify({ source, gameVersion: "1.0.7", byItemId }, null, 2)}\n`);
 console.log(`${Object.keys(byItemId).length} objetos con ídolo`);

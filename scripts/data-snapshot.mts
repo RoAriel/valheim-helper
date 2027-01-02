@@ -1,6 +1,11 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
-import { buildExternalSnapshot, DEFAULT_SNAPSHOT_PATH, JOTUNN_PIECE_URL, JOTUNN_RECIPE_URL } from "../data/external-catalog.ts";
+import {
+  buildExternalSnapshot,
+  DEFAULT_SNAPSHOT_PATH,
+  JOTUNN_PIECE_URL,
+  JOTUNN_RECIPE_URL,
+} from "../data/external-catalog.ts";
 
 const args = process.argv.slice(2);
 const outputIndex = args.indexOf("--output");

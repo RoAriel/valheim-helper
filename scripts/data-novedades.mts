@@ -14,17 +14,30 @@ const snapshot = buildExternalSnapshot(await page(JOTUNN_RECIPE_URL), await page
 const current: Record<string, string> = {};
 for (const entry of snapshot.entries) {
   const key = `${entry.sourceKind === "piece" ? "Pieza" : "Receta"}: ${entry.itemNameEn}`;
-  const signature = entry.levels.map((level) => level.materials.map((cost) => `${cost.amount} ${cost.nameEn}`).sort().join(", ")).join(" / ");
+  const signature = entry.levels
+    .map((level) =>
+      level.materials
+        .map((cost) => `${cost.amount} ${cost.nameEn}`)
+        .sort()
+        .join(", "),
+    )
+    .join(" / ");
   current[key] = [current[key], signature].filter(Boolean).join(" | ");
 }
 
 const version = snapshot.source.gameVersion ?? "sin versión";
-const previous = await readFile(BASELINE, "utf8").then(JSON.parse).catch(() => null);
+const previous = await readFile(BASELINE, "utf8")
+  .then(JSON.parse)
+  .catch(() => null);
 if (previous) {
   const added = Object.keys(current).filter((key) => !(key in previous.entries));
-  const changed = Object.keys(current).filter((key) => key in previous.entries && previous.entries[key] !== current[key]);
+  const changed = Object.keys(current).filter(
+    (key) => key in previous.entries && previous.entries[key] !== current[key],
+  );
   const removed = Object.keys(previous.entries).filter((key) => !(key in current));
-  console.log(`Jötunn ${previous.gameVersion} → ${version}: ${added.length} nuevas, ${changed.length} cambiadas, ${removed.length} quitadas.`);
+  console.log(
+    `Jötunn ${previous.gameVersion} → ${version}: ${added.length} nuevas, ${changed.length} cambiadas, ${removed.length} quitadas.`,
+  );
   for (const key of added) console.log(`+ ${key} (${current[key]})`);
   for (const key of changed) console.log(`~ ${key}\n    antes: ${previous.entries[key]}\n    ahora: ${current[key]}`);
   for (const key of removed) console.log(`- ${key}`);

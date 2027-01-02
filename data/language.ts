@@ -24,7 +24,9 @@ export function setLanguage(next: Language) {
 
 export function subscribeLanguage(listener: () => void) {
   listeners.add(listener);
-  return () => { listeners.delete(listener); };
+  return () => {
+    listeners.delete(listener);
+  };
 }
 
 type Name = { es: string; en: string };

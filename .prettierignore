@@ -1,0 +1,7 @@
+data/*.json
+dist
+pnpm-lock.yaml
+*.md
+.cache
+test-results
+playwright-report

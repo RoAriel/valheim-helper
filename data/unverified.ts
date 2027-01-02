@@ -15,7 +15,10 @@ export function unverifiedReasons(itemId: string): string[] {
   for (const step of [recipe.craft, ...recipe.upgrades]) {
     for (const cost of step.materials) {
       const material = materials.find((entry) => "materialId" in cost && entry.id === cost.materialId);
-      if (material && sources.some((source) => material.sourceIds.includes(source.id) && /verificar/i.test(source.name.es))) {
+      if (
+        material &&
+        sources.some((source) => material.sourceIds.includes(source.id) && /verificar/i.test(source.name.es))
+      ) {
         reasons.add(`Origen de ${tn(material.name)}`);
       }
     }

@@ -11,6 +11,7 @@ test("Mi lista acompaña al catálogo en pantallas anchas", async ({ page }) => 
   await page.goto("/?item=queens_jam");
   await page.getByRole("button", { name: "＋ Agregar a mi lista" }).click();
   const panel = page.getByRole("complementary", { name: "Mi lista" });
-  if ((page.viewportSize()?.width ?? 0) >= 1300) await expect(panel.getByRole("button", { name: /^Quitar/ })).toBeVisible();
+  if ((page.viewportSize()?.width ?? 0) >= 1300)
+    await expect(panel.getByRole("button", { name: /^Quitar/ })).toBeVisible();
   else await expect(panel).toBeHidden();
 });

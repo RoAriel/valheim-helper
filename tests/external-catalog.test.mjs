@@ -1,6 +1,11 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { buildExternalSnapshot, buildSemanticDiff, parseJotunnPieces, parseJotunnRecipes } from "../data/external-catalog.ts";
+import {
+  buildExternalSnapshot,
+  buildSemanticDiff,
+  parseJotunnPieces,
+  parseJotunnRecipes,
+} from "../data/external-catalog.ts";
 import { buildExternalClassification, nameSimilarity } from "../data/external-classification.ts";
 
 const recipeHtml = `
@@ -22,15 +27,25 @@ test("normaliza recetas y piezas de Jötunn sin conservar HTML", () => {
   const parsedPiece = parseJotunnPieces(pieceHtml);
   assert.equal(parsedRecipe.gameVersion, "0.221.12");
   assert.equal(parsedRecipe.ignored.nullNames, 1);
-  assert.deepEqual(parsedRecipe.entries[0].levels[0].materials, [{ nameEn: "Wood", amount: 5 }, { nameEn: "Stone", amount: 4 }]);
+  assert.deepEqual(parsedRecipe.entries[0].levels[0].materials, [
+    { nameEn: "Wood", amount: 5 },
+    { nameEn: "Stone", amount: 4 },
+  ]);
   assert.deepEqual(parsedPiece.entries[0], {
-    sourceKind: "piece", externalId: "piece_fixture", assetId: "asset-piece", itemNameEn: "Fixture bench", outputAmount: 1,
+    sourceKind: "piece",
+    externalId: "piece_fixture",
+    assetId: "asset-piece",
+    itemNameEn: "Fixture bench",
+    outputAmount: 1,
     levels: [{ targetLevel: 1, materials: [{ nameEn: "Wood", amount: 10 }] }],
   });
 });
 
 test("rechaza un snapshot compuesto por versiones externas distintas", () => {
-  assert.throws(() => buildExternalSnapshot(recipeHtml, pieceHtml.replace("0.221.12", "0.222.1")), /no corresponden a la misma versión/);
+  assert.throws(
+    () => buildExternalSnapshot(recipeHtml, pieceHtml.replace("0.221.12", "0.222.1")),
+    /no corresponden a la misma versión/,
+  );
 });
 
 test("compara por identidad inglesa y campos funcionales sin aplicar cambios", () => {
@@ -56,16 +71,41 @@ test("resuelve variantes compactas de nombres de materiales externos", () => {
 });
 
 test("clasifica candidatos externos con razones y conserva los casos dudosos", () => {
-  const snapshot = buildExternalSnapshot(recipeHtml.replace("Recipe_StoneAxe", "Recipe_AxeFixture").replace("Stone axe", "Fixture War Axe"), pieceHtml, "2026-08-12T00:00:00.000Z");
+  const snapshot = buildExternalSnapshot(
+    recipeHtml.replace("Recipe_StoneAxe", "Recipe_AxeFixture").replace("Stone axe", "Fixture War Axe"),
+    pieceHtml,
+    "2026-08-12T00:00:00.000Z",
+  );
   snapshot.entries.push({
-    sourceKind: "recipe", externalId: "Recipe_Bronze", assetId: "bronze", itemNameEn: "Bronze", outputAmount: 1,
-    levels: [{ targetLevel: 1, materials: [{ nameEn: "Copper", amount: 2 }, { nameEn: "Tin", amount: 1 }] }],
+    sourceKind: "recipe",
+    externalId: "Recipe_Bronze",
+    assetId: "bronze",
+    itemNameEn: "Bronze",
+    outputAmount: 1,
+    levels: [
+      {
+        targetLevel: 1,
+        materials: [
+          { nameEn: "Copper", amount: 2 },
+          { nameEn: "Tin", amount: 1 },
+        ],
+      },
+    ],
   });
   const report = buildExternalClassification(snapshot);
   assert.equal(report.totals.uniqueExternalNames, 3);
-  assert.equal(report.classifications.find((entry) => entry.itemNameEn === "Fixture War Axe")?.classification, "functional_candidate");
-  assert.equal(report.classifications.find((entry) => entry.itemNameEn === "Bronze")?.classification, "existing_material");
-  assert.equal(report.classifications.find((entry) => entry.itemNameEn === "Fixture bench")?.classification, "decorative_or_cosmetic");
+  assert.equal(
+    report.classifications.find((entry) => entry.itemNameEn === "Fixture War Axe")?.classification,
+    "functional_candidate",
+  );
+  assert.equal(
+    report.classifications.find((entry) => entry.itemNameEn === "Bronze")?.classification,
+    "existing_material",
+  );
+  assert.equal(
+    report.classifications.find((entry) => entry.itemNameEn === "Fixture bench")?.classification,
+    "decorative_or_cosmetic",
+  );
   assert.ok(report.classifications.every((entry) => entry.reason.length > 0));
   assert.equal(nameSimilarity("Leather Trousers", "Leather pants"), 1 / 3);
 });
@@ -74,8 +114,15 @@ test("excluye herramientas internas que no son objetos publicados", () => {
   const snapshot = buildExternalSnapshot(recipeHtml, pieceHtml, "2026-08-12T00:00:00.000Z");
   snapshot.entries[0].itemNameEn = "Stone Pickaxe";
   snapshot.entries[0].externalId = "Recipe_PickaxeStone";
-  snapshot.entries.push({ ...structuredClone(snapshot.entries[0]), itemNameEn: "[item_torchmist]", externalId: "Recipe_TorchMist" });
+  snapshot.entries.push({
+    ...structuredClone(snapshot.entries[0]),
+    itemNameEn: "[item_torchmist]",
+    externalId: "Recipe_TorchMist",
+  });
   const report = buildExternalClassification(snapshot);
-  assert.ok(report.classifications.filter((entry) => ["Stone Pickaxe", "[item_torchmist]"].includes(entry.itemNameEn))
-    .every((entry) => entry.classification === "technical_or_non_catalog"));
+  assert.ok(
+    report.classifications
+      .filter((entry) => ["Stone Pickaxe", "[item_torchmist]"].includes(entry.itemNameEn))
+      .every((entry) => entry.classification === "technical_or_non_catalog"),
+  );
 });

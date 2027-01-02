@@ -1,14 +1,41 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-const { buildGoalPlan, buildUpgradeCostSummaries, catalog, foodEffects, manifest, expandMaterialCosts, stationRequirement, subcategories, validateCatalog } = await import("../data/catalog.ts");
+const {
+  buildGoalPlan,
+  buildUpgradeCostSummaries,
+  catalog,
+  foodEffects,
+  manifest,
+  expandMaterialCosts,
+  stationRequirement,
+  subcategories,
+  validateCatalog,
+} = await import("../data/catalog.ts");
 const { filterCatalogItems, resolveSelectedItem } = await import("../data/catalog-filters.ts");
-const audit = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/functional-crafting-audit.json", import.meta.url), "utf8"));
-const consumableCoverage = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/consumable-coverage.json", import.meta.url), "utf8"));
-const approvedIncorporations = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/approved-incorporations.json", import.meta.url), "utf8"));
-const recipeReconciliation = JSON.parse(await (await import("node:fs/promises")).readFile(new URL("../data/recipe-reconciliation.json", import.meta.url), "utf8"));
+const audit = JSON.parse(
+  await (
+    await import("node:fs/promises")
+  ).readFile(new URL("../data/functional-crafting-audit.json", import.meta.url), "utf8"),
+);
+const consumableCoverage = JSON.parse(
+  await (
+    await import("node:fs/promises")
+  ).readFile(new URL("../data/consumable-coverage.json", import.meta.url), "utf8"),
+);
+const approvedIncorporations = JSON.parse(
+  await (
+    await import("node:fs/promises")
+  ).readFile(new URL("../data/approved-incorporations.json", import.meta.url), "utf8"),
+);
+const recipeReconciliation = JSON.parse(
+  await (
+    await import("node:fs/promises")
+  ).readFile(new URL("../data/recipe-reconciliation.json", import.meta.url), "utf8"),
+);
 const { provenance, provenanceSummary, validateProvenance } = await import("../data/provenance.ts");
-const { candidatesFromClassification, reviewCandidate, updateCandidates, validateUpdateCandidates } = await import("../data/update-candidates.ts");
+const { candidatesFromClassification, reviewCandidate, updateCandidates, validateUpdateCandidates } =
+  await import("../data/update-candidates.ts");
 
 test("acepta el catálogo piloto válido", () => {
   assert.deepEqual(validateCatalog(), []);
@@ -40,11 +67,20 @@ test("mantiene incorporados los 9 consumibles y 51 equipos aprobados", () => {
   assert.equal(approvedIncorporations.consumables.length, 9);
   assert.equal(approvedIncorporations.equipment.length, 51);
   for (const itemId of [...approvedIncorporations.consumables, ...approvedIncorporations.equipment]) {
-    assert.ok(catalog.items.some((item) => item.id === itemId), `falta alta aprobada: ${itemId}`);
-    assert.ok(catalog.recipes.some((recipe) => recipe.itemId === itemId), `falta receta aprobada: ${itemId}`);
+    assert.ok(
+      catalog.items.some((item) => item.id === itemId),
+      `falta alta aprobada: ${itemId}`,
+    );
+    assert.ok(
+      catalog.recipes.some((recipe) => recipe.itemId === itemId),
+      `falta receta aprobada: ${itemId}`,
+    );
   }
   for (const itemId of approvedIncorporations.consumables) {
-    assert.ok(foodEffects.some((effect) => effect.itemId === itemId), `faltan efectos aprobados: ${itemId}`);
+    assert.ok(
+      foodEffects.some((effect) => effect.itemId === itemId),
+      `faltan efectos aprobados: ${itemId}`,
+    );
   }
 });
 
@@ -78,20 +114,46 @@ test("registra decisiones editoriales y las conserva al regenerar candidatos", a
     schemaVersion: 1,
     generatedAt: "2026-08-12T13:00:00.000Z",
     source: copy.source,
-    local: { catalogVersion: copy.catalogVersion, gameVersion: copy.gameVersion, items: catalog.items.length, materials: catalog.materials.length },
-    totals: { externalRowsWithoutExactItem: 1, uniqueExternalNames: 1, existing_material: 0, probable_alias: 0, functional_candidate: 1, decorative_or_cosmetic: 0, technical_or_non_catalog: 0, manual_review: 0 },
-    classifications: [{
-      normalizedName: pending.id.split(":").slice(1).join(":"), nameEn: pending.nameEn, classification: pending.classification,
-      confidence: pending.confidence, reason: pending.reason, externalIds: pending.externalIds, sourceKinds: pending.sourceKinds,
-      ...(pending.functionalFamily ? { functionalFamily: pending.functionalFamily } : {}),
-    }],
+    local: {
+      catalogVersion: copy.catalogVersion,
+      gameVersion: copy.gameVersion,
+      items: catalog.items.length,
+      materials: catalog.materials.length,
+    },
+    totals: {
+      externalRowsWithoutExactItem: 1,
+      uniqueExternalNames: 1,
+      existing_material: 0,
+      probable_alias: 0,
+      functional_candidate: 1,
+      decorative_or_cosmetic: 0,
+      technical_or_non_catalog: 0,
+      manual_review: 0,
+    },
+    classifications: [
+      {
+        normalizedName: pending.id.split(":").slice(1).join(":"),
+        nameEn: pending.nameEn,
+        classification: pending.classification,
+        confidence: pending.confidence,
+        reason: pending.reason,
+        externalIds: pending.externalIds,
+        sourceKinds: pending.sourceKinds,
+        ...(pending.functionalFamily ? { functionalFamily: pending.functionalFamily } : {}),
+      },
+    ],
   };
   const regenerated = candidatesFromClassification(report, copy);
   assert.equal(regenerated.candidates.find((entry) => entry.id === pending.id)?.reviewStatus, "approved");
 });
 
 test("exige un tema visual válido para cada bioma", () => {
-  assert.ok(catalog.biomes.every((biome) => /^#[0-9a-f]{6}$/i.test(biome.theme.accent) && /^#[0-9a-f]{6}$/i.test(biome.theme.surface) && biome.theme.symbol));
+  assert.ok(
+    catalog.biomes.every(
+      (biome) =>
+        /^#[0-9a-f]{6}$/i.test(biome.theme.accent) && /^#[0-9a-f]{6}$/i.test(biome.theme.surface) && biome.theme.symbol,
+    ),
+  );
   const invalidCatalog = structuredClone(catalog);
   invalidCatalog.biomes.find((biome) => biome.id === "meadows").theme.accent = "oro";
   assert.ok(validateCatalog(invalidCatalog).includes("Color accent inválido para meadows"));
@@ -101,11 +163,17 @@ test("relaciona cada estación con todas sus extensiones funcionales", () => {
   assert.deepEqual(validateCatalog(), []);
   const workbench = catalog.stationExtensions.find((entry) => entry.stationId === "workbench");
   assert.equal(workbench?.maxLevel, 5);
-  assert.deepEqual(workbench?.extensions.map((entry) => entry.itemId), ["chopping_block", "tanning_rack", "adze", "tool_shelf"]);
+  assert.deepEqual(
+    workbench?.extensions.map((entry) => entry.itemId),
+    ["chopping_block", "tanning_rack", "adze", "tool_shelf"],
+  );
   assert.equal(stationRequirement("workbench", 4)?.extensionCount, 3);
   assert.equal(stationRequirement("hand", 4), null);
   const artisanTable = catalog.stationExtensions.find((entry) => entry.stationId === "artisan_table");
-  assert.deepEqual(artisanTable?.extensions.map((entry) => entry.itemId), ["artisan_press"]);
+  assert.deepEqual(
+    artisanTable?.extensions.map((entry) => entry.itemId),
+    ["artisan_press"],
+  );
   for (const group of catalog.stationExtensions) {
     assert.equal(group.maxLevel, group.extensions.length + 1);
     assert.ok(group.extensions.every((extension) => catalog.items.some((item) => item.id === extension.itemId)));
@@ -115,32 +183,66 @@ test("relaciona cada estación con todas sus extensiones funcionales", () => {
 test("clasifica todas las armas en una sola subcategoría", () => {
   const weaponItemIds = catalog.items.filter((item) => item.category === "Armas").map((item) => item.id);
   const classifiedItemIds = subcategories.flatMap((subcategory) => subcategory.itemIds);
-  assert.ok(weaponItemIds.every((itemId) => classifiedItemIds.filter((classifiedId) => classifiedId === itemId).length === 1));
+  assert.ok(
+    weaponItemIds.every((itemId) => classifiedItemIds.filter((classifiedId) => classifiedId === itemId).length === 1),
+  );
   assert.deepEqual(validateCatalog(), []);
 });
 
 test("clasifica los consumibles entre alimentos preparados y bebidas funcionales", () => {
   const foodItemIds = catalog.items.filter((item) => item.category === "Comida").map((item) => item.id);
   const foodSubcategories = subcategories.filter((subcategory) => subcategory.category === "Comida");
-  assert.deepEqual(foodSubcategories.map((subcategory) => subcategory.id), ["prepared_food", "brewed_consumables"]);
-  assert.ok(foodItemIds.every((itemId) => foodSubcategories.flatMap((subcategory) => subcategory.itemIds).filter((classifiedId) => classifiedId === itemId).length === 1));
+  assert.deepEqual(
+    foodSubcategories.map((subcategory) => subcategory.id),
+    ["prepared_food", "brewed_consumables"],
+  );
+  assert.ok(
+    foodItemIds.every(
+      (itemId) =>
+        foodSubcategories
+          .flatMap((subcategory) => subcategory.itemIds)
+          .filter((classifiedId) => classifiedId === itemId).length === 1,
+    ),
+  );
 });
 
 test("filtra el catálogo de forma coherente y conserva la selección sólo dentro de los resultados", () => {
-  const bows = filterCatalogItems({ biomeId: "all", query: "", category: "Armas", subcategoryId: "bows", foodFocus: "all" });
+  const bows = filterCatalogItems({
+    biomeId: "all",
+    query: "",
+    category: "Armas",
+    subcategoryId: "bows",
+    foodFocus: "all",
+  });
   assert.ok(bows.length > 0);
   assert.ok(bows.every((item) => item.category === "Armas"));
 
-  const noResults = filterCatalogItems({ biomeId: "meadows", query: "Nidhogg", category: "Todos", subcategoryId: "all", foodFocus: "all" });
+  const noResults = filterCatalogItems({
+    biomeId: "meadows",
+    query: "Nidhogg",
+    category: "Todos",
+    subcategoryId: "all",
+    foodFocus: "all",
+  });
   assert.deepEqual(noResults, []);
   assert.equal(resolveSelectedItem(noResults, "club"), null);
   assert.equal(resolveSelectedItem(bows, "club"), bows[0]);
 });
 
 test("agrupa estaciones, extensiones y procesadores bajo un filtro funcional", () => {
-  const progression = filterCatalogItems({ biomeId: "all", query: "", category: "Construcción", subcategoryId: "all", foodFocus: "all", infrastructureFocus: "stations_processing" });
+  const progression = filterCatalogItems({
+    biomeId: "all",
+    query: "",
+    category: "Construcción",
+    subcategoryId: "all",
+    foodFocus: "all",
+    infrastructureFocus: "stations_processing",
+  });
   for (const itemId of ["workbench_piece", "forge_piece", "smelter", "mead_ketill_piece", "artisan_press"]) {
-    assert.ok(progression.some((item) => item.id === itemId), `falta ${itemId} en Estaciones y proceso`);
+    assert.ok(
+      progression.some((item) => item.id === itemId),
+      `falta ${itemId} en Estaciones y proceso`,
+    );
   }
   assert.ok(!progression.some((item) => item.id === "dragon_bed"));
 });
@@ -149,7 +251,10 @@ test("incluye el bloque completo de progresión normal de Meadows", () => {
   const meadowsItems = catalog.items.filter((item) => item.stageBiomeId === "meadows");
   assert.equal(meadowsItems.length, 72);
   for (const itemId of ["antler_pickaxe", "leather_tunic", "beehive", "raft", "thatch_roof_45", "stakewall"]) {
-    assert.ok(meadowsItems.some((item) => item.id === itemId), `falta ${itemId}`);
+    assert.ok(
+      meadowsItems.some((item) => item.id === itemId),
+      `falta ${itemId}`,
+    );
   }
 });
 
@@ -221,7 +326,10 @@ test("desglosa conversiones de materiales respetando los lotes", () => {
 
 test("planifica materias primas, estaciones y biomas para un objetivo", () => {
   const plan = buildGoalPlan("karve");
-  assert.deepEqual(plan.materials, expandMaterialCosts(catalog.recipes.find((recipe) => recipe.itemId === "karve").craft.materials));
+  assert.deepEqual(
+    plan.materials,
+    expandMaterialCosts(catalog.recipes.find((recipe) => recipe.itemId === "karve").craft.materials),
+  );
   assert.ok(plan.stationIds.includes("workbench_nearby"));
   assert.ok(plan.stationIds.includes("forge"));
   assert.ok(plan.biomeIds.includes("black_forest"));
@@ -283,16 +391,51 @@ test("mantiene la cobertura auditada de objetos funcionales fabricables", () => 
 
 test("cubre todos los consumibles con propiedades de juego", () => {
   assert.equal(foodEffects.length, catalog.items.filter((item) => item.category === "Comida").length);
-  assert.deepEqual(foodEffects.find((effect) => effect.itemId === "seeker_aspic"), { itemId: "seeker_aspic", health: 12, stamina: 13, eitr: 85, healing: 1, durationSeconds: 1500 });
-  assert.deepEqual(foodEffects.find((effect) => effect.itemId === "poison_resistance_mead")?.effects, ["Resistencia al veneno"]);
+  assert.deepEqual(
+    foodEffects.find((effect) => effect.itemId === "seeker_aspic"),
+    { itemId: "seeker_aspic", health: 12, stamina: 13, eitr: 85, healing: 1, durationSeconds: 1500 },
+  );
+  assert.deepEqual(foodEffects.find((effect) => effect.itemId === "poison_resistance_mead")?.effects, [
+    "Resistencia al veneno",
+  ]);
 });
 
 test("cubre las familias obligatorias de hidromieles y pociones", () => {
-  const required = ["minor_health_mead", "medium_health_mead", "major_health_mead", "lingering_health_mead", "minor_stamina_mead", "medium_stamina_mead", "lingering_stamina_mead", "minor_eitr_mead", "lingering_eitr_mead", "poison_resistance_mead", "frost_resistance_mead", "barley_wine", "tasty_mead", "anti_sting_concoction", "berserkir_mead", "ratatosk_tonic", "lightfoot_mead", "troll_endurance_mead", "vananidir_draught", "animal_whispers_brew"];
+  const required = [
+    "minor_health_mead",
+    "medium_health_mead",
+    "major_health_mead",
+    "lingering_health_mead",
+    "minor_stamina_mead",
+    "medium_stamina_mead",
+    "lingering_stamina_mead",
+    "minor_eitr_mead",
+    "lingering_eitr_mead",
+    "poison_resistance_mead",
+    "frost_resistance_mead",
+    "barley_wine",
+    "tasty_mead",
+    "anti_sting_concoction",
+    "berserkir_mead",
+    "ratatosk_tonic",
+    "lightfoot_mead",
+    "troll_endurance_mead",
+    "vananidir_draught",
+    "animal_whispers_brew",
+  ];
   assert.equal(consumableCoverage.families.length, required.length);
   for (const itemId of required) {
-    assert.ok(catalog.items.some((item) => item.id === itemId), `falta consumible obligatorio: ${itemId}`);
-    assert.ok(catalog.recipes.some((recipe) => recipe.itemId === itemId), `falta fermentación o receta: ${itemId}`);
-    assert.ok(foodEffects.some((effect) => effect.itemId === itemId), `faltan efectos: ${itemId}`);
+    assert.ok(
+      catalog.items.some((item) => item.id === itemId),
+      `falta consumible obligatorio: ${itemId}`,
+    );
+    assert.ok(
+      catalog.recipes.some((recipe) => recipe.itemId === itemId),
+      `falta fermentación o receta: ${itemId}`,
+    );
+    assert.ok(
+      foodEffects.some((effect) => effect.itemId === itemId),
+      `faltan efectos: ${itemId}`,
+    );
   }
 });

@@ -57,7 +57,10 @@ test("la búsqueda, filtros y estado vacío mantienen un detalle coherente", asy
 test("conserva la navegación en la URL y permite quitar filtros individualmente", async ({ page }) => {
   await page.goto("/?biome=mountains&category=Armas&subcategory=clubs&item=frostner");
   await expect(page.locator(".field-detail h2")).toContainText("Frostner");
-  await expect(page.locator(".field-biome-list button").filter({ hasText: "Mountains" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".field-biome-list button").filter({ hasText: "Mountains" })).toHaveAttribute(
+    "aria-pressed",
+    "true",
+  );
   const activeFilters = page.getByLabel("Filtros activos");
   await expect(activeFilters).toContainText("Mountains");
   await expect(activeFilters).toContainText("Armas");
@@ -229,4 +232,3 @@ test("las pestañas responden a teclado y exponen sus paneles", async ({ page })
   await expect(catalogTab).toBeFocused();
   await expect(page.getByRole("tabpanel", { name: "Catálogo" })).toBeVisible();
 });
-

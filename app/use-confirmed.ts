@@ -14,7 +14,9 @@ function read() {
 
 function subscribe(listener: () => void) {
   listeners.add(listener);
-  return () => { listeners.delete(listener); };
+  return () => {
+    listeners.delete(listener);
+  };
 }
 
 function parse(value: string): string[] {
@@ -29,7 +31,9 @@ function parse(value: string): string[] {
 export function useConfirmed() {
   const confirmed = parse(useSyncExternalStore(subscribe, read, () => "[]"));
   const toggle = (itemId: string) => {
-    memory = JSON.stringify(confirmed.includes(itemId) ? confirmed.filter((id) => id !== itemId) : [...confirmed, itemId]);
+    memory = JSON.stringify(
+      confirmed.includes(itemId) ? confirmed.filter((id) => id !== itemId) : [...confirmed, itemId],
+    );
     try {
       window.localStorage.setItem(KEY, memory);
     } catch {
