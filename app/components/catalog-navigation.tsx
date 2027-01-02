@@ -18,7 +18,7 @@ export function BiomeNavigation({ selectedId, onSelect }: { selectedId: string; 
       const biomeItems = items.filter((item) => item.stageBiomeId === biome.id);
       const stationNames = Array.from(new Set(biomeItems.map((item) => recipes.find((entry) => entry.itemId === item.id)?.stationId).filter(Boolean))).slice(0, 2).map((stationId) => tn(byId(stations, stationId!)?.name)).filter(Boolean);
       const style = { "--biome-accent": biome.theme.accent, "--biome-surface": biome.theme.surface } as CSSProperties;
-      return <button key={biome.id} style={style} className={selectedId === biome.id ? "active" : ""} aria-pressed={selectedId === biome.id} onClick={() => onSelect(biome.id)}><i aria-hidden="true">{biome.theme.symbol}</i><span>{tn(biome.name)}<small>{stationNames.join(" / ")}</small></span><b>{biomeItems.length}</b></button>;
+      return <button key={biome.id} data-biome={biome.id} style={style} className={selectedId === biome.id ? "active" : ""} aria-pressed={selectedId === biome.id} onClick={() => onSelect(biome.id)}><i aria-hidden="true">{biome.theme.symbol}</i><span>{tn(biome.name)}<small>{stationNames.join(" / ")}</small></span><b>{biomeItems.length}</b></button>;
     })}</div>
   </nav>;
 }

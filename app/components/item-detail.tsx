@@ -18,7 +18,7 @@ export function ItemDetail({ itemId, detailRef, onBackToResults, onSelectItem, l
   const upgradeCosts = buildUpgradeCostSummaries(recipe);
   const extensionGroup = stationExtensions.find((group) => group.stationItemId === selected.id);
 
-  return <aside ref={detailRef} className="field-detail" style={theme} aria-label={`Detalle de ${tn(selected.name)}`}>
+  return <aside ref={detailRef} data-biome={selected.stageBiomeId} className="field-detail" style={theme} aria-label={`Detalle de ${tn(selected.name)}`}>
     <button className="field-back-results" onClick={onBackToResults}>← Volver a resultados</button>
     <header><span className="field-detail-icon" aria-hidden="true">{selected.icon}</span><div><p className="eyebrow">{selected.category} · {selectedBiome.theme.symbol} {tn(selectedBiome.name)}</p><h2>{tn(selected.name)}</h2><small>{altName(selected.name)}</small><p>{selected.description}</p></div></header>
     {foodEffect && <section className="field-block field-properties" aria-label="Propiedades del consumible">
