@@ -3,6 +3,7 @@
 ## Sin versionar · diciembre 2026
 
 ### Interfaz
+- Pestaña Comparar: comidas por bioma alcanzado y prioridad, con plato de tres.
 - Estilo «Compañero»: biomas en una fila, materiales como casillas, detalles nórdicos y Mi lista al costado desde 1300 px. Sin cambios en la lógica.
 
 ### Plataforma

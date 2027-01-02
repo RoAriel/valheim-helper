@@ -2,6 +2,7 @@ import { useSyncExternalStore } from "react";
 import { getLanguage, setLanguage, subscribeLanguage } from "@/data/language";
 import { tn } from "@/data/language";
 import { UnverifiedList, usePendingCount } from "./components/unverified";
+import { CompareFood } from "./components/compare-food";
 import { addGoal } from "@/data/goal-list";
 import { useGoalList } from "./use-goal-list";
 import { GoalListView } from "./components/goal-list";
@@ -61,7 +62,7 @@ function urlForNavigation(state: NavigationState) {
 }
 
 export default function Workbench() {
-  const [activeView, setActiveView] = useState<"catalog" | "list" | "verify">("catalog");
+  const [activeView, setActiveView] = useState<"catalog" | "list" | "compare" | "verify">("catalog");
   const [biomeId, setBiomeId] = useState("all");
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState<CatalogCategory>("Todos");
@@ -141,7 +142,7 @@ export default function Workbench() {
   }, [biomeId, category, foodFocus, infrastructureFocus, query, selectedId, subcategoryId]);
 
 
-  function selectSection(nextSection: "catalog" | "list" | "verify") {
+  function selectSection(nextSection: "catalog" | "list" | "compare" | "verify") {
     setActiveView(nextSection);
     requestAnimationFrame(() => document.getElementById(`${nextSection}-tab`)?.focus());
   }
@@ -151,7 +152,7 @@ export default function Workbench() {
     event.preventDefault();
     if (event.key === "Home") return selectSection("catalog");
     if (event.key === "End") return selectSection("verify");
-    const tabs = ["catalog", "list", "verify"] as const;
+    const tabs = ["catalog", "list", "compare", "verify"] as const;
     const current = tabs.indexOf(activeView);
     selectSection(tabs[(current + (event.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length]);
   }
@@ -235,6 +236,8 @@ export default function Workbench() {
 
       {activeView === "list" ? <div id="list-panel" role="tabpanel" aria-labelledby="list-tab">
         <GoalListView list={goalList} onChange={setGoalList} onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
+      </div> : activeView === "compare" ? <div id="compare-panel" role="tabpanel" aria-labelledby="compare-tab">
+        <CompareFood onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
       </div> : activeView === "verify" ? <div id="verify-panel" role="tabpanel" aria-labelledby="verify-tab">
         <UnverifiedList onOpenItem={(itemId) => { setActiveView("catalog"); selectRelatedItem(itemId); }} />
       </div> : <section id="catalog-panel" role="tabpanel" aria-labelledby="catalog-tab" className="field-layout">
