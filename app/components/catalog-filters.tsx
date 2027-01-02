@@ -21,17 +21,20 @@ type Props = {
   onClear: () => void;
 };
 
-export function CatalogFilters({ biomeId, query, category, subcategoryId, foodFocus, infrastructureFocus, resultCount, onQueryChange, onCategoryChange, onSubcategoryChange, onFoodFocusChange, onInfrastructureFocusChange, onBiomeClear, onClear }: Props) {
+export function CatalogSearch({ query, onQueryChange }: { query: string; onQueryChange: (query: string) => void }) {
+  return <label className="field-search">
+      <span aria-hidden="true">⌕</span>
+      <input aria-label="Buscar por objeto o nombre en inglés" value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="¿Qué querés preparar? Español o inglés…" />
+      {query && <button type="button" className="field-search-clear" aria-label="Borrar búsqueda" onClick={() => onQueryChange("")}>×</button>}
+    </label>;
+}
+
+export function CatalogFilters({ biomeId, category, subcategoryId, foodFocus, infrastructureFocus, resultCount, onCategoryChange, onSubcategoryChange, onFoodFocusChange, onInfrastructureFocusChange, onBiomeClear, onClear }: Props) {
   const availableSubcategories = category === "Todos" ? [] : subcategories.filter((subcategory) => subcategory.category === category);
 
   return <header>
     <p className="eyebrow">MODO PLANIFICAR</p>
     <h2>¿Qué querés preparar?</h2>
-    <label className="field-search">
-      <span aria-hidden="true">⌕</span>
-      <input aria-label="Buscar por objeto o nombre en inglés" value={query} onChange={(event) => onQueryChange(event.target.value)} placeholder="Buscar por objeto o nombre en inglés…" />
-      {query && <button type="button" className="field-search-clear" aria-label="Borrar búsqueda" onClick={() => onQueryChange("")}>×</button>}
-    </label>
     <div className="field-filter-row" role="group" aria-label="Filtrar por categoría">
       {catalogCategories.map((value) => <button key={value} className={category === value ? "active" : ""} aria-pressed={category === value} onClick={() => onCategoryChange(value)}>{value}</button>)}
     </div>

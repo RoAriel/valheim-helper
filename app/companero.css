@@ -108,3 +108,17 @@ section.field-block > .field-cost-detail:not([open]) > summary b { color: var(--
 /* La barra de desplazamiento aparece solo al usar la columna. */
 .field-catalog, .field-detail, .side-list { scrollbar-width: thin; scrollbar-color: transparent transparent; }
 .field-catalog:hover, .field-catalog:focus-within, .field-detail:hover, .field-detail:focus-within, .side-list:hover, .side-list:focus-within { scrollbar-color: var(--slate) transparent; }
+
+/* Cabecera del prototipo: marca, buscador grande y secciones. */
+.field-topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding: 10px 16px; height: auto; }
+.field-brand { font-size: 1.25rem; }
+.field-header-search { flex: 1; min-width: 260px; display: flex; justify-content: center; }
+.field-header-search .field-search { width: 100%; max-width: 640px; margin: 0; }
+.field-header-search input { font-size: 1.05rem; }
+.field-layout > header { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; padding: 8px 16px; border-bottom: 1px solid var(--slate); }
+.field-layout > header > * { margin: 0; }
+.field-layout > header h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+.field-layout > header .field-summary { margin-left: auto; display: flex; gap: 14px; align-items: center; }
+.field-layout > header .field-active-filters:empty { display: none; }
+@media (max-width: 1100px) { .field-header-search { order: 5; flex-basis: 100%; } }
+.field-layout > header .eyebrow { display: none; }

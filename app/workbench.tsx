@@ -16,7 +16,7 @@ import { filterCatalogItems, resolveSelectedItem, type CatalogCategory, type Foo
 import { ItemDetail } from "./components/item-detail";
 import { AppHeader, BiomeNavigation, ItemList } from "./components/catalog-navigation";
 import { catalogCategories } from "./catalog-categories";
-import { CatalogFilters } from "./components/catalog-filters";
+import { CatalogFilters, CatalogSearch } from "./components/catalog-filters";
 
 type NavigationState = {
   biomeId: string;
@@ -230,7 +230,7 @@ export default function Workbench() {
   return (
     <main className="field-sample">
       <p className="sr-only" aria-live="polite">{selected ? `Objeto seleccionado: ${tn(selected.name)}` : "No hay objetos en los resultados"}</p>
-      <AppHeader language={language} onLanguage={setLanguage} activeView={activeView} pending={pending} onSelect={selectSection} onKeyDown={navigateTabs} />
+      <AppHeader search={activeView === "catalog" ? <CatalogSearch query={query} onQueryChange={changeQuery} /> : undefined} language={language} onLanguage={setLanguage} activeView={activeView} pending={pending} onSelect={selectSection} onKeyDown={navigateTabs} />
 
 
       {activeView === "list" ? <div id="list-panel" role="tabpanel" aria-labelledby="list-tab">
@@ -240,8 +240,9 @@ export default function Workbench() {
       </div> : <section id="catalog-panel" role="tabpanel" aria-labelledby="catalog-tab" className="field-layout">
         <BiomeNavigation selectedId={biomeId} onSelect={selectBiome} />
 
+        <CatalogFilters biomeId={biomeId} query={query} category={category} subcategoryId={subcategoryId} foodFocus={foodFocus} infrastructureFocus={infrastructureFocus} resultCount={filteredItems.length} onQueryChange={changeQuery} onCategoryChange={selectCategory} onSubcategoryChange={selectSubcategory} onFoodFocusChange={selectFoodFocus} onInfrastructureFocusChange={selectInfrastructureFocus} onBiomeClear={() => selectBiome("all")} onClear={clearFilters} />
+
         <section ref={catalogRef} className="field-catalog" aria-label="Catálogo en modo planificación">
-          <CatalogFilters biomeId={biomeId} query={query} category={category} subcategoryId={subcategoryId} foodFocus={foodFocus} infrastructureFocus={infrastructureFocus} resultCount={filteredItems.length} onQueryChange={changeQuery} onCategoryChange={selectCategory} onSubcategoryChange={selectSubcategory} onFoodFocusChange={selectFoodFocus} onInfrastructureFocusChange={selectInfrastructureFocus} onBiomeClear={() => selectBiome("all")} onClear={clearFilters} />
           <ItemList entries={filteredItems} selectedId={selected?.id} onSelect={selectItem} />
         </section>
 
