@@ -39,11 +39,7 @@ flowchart LR
   T[Jötunn] -. pnpm data:novedades .-> J
 ```
 
-- `app/workbench.tsx`: navegación y selección.
-- `app/components/`: ficha, catálogo, Mi lista y Por confirmar.
-- `data/catalog.ts`: tipos, relaciones y plan de objetivo.
-- `data/goal-list.ts`, `data/unverified.ts`, `data/language.ts`, `data/forge-idols.ts`: lógica de cada función.
-- `data/wiki-checked.json`: fichas contrastadas con la wiki.
+La organización por carpetas y un recorrido para leer el código están en [`docs/arquitectura.md`](docs/arquitectura.md).
 
 ## Datos
 

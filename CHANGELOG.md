@@ -7,6 +7,7 @@
 - Estilo «Compañero»: biomas en una fila, materiales como casillas, detalles nórdicos y Mi lista al costado desde 1300 px. Sin cambios en la lógica.
 
 ### Mantenimiento del código
+- Interfaz organizada por funcionalidad en `app/features/` y verificación automática con GitHub Actions.
 - Formato con Prettier (`pnpm format`), sin CSS de pantallas eliminadas y una sola hoja de estilos.
 
 ### Plataforma

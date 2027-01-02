@@ -2,6 +2,7 @@
 
 ## Vigente
 - [`../README.md`](../README.md): uso, funciones y arquitectura.
+- [`arquitectura.md`](arquitectura.md): capas, carpetas y recorrido para aprender.
 - [`actualizacion-de-datos.md`](actualizacion-de-datos.md): qué hacer tras un parche.
 - [`stack-tecnologico.md`](stack-tecnologico.md): tecnologías.
 - [`../data/README.md`](../data/README.md): contrato de los datos.
