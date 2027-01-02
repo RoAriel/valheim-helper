@@ -52,7 +52,7 @@ El contrato de los JSON está en [`data/README.md`](data/README.md) y el proceso
 ## Validación
 
 ```bash
-pnpm test && pnpm lint && pnpm typecheck
+pnpm test && pnpm lint && pnpm typecheck && pnpm format:check
 pnpm test:e2e   # la primera vez: pnpm exec playwright install chromium
 ```
 

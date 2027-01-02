@@ -6,6 +6,9 @@
 - Pestaña Comparar: comidas por bioma alcanzado y prioridad, con plato de tres.
 - Estilo «Compañero»: biomas en una fila, materiales como casillas, detalles nórdicos y Mi lista al costado desde 1300 px. Sin cambios en la lógica.
 
+### Mantenimiento del código
+- Formato con Prettier (`pnpm format`), sin CSS de pantallas eliminadas y una sola hoja de estilos.
+
 ### Plataforma
 - De vinext + Cloudflare Workers a Vite + React, solo local. Se quitaron Docker y el despliegue web.
 - Puerto fijo 3001 y `pnpm app` para compilar y servir.
