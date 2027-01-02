@@ -246,6 +246,9 @@ export default function Workbench() {
         </section>
 
         {selected ? <ItemDetail itemId={selected.id} detailRef={detailRef} onBackToResults={() => catalogRef.current?.scrollIntoView({ block: "start" })} onSelectItem={selectRelatedItem} listLevel={goalList.goals.find((goal) => goal.itemId === selected.id)?.level} onAddGoal={(level) => setGoalList((list) => addGoal(list, selected.id, level))} /> : <aside ref={detailRef} className="field-detail field-detail-empty" aria-label="Sin objeto seleccionado"><p className="eyebrow">SIN RESULTADOS</p><h2>Ajustá la búsqueda</h2><p>Probá con otro término o limpiá los filtros para volver al catálogo completo.</p><button onClick={clearFilters}>Limpiar filtros</button></aside>}
+        <aside className="side-list" aria-label="Mi lista">
+          <GoalListView list={goalList} onChange={setGoalList} onOpenItem={selectRelatedItem} />
+        </aside>
       </section>}
     </main>
   );
