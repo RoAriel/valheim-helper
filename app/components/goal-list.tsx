@@ -1,5 +1,5 @@
 import { tn } from "@/data/language";
-import { byId, items, stations } from "@/data/catalog";
+import { biomes, byId, items, stations } from "@/data/catalog";
 import { sanitizeList, summarizeList, type Goal, type GoalList } from "@/data/goal-list";
 
 type Props = { list: GoalList; onChange: (list: GoalList) => void; onOpenItem: (itemId: string) => void };
@@ -59,8 +59,8 @@ export function GoalListView({ list, onChange, onOpenItem }: Props) {
       <ul>{needed.map((station) => <li key={station.id} className="goal-station"><span>{tn(byId(stations, station.id)?.name)}</span><b>Nivel {station.level}</b></li>)}</ul>
     </aside>
     <section aria-label="Materiales por bioma">
-      {route.map((group) => <div key={group.name} className="goal-biome">
-        <h3>{group.name}<small>{group.rows.some((row) => row.missing) ? `${group.rows.filter((row) => row.missing).length} por juntar` : "Completo"}</small></h3>
+      {route.map((group) => <div key={group.name} className="goal-biome" data-biome={biomes.find((biome) => biome.name.es === group.name)?.id}>
+        <h3><span><i aria-hidden="true">{biomes.find((biome) => biome.name.es === group.name)?.theme.symbol}</i> {group.name}</span><small>{group.rows.some((row) => row.missing) ? `${group.rows.filter((row) => row.missing).length} por juntar` : "Completo"}</small></h3>
         <ul>{group.rows.map((row) => <li key={row.materialId} className={row.missing ? "goal-row" : "goal-row done"}>
           <div><strong>{row.material.name.es}</strong><small>{row.from.map((source) => source.name.es).join(", ")}</small></div>
           <label>Tengo <input type="number" min={0} aria-label={`Tengo ${tn(row.material.name)}`} value={row.have || ""} placeholder="0" onChange={(event) => setOwned(row.materialId, whole(event.target.value, 0))} /> de {row.amount}</label>

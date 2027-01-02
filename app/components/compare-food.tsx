@@ -28,13 +28,12 @@ export function CompareFood({ onOpenItem }: { onOpenItem: (itemId: string) => vo
       <h3>Mi plato ({plate.length} de 3)</h3>
       <ul>{plate.map((food) => <li key={food.item.id}><button aria-label={`Sacar ${tn(food.item.name)}`} onClick={() => toggle(food.item.id)}>{food.item.icon} {tn(food.item.name)} ✕</button></li>)}</ul>
       <dl>{priorities.map((key) => <div key={key}><dt>{labels[key]}</dt><dd>+{totals[key]}</dd></div>)}</dl>
-      <button onClick={() => setPlate(ranked.slice(0, 3).map((food) => food.item.id))}>Armar con las 3 mejores en {labels[priority].toLowerCase()}</button>
     </section>
 
     {ranked.length ? <div className="compare-scroll"><table>
       <thead><tr><th>Comida</th>{priorities.map((key) => <th key={key} className={key === priority ? "chosen" : ""}>{labels[key]}</th>)}<th>Minutos</th><th>Plato</th></tr></thead>
-      <tbody>{ranked.map((food) => <tr key={food.item.id}>
-        <td><button className="link" onClick={() => onOpenItem(food.item.id)}>{food.item.icon} {tn(food.item.name)}</button><small>{tn(byId(biomes, food.item.stageBiomeId)?.name)}</small></td>
+      <tbody>{ranked.map((food) => <tr key={food.item.id} data-biome={food.item.stageBiomeId}>
+        <td><button className="link" onClick={() => onOpenItem(food.item.id)}>{food.item.icon} {tn(food.item.name)}</button><small>{byId(biomes, food.item.stageBiomeId)?.theme.symbol} {tn(byId(biomes, food.item.stageBiomeId)?.name)}</small></td>
         {priorities.map((key) => <td key={key} className={key === priority ? "chosen" : ""}>{food[key] || "—"}</td>)}
         <td>{food.minutes}</td>
         <td><button aria-pressed={plateIds.includes(food.item.id)} aria-label={`Sumar ${tn(food.item.name)} al plato`} disabled={plate.length === 3 && !plateIds.includes(food.item.id)} onClick={() => toggle(food.item.id)}>{plateIds.includes(food.item.id) ? "✓" : "＋"}</button></td>
