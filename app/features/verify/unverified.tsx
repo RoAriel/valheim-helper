@@ -1,7 +1,7 @@
 import { tn } from "@/data/language";
 import { biomes } from "@/data/catalog";
 import { unverifiedItems, unverifiedReasons } from "@/data/unverified";
-import { useConfirmed } from "../use-confirmed";
+import { useConfirmed } from "./use-confirmed";
 
 export function UnverifiedNotice({ itemId }: { itemId: string }) {
   const [confirmed, toggle] = useConfirmed();
