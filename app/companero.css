@@ -56,3 +56,28 @@ section.field-block > .field-cost-detail:not([open]) > summary b { font-size: 1.
 .field-item-list > button { grid-template-columns: 40px minmax(0, 1fr) 15px; }.field-row-meta, .field-row-biome { display: none; }
 }
 .field-cost-detail[open]:has(.field-material-process) > summary::after { content: none; }
+
+/* Versión liviana: menos texto a la vista, mismos componentes. */
+.field-catalog .eyebrow, .field-summary-description { display: none; }
+.field-catalog h2 { font-size: 1.1rem; }
+.field-item-list { gap: 6px; }
+.field-item-list > button { grid-template-columns: 30px minmax(0, 1fr); grid-template-rows: auto; min-height: 0; padding: 8px 10px; background: var(--night); box-shadow: none; }
+.field-item-list > button > .field-item-icon { grid-row: 1; width: 30px; height: 30px; font-size: 1.1rem; border: 0; background: none; box-shadow: none; }
+.field-item-list > button > .field-item-name { grid-column: 2; grid-row: 1; }
+.field-item-name small, .field-item-food-stats, .field-item-list .field-row-meta, .field-item-list .field-row-biome, .field-item-list > button > b { display: none; }
+.field-progression button b, .field-biome-list i { display: none; }
+.field-biome-list button { border-left-width: 3px; }
+
+/* Primero qué se necesita; el plan queda debajo. */
+.field-detail { display: flex; flex-direction: column; }
+.field-detail > * { flex: none; order: 5; }
+.field-detail > .field-back-results { order: 0; }
+.field-detail > header { order: 1; }
+.field-detail > .field-properties { order: 2; }
+.field-detail > section.field-block:has(> .field-cost-detail) { order: 3; }
+.field-detail > .field-plan { order: 4; }
+
+/* Mi lista lateral: solo objetivos y lo que falta. El resto está en su pestaña. */
+.side-list .goal-backup, .side-list .goal-summary p, .side-list .goal-row small, .side-list .goal-row progress, .side-list .goal-biome h3 small, .side-list aside h3, .side-list aside > ul:last-of-type { display: none; }
+.side-list .goal-row { padding: 8px 10px; }
+.side-list .goal-empty { padding-top: 24px; font-size: 0.85rem; }
